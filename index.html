@@ -130,6 +130,8 @@
       { name: "Rannarootsi Keskus", city: "Haapsalu" }
     ];
 
+    const FALLBACK_IMAGE = "https://placehold.co/600x400/e2e8f0/475569?text=Sooduspakkumine";
+
     const FALLBACK_OFFERS = [
       {
         id: 1,
@@ -141,7 +143,7 @@
         description: "Valik tuntud spordibrändide jalatseid kliendikaardiga soodushinnaga.",
         discount: "-30%",
         validUntil: "Kampaania kehtib",
-        image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+        image: FALLBACK_IMAGE,
         sourceUrl: "https://www.ulemiste.ee/pakkumised/"
       },
       {
@@ -154,7 +156,7 @@
         description: "Suur valik teoseid ja lauamänge Apollo Klubi liikmetele.",
         discount: "-25%",
         validUntil: "Kampaania kehtib",
-        image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&q=80",
+        image: FALLBACK_IMAGE,
         sourceUrl: "https://www.astri.ee/lounakeskus/pakkumised/"
       },
       {
@@ -167,7 +169,7 @@
         description: "Partnerkaardiga kõik tavahinnaga parfüümid soodsamalt.",
         discount: "-20%",
         validUntil: "Kampaania kehtib",
-        image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80",
+        image: FALLBACK_IMAGE,
         sourceUrl: "https://virukeskus.com/eripakkumised"
       }
     ];
@@ -231,7 +233,7 @@
       offersGrid.innerHTML = filtered.map(o => `
         <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col h-full hover:shadow-md transition">
           <div class="relative h-48 w-full bg-slate-100 shrink-0">
-            <img src="${o.image}" alt="${o.title}" class="w-full h-full object-cover" loading="lazy">
+            <img src="${o.image || FALLBACK_IMAGE}" alt="${o.title}" onerror="this.onerror=null;this.src='${FALLBACK_IMAGE}';" class="w-full h-full object-cover" loading="lazy">
             <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-xs font-bold bg-rose-600 text-white shadow-sm">
               ${o.discount || "Soodus"}
             </span>
