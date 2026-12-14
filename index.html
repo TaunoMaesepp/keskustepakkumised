@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaubanduskeskuste sooduspakkumised</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+
+  <!-- LIIKUMATU ÜLEMINE PÄIS -->
+  <header class="sticky top-0 z-30 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-lg shadow-sm shrink-0">
+          %
+        </div>
+        <div>
+          <h1 class="text-base sm:text-xl font-bold tracking-tight text-slate-900 leading-tight">
+            Kaubanduskeskuste sooduspakkumised
+          </h1>
+          <p id="lastUpdated" class="text-[11px] text-slate-500">Laen andmeid...</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="totalBadge" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 border border-indigo-100">
+          0 pakkumist
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- KAHEVEERULINE PÕHISISU -->
+  <div class="max-w-[1600px] w-full mx-auto px-4 sm:px-6 py-6 flex-1">
+    <div class="flex flex-col md:flex-row gap-6 items-start">
+
+      <!-- VASAK VEERG: ALATI NÄHTAV FILTER -->
+      <aside class="w-full md:w-72 lg:w-80 shrink-0 md:sticky md:top-22 bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+        <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
+          <h2 class="font-semibold text-slate-900 text-sm uppercase tracking-wider">Filtreeri pakkumisi</h2>
+          <button id="resetFiltersBtn" class="text-xs font-medium text-indigo-600 hover:text-indigo-800 hidden">
+            Tühjenda
+          </button>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Tekstiline otsing -->
+          <div>
+            <label for="searchInput" class="block text-xs font-semibold text-slate-700 mb-1.5">Otsing</label>
+            <input type="text" id="searchInput" placeholder="Pood, toode, keskus..."
+              class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white">
+          </div>
+
+          <!-- Linn -->
+          <div>
+            <label for="citySelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Linn</label>
+            <select id="citySelect" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white">
+              <option value="">Kõik linnad</option>
+            </select>
+          </div>
+
+          <!-- Kaubanduskeskus -->
+          <div>
+            <label for="mallSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Kaubanduskeskus</label>
+            <select id="mallSelect" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white">
+              <option value="">Kõik keskused (25)</option>
+            </select>
+          </div>
+
+          <!-- Kaubagrupp -->
+          <div>
+            <label for="categorySelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Kaubagrupp</label>
+            <select id="categorySelect" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white">
+              <option value="">Kõik kaubagrupid</option>
+            </select>
+          </div>
+
+          <!-- Kauplus -->
+          <div>
+            <label for="storeSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Kauplus</label>
+            <select id="storeSelect" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white">
+              <option value="">Kõik kauplused</option>
+            </select>
+          </div>
+        </div>
+      </aside>
+
+      <!-- PAREM LAI VEERG: 3 VÕRDSET PAKKUMIST KÕRVUTI -->
+      <main class="flex-1 min-w-0 w-full">
+        <div id="offersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 auto-rows-fr"></div>
+        <div id="emptyState" class="hidden bg-white rounded-xl border border-slate-200 p-12 text-center">
+          <h3 class="text-base font-semibold text-slate-900">Sobivaid pakkumisi ei leitud</h3>
+          <p class="text-sm text-slate-500 mt-1">Proovi muuta otsingusõna või lähtesta filtrid.</p>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <script>
+    const ALL_MALLS = [
+      { name: "Ülemiste Keskus", city: "Tallinn" },
+      { name: "Viru Keskus", city: "Tallinn" },
+      { name: "Rocca al Mare Kaubanduskeskus", city: "Tallinn" },
+      { name: "Kristiine Keskus", city: "Tallinn" },
+      { name: "Lasnamäe Centrum", city: "Tallinn" },
+      { name: "Solaris", city: "Tallinn" },
+      { name: "Nautica", city: "Tallinn" },
+      { name: "Järve Keskus", city: "Tallinn" },
+      { name: "Magistral", city: "Tallinn" },
+      { name: "Lõunakeskus", city: "Tartu" },
+      { name: "Tartu Kaubamaja", city: "Tartu" },
+      { name: "Tasku Keskus", city: "Tartu" },
+      { name: "Pärnu Keskus", city: "Pärnu" },
+      { name: "Kaubamajakas", city: "Pärnu" },
+      { name: "Port Artur 2", city: "Pärnu" },
+      { name: "Astri Keskus", city: "Narva" },
+      { name: "Fama Keskus", city: "Narva" },
+      { name: "Uku Keskus", city: "Viljandi" },
+      { name: "Pargi Keskus", city: "Jõhvi" },
+      { name: "Põhjakeskus", city: "Rakvere" },
+      { name: "Kagukeskus", city: "Võru" },
+      { name: "Auriga", city: "Kuressaare" },
+      { name: "Viimsi Keskus", city: "Viimsi" },
+      { name: "Keila Keskus", city: "Keila" },
+      { name: "Rannarootsi Keskus", city: "Haapsalu" }
+    ];
+
+    const FALLBACK_OFFERS = [
+      {
+        id: 1,
+        mall: "Ülemiste Keskus",
+        city: "Tallinn",
+        store: "Sportland",
+        category: "Jalatsid",
+        title: "Kõik jooksu- ja vabaajajalatsid -30%",
+        description: "Valik tuntud spordibrändide jalatseid kliendikaardiga soodushinnaga.",
+        discount: "-30%",
+        validUntil: "Kampaania kehtib",
+        image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+        sourceUrl: "https://www.ulemiste.ee/pakkumised/"
+      },
+      {
+        id: 2,
+        mall: "Lõunakeskus",
+        city: "Tartu",
+        store: "Apollo Raamatupood",
+        category: "Raamatud ja vaba aeg",
+        title: "Eesti kirjandus ja lauamängud -25%",
+        description: "Suur valik teoseid ja lauamänge Apollo Klubi liikmetele.",
+        discount: "-25%",
+        validUntil: "Kampaania kehtib",
+        image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&q=80",
+        sourceUrl: "https://www.astri.ee/lounakeskus/pakkumised/"
+      },
+      {
+        id: 3,
+        mall: "Viru Keskus",
+        city: "Tallinn",
+        store: "Kaubamaja Ilumaailm",
+        category: "Ilu ja tervis",
+        title: "Lõhnad ja näohooldus -20%",
+        description: "Partnerkaardiga kõik tavahinnaga parfüümid soodsamalt.",
+        discount: "-20%",
+        validUntil: "Kampaania kehtib",
+        image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80",
+        sourceUrl: "https://virukeskus.com/eripakkumised"
+      }
+    ];
+
+    let offers = [];
+
+    const searchInput = document.getElementById("searchInput");
+    const citySelect = document.getElementById("citySelect");
+    const mallSelect = document.getElementById("mallSelect");
+    const categorySelect = document.getElementById("categorySelect");
+    const storeSelect = document.getElementById("storeSelect");
+    const offersGrid = document.getElementById("offersGrid");
+    const emptyState = document.getElementById("emptyState");
+    const totalBadge = document.getElementById("totalBadge");
+    const lastUpdated = document.getElementById("lastUpdated");
+    const resetFiltersBtn = document.getElementById("resetFiltersBtn");
+
+    function populateFilters() {
+      const cities = [...new Set(ALL_MALLS.map(m => m.city))].sort((a, b) => a.localeCompare(b, "et"));
+      cities.forEach(city => citySelect.add(new Option(city, city)));
+
+      ALL_MALLS.forEach(m => mallSelect.add(new Option(`${m.name} (${m.city})`, m.name)));
+
+      const categories = [...new Set(offers.map(o => o.category))].sort((a, b) => a.localeCompare(b, "et"));
+      categories.forEach(cat => categorySelect.add(new Option(cat, cat)));
+
+      const stores = [...new Set(offers.map(o => o.store))].sort((a, b) => a.localeCompare(b, "et"));
+      stores.forEach(store => storeSelect.add(new Option(store, store)));
+    }
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      const city = citySelect.value;
+      const mall = mallSelect.value;
+      const cat = categorySelect.value;
+      const store = storeSelect.value;
+
+      resetFiltersBtn.classList.toggle("hidden", !(q || city || mall || cat || store));
+
+      const filtered = offers.filter(o => {
+        if (city && o.city !== city) return false;
+        if (mall && o.mall !== mall) return false;
+        if (cat && o.category !== cat) return false;
+        if (store && o.store !== store) return false;
+        if (q) {
+          const hay = `${o.title} ${o.description} ${o.store} ${o.mall} ${o.city}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      totalBadge.textContent = `${filtered.length} pakkumist`;
+
+      if (filtered.length === 0) {
+        offersGrid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      offersGrid.innerHTML = filtered.map(o => `
+        <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col h-full hover:shadow-md transition">
+          <div class="relative h-48 w-full bg-slate-100 shrink-0">
+            <img src="${o.image}" alt="${o.title}" class="w-full h-full object-cover" loading="lazy">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-xs font-bold bg-rose-600 text-white shadow-sm">
+              ${o.discount || "Soodus"}
+            </span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="text-xs font-semibold text-indigo-600 mb-1 truncate">${o.store} • ${o.mall}</div>
+            <h3 class="font-bold text-slate-900 text-base leading-snug line-clamp-2 min-h-[2.75rem] mb-2">${o.title}</h3>
+            <p class="text-xs text-slate-600 line-clamp-2 min-h-[2rem] mb-4">${o.description}</p>
+            <div class="mt-auto pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span>${o.city}</span>
+              <a href="${o.sourceUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:underline">
+                Vaata pakkumist →
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("data/pakkumised.json?v=" + Date.now());
+        if (res.ok) {
+          const data = await res.json();
+          if (data.offers && data.offers.length > 0) {
+            offers = data.offers;
+            lastUpdated.textContent = `Viimati uuendatud: ${data.updated_at}`;
+          } else {
+            offers = FALLBACK_OFFERS;
+            lastUpdated.textContent = "Näidisandmed (ootab esimest automaatset uuendust)";
+          }
+        } else {
+          throw new Error("JSON puudub");
+        }
+      } catch (e) {
+        offers = FALLBACK_OFFERS;
+        lastUpdated.textContent = "Näidisandmed";
+      }
+
+      populateFilters();
+      render();
+    }
+
+    [searchInput, citySelect, mallSelect, categorySelect, storeSelect].forEach(el => {
+      el.addEventListener("input", render);
+      el.addEventListener("change", render);
+    });
+
+    resetFiltersBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      citySelect.value = "";
+      mallSelect.value = "";
+      categorySelect.value = "";
+      storeSelect.value = "";
+      render();
+    });
+
+    init();
+  </script>
+</body>
+</html>
