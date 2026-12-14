@@ -1,0 +1,2 @@
+# keskustepakkumised
+Eesti kaubanduskeskuste sooduspakkumised
