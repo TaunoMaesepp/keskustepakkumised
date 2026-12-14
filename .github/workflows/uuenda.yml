@@ -1,0 +1,36 @@
+name: Uuenda sooduspakkumised
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lae hoidla kood alla
+        uses: actions/checkout@v4
+
+      - name: Seadista Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Paigalda vajalikud teegid
+        run: |
+          pip install playwright beautifulsoup4 requests
+          playwright install chromium
+
+      - name: Käivita andmekorje skript
+        run: python scraper/kogu_pakkumised.py
+
+      - name: Salvesta värsked andmed hoidlasse
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/pakkumised.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Automaatne pakkumiste uuendus" && git push)
