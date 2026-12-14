@@ -1,5 +1,45 @@
 {
-  "updated_at": "14.12.2026 kell 14:38 UTC",
-  "count": 0,
-  "offers": []
+  "updated_at": "14.12.2026 kell 14:44 UTC",
+  "count": 3,
+  "offers": [
+    {
+      "mall": "Pärnu Keskus",
+      "city": "Pärnu",
+      "store": "E-L 10-20, P 10-18",
+      "category": "Raamatud ja vaba aeg",
+      "title": "Rohkem",
+      "description": "Rohkem • EST • Astri Grupp • Tule kauplema • UUDISED • KINKEKAART • POED • JOOK JA SÖÖK • MAJAJUHT • KUIDAS TULLA • Pühade lahtiolekuajad 2026 • Parim kingitus Eestis! Apollo kinkekaart! • 2. korrus • Kingisoovid täituvad Apollos! • 2. korr",
+      "discount": "kuni-75%",
+      "validUntil": "Vaata täpsemalt keskuse lehelt",
+      "image": "ui/template/astriCenter2025/public/img/header/logo/parnu.svg",
+      "sourceUrl": "./",
+      "id": 1
+    },
+    {
+      "mall": "Astri Keskus",
+      "city": "Narva",
+      "store": "E-L 10-20, P 10-18",
+      "category": "Jalatsid",
+      "title": "Rohkem",
+      "description": "Rohkem • EST • Astri Grupp • Tule kauplema • KAMPAANIA • POED • MAJAJUHT • JOOK JA SÖÖK • UUDISED • KINKEKAART • KUIDAS TULLA • Ehete valmistamine individuaalse tellimuse järgi ❤️ • 1. korrus • Diamonds and rings 💍 • 1. korrus • 50% • Germa",
+      "discount": "-30%",
+      "validUntil": "Vaata täpsemalt keskuse lehelt",
+      "image": "ui/template/astriCenter2025/public/img/header/logo/astri.svg",
+      "sourceUrl": "./",
+      "id": 2
+    },
+    {
+      "mall": "Fama Keskus",
+      "city": "Narva",
+      "store": "E-L 10-20, P 10-18",
+      "category": "Ilu ja tervis",
+      "title": "Rohkem",
+      "description": "Rohkem • EST • Astri Grupp • Tule kauplema • KAMPAANIA • POED • MAJAJUHT • JOOK JA SÖÖK • UUDISED • KUIDAS TULLA • KONVERENTSISAAL • KINKEKAART • REGISTREERI • Lõunapakkumised E-R 11.00-15.00 alates 5,95 € • 1. korrus • German Juveelisalong",
+      "discount": "kuni-50%",
+      "validUntil": "Vaata täpsemalt keskuse lehelt",
+      "image": "ui/template/astriCenter2025/public/img/header/logo/fama.svg",
+      "sourceUrl": "./",
+      "id": 3
+    }
+  ]
 }
