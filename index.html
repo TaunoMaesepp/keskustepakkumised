@@ -228,7 +228,6 @@
         const safeDesc = escapeHtml(o.description);
         const safeStore = escapeHtml(o.store);
         const safeMall = escapeHtml(o.mall);
-        const safeCity = escapeHtml(o.city);
         const safeCat = escapeHtml(o.category);
         const safeDiscount = escapeHtml(o.discount || "Soodus");
         const safeUrl = escapeHtml(o.sourceUrl || "#");
@@ -251,7 +250,7 @@
               <p class="text-[11px] text-slate-600 leading-snug line-clamp-2 mt-0.5" title="${safeDesc}">${safeDesc}</p>
             </div>
             <div class="pt-1.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500 shrink-0">
-              <span class="truncate">${safeCity} • ${safeCat}</span>
+              <span class="truncate">${safeMall} • ${safeCat}</span>
               <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:underline shrink-0 ml-2">
                 Vaata →
               </a>
