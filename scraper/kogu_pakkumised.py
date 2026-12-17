@@ -172,15 +172,21 @@ def kraabi_keskus(page, keskus):
     if "pargikeskus.ee" in keskus["url"]:
         pargi_pildid = page.evaluate("""() => {
             const tulemused = [];
-            const h1 = document.querySelector('h1');
-            const h1Tekst = h1 ? h1.innerText.trim() : '';
             const lingid = Array.from(document.querySelectorAll('a[href*="campaign-pictures"], img[src*="campaign-pictures"]'));
             const nahtud = new Set();
             for (const el of lingid) {
                 let src = el.tagName === 'IMG' ? (el.getAttribute('src') || el.src) : (el.getAttribute('href') || el.href);
                 if (!src || nahtud.has(src)) continue;
                 nahtud.add(src);
-                tulemused.push({ src, h1Tekst });
+                
+                // Proovime leida pildi lähima pealkirja (nt poe nime), kui see on olemas
+                let pood = '';
+                const konteiner = el.closest('.module_column, article, .builder-posts-wrap > div, .tb_text_wrap');
+                if (konteiner) {
+                    const pealkiriEl = konteiner.querySelector('h2, h3, h4, strong');
+                    if (pealkiriEl) pood = pealkiriEl.innerText.trim();
+                }
+                tulemused.push({ src, pood });
             }
             return tulemused;
         }""")
@@ -189,14 +195,19 @@ def kraabi_keskus(page, keskus):
             img_url = pp["src"]
             if img_url.startswith("/"):
                 img_url = domeen + img_url
-            pood_nimi = pp["h1Tekst"].split(" Pargi")[0].strip() if pp["h1Tekst"] else "Pargi Keskus"
+            
+            pood_nimi = (pp["pood"] or "").strip()
+            # Välistame üldised lehe pealkirjad
+            if not pood_nimi or "kampaania" in pood_nimi.lower() or "sooduspakkumised" in pood_nimi.lower() or len(pood_nimi) > 40:
+                pood_nimi = "Pargi Keskus"
+
             pakkumised_dict[f"pargi_{img_url}"] = {
                 "mall": keskus["name"],
                 "city": keskus["city"],
-                "store": pood_nimi[:50],
+                "store": pood_nimi,
                 "category": maara_kategooria(pood_nimi),
-                "title": f"{pood_nimi} kampaaniapakkumine #{idx}",
-                "description": f"Vaata {pood_nimi} kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+                "title": f"Kampaaniapakkumine #{idx}",
+                "description": "Vaata sooduspakkumist pildilt.",
                 "discount": "Eripakkumine",
                 "validUntil": "Vaata keskuse lehelt",
                 "image": img_url,
