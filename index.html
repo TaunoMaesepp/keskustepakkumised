@@ -64,7 +64,7 @@
           <div>
             <label for="mallSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Kaubanduskeskus</label>
             <select id="mallSelect" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white">
-              <option value="">Kõik keskused (25)</option>
+              <option value="">Kõik keskused</option>
             </select>
           </div>
 
@@ -144,16 +144,50 @@
     const resetFiltersBtn = document.getElementById("resetFiltersBtn");
 
     function populateFilters() {
-      const cities = [...new Set(ALL_MALLS.map(m => m.city))].sort((a, b) => a.localeCompare(b, "et"));
-      cities.forEach(city => citySelect.add(new Option(city, city)));
+      // Loendame pakkumised iga tunnuse järgi
+      const cityCounts = {};
+      const mallCounts = {};
+      const categoryCounts = {};
+      const storeCounts = {};
 
-      ALL_MALLS.forEach(m => mallSelect.add(new Option(`${m.name} (${m.city})`, m.name)));
+      offers.forEach(o => {
+        if (o.city) cityCounts[o.city] = (cityCounts[o.city] || 0) + 1;
+        if (o.mall) mallCounts[o.mall] = (mallCounts[o.mall] || 0) + 1;
+        if (o.category) categoryCounts[o.category] = (categoryCounts[o.category] || 0) + 1;
+        if (o.store) storeCounts[o.store] = (storeCounts[o.store] || 0) + 1;
+      });
 
-      const categories = [...new Set(offers.map(o => o.category))].sort((a, b) => a.localeCompare(b, "et"));
-      categories.forEach(cat => categorySelect.add(new Option(cat, cat)));
+      // Linnad
+      citySelect.innerHTML = `<option value="">Kõik linnad (${offers.length})</option>`;
+      const cities = [...new Set([...ALL_MALLS.map(m => m.city), ...Object.keys(cityCounts)])]
+        .sort((a, b) => a.localeCompare(b, "et"));
+      cities.forEach(city => {
+        const count = cityCounts[city] || 0;
+        citySelect.add(new Option(`${city} (${count})`, city));
+      });
 
-      const stores = [...new Set(offers.map(o => o.store))].sort((a, b) => a.localeCompare(b, "et"));
-      stores.forEach(store => storeSelect.add(new Option(store, store)));
+      // Kaubanduskeskused (ilma linna nimeta, sulgudes pakkumiste arv)
+      mallSelect.innerHTML = `<option value="">Kõik keskused (${offers.length})</option>`;
+      const mallNames = [...new Set([...ALL_MALLS.map(m => m.name), ...Object.keys(mallCounts)])]
+        .sort((a, b) => a.localeCompare(b, "et"));
+      mallNames.forEach(name => {
+        const count = mallCounts[name] || 0;
+        mallSelect.add(new Option(`${name} (${count})`, name));
+      });
+
+      // Kaubagrupid
+      categorySelect.innerHTML = `<option value="">Kõik kaubagrupid (${offers.length})</option>`;
+      const categories = Object.keys(categoryCounts).sort((a, b) => a.localeCompare(b, "et"));
+      categories.forEach(cat => {
+        categorySelect.add(new Option(`${cat} (${categoryCounts[cat]})`, cat));
+      });
+
+      // Kauplused
+      storeSelect.innerHTML = `<option value="">Kõik kauplused (${offers.length})</option>`;
+      const stores = Object.keys(storeCounts).sort((a, b) => a.localeCompare(b, "et"));
+      stores.forEach(store => {
+        storeSelect.add(new Option(`${store} (${storeCounts[store]})`, store));
+      });
     }
 
     function render() {
