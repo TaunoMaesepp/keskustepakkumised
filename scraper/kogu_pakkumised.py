@@ -54,8 +54,80 @@ def leia_allahindlus(tekst):
     match = re.search(r'(-\s*\d+\s*%|−\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*[-−]?\s*\d+\s*%|2\s*=\s*3|1\s*\+\s*1)', tekst, re.IGNORECASE)
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
+def on_sobiv_pood(rida):
+    """Tagastab False, kui rida on kuupäev, kood, hind või muu mitte-kaupluse nimi."""
+    r = (rida or "").strip()
+    if len(r) < 2 or len(r) > 45:
+        return False
+
+    r_low = r.lower()
+
+    # Välistame ilmse koodi ja tehnilised sümbolid
+    if any(ch in r for ch in ["{", "}", "<", ">", ";", "/*", "*/", "function(", "var ", "const ", "http", "www.", "src=", "alt="]):
+        return False
+
+    # Välistame kuupäevad ja kuupäevavahemikud (nt 12.12.2026, 15.12 — 31.12, 16.12.26)
+    if re.search(r"\d{1,2}\s*\.\s*\d{1,2}", r):
+        return False
+    if re.search(r"\d{4}", r) and any(w in r_low for w in ["kuni", "alates", "kehtib", ".", "-", "–", "—"]):
+        return False
+    if re.search(r"(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)", r_low) and re.search(r"\d", r):
+        return False
+
+    # Välistame puhtad numbrid, hinnad ja allahindluse sildid (nt -20%, 19.90 €, 2=3, 181)
+    if re.fullmatch(r"[\d\s.,:%€$+\-−–—=/()]+", r):
+        return False
+    if r.startswith("-") and "%" in r:
+        return False
+
+    # Välistame üldised päised ja sildid, mis ei ole poe nimed
+    keelatud_nimed = [
+        "kehtib", "kuni", "alates", "vaata", "loe ", "kampaania", "eripakkumine",
+        "sooduspakkumine", "allahindlus", "uus kollektsioon", "lõpumüük", "tühjendusmüük",
+        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised",
+        "kõik", "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo",
+        "keskusest", "lahtioleku", "infopunkt"
+    ]
+    if any(r_low == w or r_low.startswith(w) for w in keelatud_nimed):
+        return False
+
+    return True
+
+def vali_pood_ja_pealkiri(puhtad, keskus_nimi, fallback_pealkiri=""):
+    """Leiab esimese rea, mis päriselt näeb välja nagu kaupluse nimi."""
+    if not puhtad:
+        return keskus_nimi, fallback_pealkiri or keskus_nimi, fallback_pealkiri or keskus_nimi
+
+    sobivad_poed = [r for r in puhtad if on_sobiv_pood(r)]
+    if sobivad_poed:
+        pood = sobivad_poed[0][:50]
+        ylejaanud = [r for r in puhtad if r != sobivad_poed[0]]
+        pealkiri = ylejaanud[0][:120] if ylejaanud else pood
+        kirjeldus = " • ".join(ylejaanud)[:320] if ylejaanud else pealkiri
+    else:
+        pood = keskus_nimi
+        pealkiri = puhtad[0][:120]
+        kirjeldus = " • ".join(puhtad)[:320]
+    return pood, pealkiri, kirjeldus
+
+def puhasta_pilt(img_src, domeen):
+    """Puhastab pildi URL-i ja viskab välja SVG ikoonid / nooled / profiililogod."""
+    img_src = (img_src or "").strip()
+    if img_src.startswith("//"):
+        img_src = "https:" + img_src
+    elif img_src.startswith("/"):
+        img_src = domeen + img_src
+    halvad_pildid = [
+        "icon-", "illustration.svg", "logo-black.svg", "pinkk.svg",
+        "visit-map", "profile-logo", "viru-logo-black.svg", "favicon"
+    ]
+    if not img_src.startswith("http") or any(h in img_src.lower() for h in halvad_pildid):
+        return ""
+    return img_src
+
 def kraabi_keskus(page, keskus):
     pakkumised_dict = {}
+    domeen = "/".join(keskus["url"].split("/")[:3])
     page.goto(keskus["url"], timeout=45000, wait_until="domcontentloaded")
     page.wait_for_timeout(4500 if keskus["type"] in ["astri", "custom", "eften"] else 3500)
 
@@ -93,6 +165,38 @@ def kraabi_keskus(page, keskus):
         if uus_korgus == eelmine_korgus:
             break
         eelmine_korgus = uus_korgus
+
+    keelatud_url = [
+        "privaatsus", "küpsised", "kupsiste", "cookie", "kontakt", "lahtiolekuajad", "kuidas-tulla",
+        "kinkekaart", "vabad-pinnad", "meist", "facebook", "instagram", "youtube",
+        "logi-sisse", "ostukorv", "parkimine", "majajuht", "majaplaan", "linkedin", "tiktok",
+        "üldtingimused", "kasutustingimused", "uudiskiri", "newsletter", "sendsmaily", "tule-toole",
+        "buss", "transport", "kulastusinfo", "inspiratsioon", "category/", "uldinfo", "paevamenuu",
+        "uritused", "events", "uudised", "news", "blog", "meie-keskused", "kino", "laadimine",
+        "pakiautomaat", "tel:", "mailto:", "maps.app.goo.gl", "cmplz-manage-consent"
+    ]
+
+    keelatud_tekst = [
+        "vajalikud küpsised", "eelistustega seotud küpsised", "statistikaga seotud küpsised",
+        "turundusega seotud küpsiseid", "liitu uudiskirjaga", "uudiskiri", "bussiajad",
+        "busside ajad", "linnaliini", "bussigraafik", "tasuta buss", "ühistransport",
+        "kuidas meie juurde tulla", "kuidas tulla", "parkimine", "vaba parkimiskohta",
+        "lahtiolekuajad", "privaatsuspoliitika", "küpsiste seaded", "tule tööle",
+        "vabad pinnad", "rendipinnad", "rendi- ja reklaampinnad", "võta ühendust",
+        "meie kontaktid", "jälgi meid", "lae alla äpp", "pakiautomaat", "elektriauto laadimine",
+        "kaotatud asjad", "klienditeenindus", "korruseplaan", "majajuht", "majaplaan",
+        "ostukorv", "sorteeri kategooria järgi", "vaikimisi järjestus", "trüki otsimiseks",
+        "jäta tagasiside", "laadi rohkem", "ühtegi sobivat pakkumist ei leitud", "ava google mapsis",
+        "sulge menüü", "ootame külla, keskuses on", "bikeep rattaparklad", "tramm nr",
+        "rongiga peatusesse", "sisekorra", "loe nõuandeid ja nippe", "milline näeb välja",
+        "kuidas valida koolilapsele", "kuidas kasutada ai-d"
+    ]
+
+    pakkumise_marksonad = [
+        "%", "€", "soodus", "allahindl", "eripakkum", "pakkumine", "kampaania",
+        "tasuta", "kingitus", "2=3", "1+1", "lõpumüük", "tühjendusmüük", "ale",
+        "soodsam", "erihind", "supersoodne", "boonus", "hinnavõit", "sooduskood"
+    ]
 
     kaardid = page.evaluate("""() => {
         function leiaPilt(konteiner) {
@@ -203,14 +307,12 @@ def kraabi_keskus(page, keskus):
             }
             return tulemused;
         }""")
-        domeen = "/".join(keskus["url"].split("/")[:3])
         for idx, pp in enumerate(pargi_pildid, start=1):
-            img_url = pp["src"]
-            if img_url.startswith("/"):
-                img_url = domeen + img_url
-            
+            img_url = puhasta_pilt(pp["src"], domeen)
+            if not img_url:
+                continue
             pood_nimi = (pp["pood"] or "").strip()
-            if not pood_nimi or "kampaania" in pood_nimi.lower() or "sooduspakkumised" in pood_nimi.lower() or len(pood_nimi) > 40:
+            if not on_sobiv_pood(pood_nimi) or "kampaania" in pood_nimi.lower() or "sooduspakkumised" in pood_nimi.lower():
                 pood_nimi = "Pargi Keskus"
 
             pakkumised_dict[f"pargi_{img_url}"] = {
@@ -248,21 +350,17 @@ def kraabi_keskus(page, keskus):
             }
             return tulemused;
         }""")
-        domeen = "/".join(keskus["url"].split("/")[:3])
         for idx, ak in enumerate(auriga_kaardid, start=1):
-            img_url = ak["src"]
-            if img_url.startswith("//"):
-                img_url = "https:" + img_url
-            elif img_url.startswith("/"):
-                img_url = domeen + img_url
+            img_url = puhasta_pilt(ak["src"], domeen)
+            tekst_low = ak["tekst"].lower()
+            if any(w in tekst_low for w in keelatud_tekst):
+                continue
 
             read = [r.strip() for r in ak["tekst"].split("\n") if len(r.strip()) > 2]
-            pood = read[0][:50] if read else "Auriga"
-            pealkiri = read[1][:120] if len(read) >= 2 else (read[0][:120] if read else f"Auriga pakkumine #{idx}")
-            kirjeldus = " • ".join(read[1:])[:320] if len(read) >= 2 else "Vaata sooduspakkumist pildilt."
+            pood, pealkiri, kirjeldus = vali_pood_ja_pealkiri(read, "Auriga", f"Auriga pakkumine #{idx}")
             href = ak["href"] if ak["href"].startswith("http") else keskus["url"]
 
-            pakkumised_dict[f"auriga_{img_url}"] = {
+            pakkumised_dict[f"auriga_{img_url or idx}"] = {
                 "mall": keskus["name"],
                 "city": keskus["city"],
                 "store": pood,
@@ -316,25 +414,22 @@ def kraabi_keskus(page, keskus):
             }
             return tulemused;
         }""")
-        domeen = "/".join(keskus["url"].split("/")[:3])
         for idx, jk in enumerate(jarve_kaardid, start=1):
             href = jk["href"] or keskus["url"]
-            if any(w in href.lower() for w in ["privaatsus", "kontakt", "parkimine", "facebook", "instagram", "kinkekaart", "lahtioleku"]):
+            if href.startswith("javascript"):
+                href = keskus["url"]
+            href_low = href.lower()
+            tekst_low = jk["tekst"].lower()
+            if any(w in href_low for w in keelatud_url):
                 continue
-            img_url = jk["src"]
-            if img_url.startswith("//"):
-                img_url = "https:" + img_url
-            elif img_url.startswith("/"):
-                img_url = domeen + img_url
-            if not img_url.startswith("http"):
-                img_url = ""
+            if any(w in tekst_low for w in keelatud_tekst):
+                continue
+            img_url = puhasta_pilt(jk["src"], domeen)
 
             read = [r.strip() for r in jk["tekst"].split("\n") if len(r.strip()) > 2]
             if not read and not img_url:
                 continue
-            pood = read[0][:50] if read else "Järve Keskus"
-            pealkiri = read[1][:120] if len(read) >= 2 else (read[0][:120] if read else f"Järve Keskuse pakkumine #{idx}")
-            kirjeldus = " • ".join(read[1:])[:320] if len(read) >= 2 else (read[0][:320] if read else "Vaata pakkumist Järve Keskuse lehelt.")
+            pood, pealkiri, kirjeldus = vali_pood_ja_pealkiri(read, "Järve Keskus", f"Järve Keskuse pakkumine #{idx}")
 
             voti = f"jarve_{href.split('?')[0].rstrip('/').lower()}" if href != keskus["url"] else f"jarve_{img_url or pealkiri[:30]}"
             pakkumised_dict[voti] = {
@@ -350,19 +445,27 @@ def kraabi_keskus(page, keskus):
                 "sourceUrl": href
             }
 
-    keelatud = [
-        "privaatsus", "küpsised", "kontakt", "lahtiolekuajad", "kuidas tulla",
-        "kinkekaart", "vabad pinnad", "meist", "facebook", "instagram", "youtube",
-        "logi sisse", "ostukorv", "parkimine", "majajuht", "linkedin", "tiktok",
-        "üldtingimused", "kasutustingimused", "uudiskiri", "tule tööle"
-    ]
-
     for k in kaardid:
         href = k["href"] or keskus["url"]
+        if href.startswith("javascript"):
+            href = keskus["url"]
         tekst = k["tekst"]
-        img_src = (k["imgSrc"] or "").strip()
 
-        if any(w in href.lower() for w in keelatud):
+        href_low = href.lower()
+        tekst_low = tekst.lower()
+
+        # 1. Välista ilmselge prügi URL-is
+        if any(w in href_low for w in keelatud_url):
+            continue
+
+        # 2. Välista ilmselged mitte-pakkumiste plokid tekstis
+        if any(w in tekst_low for w in keelatud_tekst):
+            continue
+
+        # 3. Nõua, et kirje oleks päriselt pakkumine (URL-i või teksti järgi)
+        on_pakkumise_url = any(w in href_low for w in ["/pakkum", "/kampaani", "/offer", "/promo", "/soodus", "/eripakkum"])
+        on_pakkumise_tekst = any(w in tekst_low for w in pakkumise_marksonad)
+        if not (on_pakkumise_url or on_pakkumise_tekst):
             continue
 
         read = [r.strip() for r in tekst.split("\n") if len(r.strip()) > 2]
@@ -374,24 +477,8 @@ def kraabi_keskus(page, keskus):
         if not puhtad:
             continue
 
-        if len(puhtad) >= 2:
-            pood = puhtad[0][:50]
-            pealkiri = puhtad[1][:120]
-            kirjeldus = " • ".join(puhtad[1:])[:320]
-        else:
-            if len(puhtad[0]) < 10:
-                continue
-            pood = keskus["name"]
-            pealkiri = puhtad[0][:120]
-            kirjeldus = puhtad[0][:320]
-
-        domeen = "/".join(keskus["url"].split("/")[:3])
-        if img_src.startswith("//"):
-            img_src = "https:" + img_src
-        elif img_src.startswith("/"):
-            img_src = domeen + img_src
-        if not img_src.startswith("http"):
-            img_src = ""
+        pood, pealkiri, kirjeldus = vali_pood_ja_pealkiri(puhtad, keskus["name"])
+        img_src = puhasta_pilt(k["imgSrc"], domeen)
 
         # Puhastame URL-i, pealkirja ja poe nime duplikaatide vältimiseks
         puhas_href = href.split("?")[0].split("#")[0].rstrip("/").lower()
