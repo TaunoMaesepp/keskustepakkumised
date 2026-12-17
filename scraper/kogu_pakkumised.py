@@ -65,7 +65,7 @@ def ava_leht(page, url):
 def kraabi_keskus(page, keskus):
     pakkumised = []
     ava_leht(page, keskus["url"])
-    
+
     if keskus["type"] == "astri":
         page.wait_for_timeout(7000)
     else:
