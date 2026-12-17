@@ -23,6 +23,8 @@ KESKUSED = [
     {"name": "Uku Keskus", "city": "Viljandi", "url": "https://ukukeskus.ee/kampaaniad/", "type": "eften"},
     {"name": "Pargi Keskus", "city": "Jõhvi", "url": "https://pargikeskus.ee/kampaaniad/", "type": "eften"},
     {"name": "Põhjakeskus", "city": "Rakvere", "url": "https://www.pohjakeskus.ee/kampaaniad/", "type": "eften"},
+    {"name": "Kagukeskus", "city": "Võru", "url": "https://www.kagukeskus.ee/", "type": "custom"},
+    {"name": "Auriga", "city": "Kuressaare", "url": "https://auriga.ee/sooduskampaania/", "type": "eften"},
     {"name": "Viimsi Keskus", "city": "Viimsi", "url": "https://viimsikeskus.ee/pakkumised/", "type": "custom"},
     {"name": "Keila Keskus", "city": "Keila", "url": "https://keilakeskus.ee/pakkumised/", "type": "custom"},
     {"name": "Rannarootsi Keskus", "city": "Haapsalu", "url": "https://rannarootsikeskus.ee/pakkumised/", "type": "custom"}
@@ -34,20 +36,20 @@ def maara_kategooria(tekst):
         return "Jalatsid"
     if any(w in t for w in ["riided", "jope", "kleit", "püksid", "h&m", "zara", "reserved", "lindex", "mood", "sinsay", "cropp", "house", "new yorker", "denim", "jack", "vero moda", "pesu"]):
         return "Riided ja mood"
-    if any(w in t for w in ["kosmeetika", "parfüüm", "ilu", "kreem", "ideaal", "douglas", "apotheka", "benu", "südameapteek", "prillid", "instrumentarium", "optika", "apteek"]):
+    if any(w in t for w in ["kosmeetika", "parfüüm", "ilu", "kreem", "ideaal", "douglas", "apotheka", "benu", "südameapteek", "prillid", "instrumentarium", "optika", "apteek", "ripsmetuš", "nahahooldus", "juveel", "ehted"]):
         return "Ilu ja tervis"
     if any(w in t for w in ["telefon", "arvuti", "teler", "euronics", "klick", "telia", "elisa", "tele2", "kõrvaklapid", "elektroonika"]):
         return "Elektroonika ja tehnika"
-    if any(w in t for w in ["kohv", "burger", "pizza", "lõuna", "restoran", "kohvik", "toidukaubad", "selver", "rimi", "coop", "sushi", "toit", "pagar", "jäätis", "lido"]):
+    if any(w in t for w in ["kohv", "burger", "pizza", "lõuna", "restoran", "kohvik", "toidukaubad", "selver", "rimi", "coop", "sushi", "toit", "pagar", "jäätis", "lido", "eine"]):
         return "Toitlustus ja toidukaubad"
     if any(w in t for w in ["raamat", "mäng", "apollo", "rahva raamat", "lapsed", "xs mänguasjad", "juku", "kino"]):
         return "Raamatud ja vaba aeg"
-    if any(w in t for w in ["kodu", "mööbel", "padi", "tekk", "jysk", "hemtex", "sisustus", "pepco", "koduekstra", "apelsin", "lilled"]):
+    if any(w in t for w in ["kodu", "mööbel", "padi", "tekk", "jysk", "hemtex", "sisustus", "pepco", "koduekstra", "apelsin", "lilled", "diivan", "jõuluehted"]):
         return "Kodu ja sisustus"
     return "Muu"
 
 def leia_allahindlus(tekst):
-    match = re.search(r'(-\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*-?\s*\d+\s*%|2\s*=\s*3|1\s*\+\s*1)', tekst, re.IGNORECASE)
+    match = re.search(r'(-\s*\d+\s*%|−\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*[-−]?\s*\d+\s*%|2\s*=\s*3|1\s*\+\s*1)', tekst, re.IGNORECASE)
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
 def ava_leht(page, url):
@@ -63,7 +65,12 @@ def ava_leht(page, url):
 def kraabi_keskus(page, keskus):
     pakkumised = []
     ava_leht(page, keskus["url"])
-    page.wait_for_timeout(5000)
+    
+    # Astri lehtedele anname pikema ooteaja
+    if keskus["type"] == "astri":
+        page.wait_for_timeout(7000)
+    else:
+        page.wait_for_timeout(5000)
 
     # Sulgeme küpsiste akna
     for btn_text in ["Nõustun", "Luba kõik", "Accept", "Selge", "Sain aru", "OK", "Olgu"]:
@@ -80,28 +87,34 @@ def kraabi_keskus(page, keskus):
         page.mouse.wheel(0, pos)
         page.wait_for_timeout(700)
 
-    # Otsime JavaScriptiga üles kaardid (article, li, div või a), kus on koos nii link, tekst kui ka pilt
+    # Kogume nii lingiga kaardid KUI KA ilma lingita kaardid (Eften, Auriga, Astri)
     kaardid = page.evaluate("""() => {
         const tulemused = [];
-        const lingid = Array.from(document.querySelectorAll('main a, .content a, article a, [class*="offer"] a, [class*="campaign"] a, [class*="card"] a, a[href*="pakkumi"], a[href*="kampaan"]'));
-        const kasutatavadLingid = lingid.length > 0 ? lingid : Array.from(document.querySelectorAll('a'));
+        const selektorid = 'article, [class*="offer"], [class*="campaign"], [class*="pakkumi"], [class*="kampaani"], [class*="card"], main a, .content a';
+        const elemendid = Array.from(document.querySelectorAll(selektorid));
 
-        for (const a of kasutatavadLingid) {
-            const href = a.href || '';
-            if (!href || href.includes('#') || href.startsWith('mailto:') || href.startsWith('tel:')) continue;
+        for (const el of elemendid) {
+            const tekst = (el.innerText || '').trim();
+            if (tekst.length < 15 || tekst.length > 1200) continue;
 
-            // Leiame lähima kaardikonteineri (article, li või mõistliku suurusega div)
-            let konteiner = a.closest('article, li, [class*="card"], [class*="item"], [class*="offer"], [class*="campaign"]') || a.parentElement || a;
-            if (konteiner.innerText && konteiner.innerText.length > 1500) {
-                konteiner = a;
+            // Välistame üldised navigeerimisplokid
+            if (el.tagName === 'NAV' || el.closest('header, footer, nav')) continue;
+
+            let href = '';
+            if (el.tagName === 'A') {
+                href = el.href || '';
+            } else {
+                const a = el.querySelector('a');
+                if (a) href = a.href || '';
             }
 
-            const tekst = (konteiner.innerText || a.innerText || '').trim();
-            if (tekst.length < 10) continue;
+            if (href && (href.startsWith('mailto:') || href.startsWith('tel:') || href.includes('#'))) {
+                href = '';
+            }
 
-            // Otsime pilti konteineri seest (img või CSS background-image)
+            // Otsime pilti
             let imgSrc = '';
-            const img = konteiner.querySelector('img') || a.querySelector('img');
+            const img = el.querySelector('img');
             if (img) {
                 imgSrc = img.currentSrc || img.src || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '';
                 if (!imgSrc && img.srcset) {
@@ -109,8 +122,8 @@ def kraabi_keskus(page, keskus):
                 }
             }
             if (!imgSrc) {
-                const bgEl = [konteiner, a, ...Array.from(konteiner.querySelectorAll('div, span, figure'))].find(el => {
-                    const bg = window.getComputedStyle(el).backgroundImage;
+                const bgEl = [el, ...Array.from(el.querySelectorAll('div, span, figure'))].find(node => {
+                    const bg = window.getComputedStyle(node).backgroundImage;
                     return bg && bg !== 'none' && bg.includes('url(');
                 });
                 if (bgEl) {
@@ -127,28 +140,25 @@ def kraabi_keskus(page, keskus):
     keelatud = [
         "privaatsus", "küpsised", "kontakt", "lahtiolekuajad", "kuidas tulla",
         "kinkekaart", "vabad pinnad", "meist", "facebook", "instagram", "youtube",
-        "logi sisse", "ostukorv", "parkimine", "majajuht", "linkedin", "tiktok"
+        "logi sisse", "ostukorv", "parkimine", "majajuht", "linkedin", "tiktok",
+        "üldtingimused", "kasutustingimused", "uudiskiri", "tule tööle"
     ]
 
-    nahtud_lingid = set()
     nahtud_pealkirjad = set()
 
     for k in kaardid:
-        href = k["href"]
+        href = k["href"] or keskus["url"]
         tekst = k["tekst"]
         img_src = k["imgSrc"]
 
-        if href.rstrip("/") == keskus["url"].rstrip("/"):
-            continue
-        if href in nahtud_lingid:
-            continue
         if any(w in href.lower() or w in tekst.lower() for w in keelatud):
             continue
 
         read = [r.strip() for r in tekst.split("\n") if len(r.strip()) > 2]
         puhtad = [r for r in read if r.lower() not in [
             "pakkumine", "eripakkumine", "kampaania", "uus", "vaata lähemalt",
-            "loe lähemalt", "vaata pakkumist", "kõik pakkumised", "kõik kampaaniad"
+            "loe lähemalt", "loe rohkem", "loe vähem", "vaata pakkumist",
+            "kõik pakkumised", "kõik kampaaniad", "1. korrus", "2. korrus", "3. korrus"
         ]]
         if not puhtad:
             continue
@@ -164,14 +174,11 @@ def kraabi_keskus(page, keskus):
             pealkiri = puhtad[0][:120]
             kirjeldus = puhtad[0][:320]
 
-        voti = f"{keskus['name']}_{pealkiri.lower()}"
+        voti = f"{keskus['name']}_{pealkiri.lower()[:40]}"
         if voti in nahtud_pealkirjad:
             continue
-
-        nahtud_lingid.add(href)
         nahtud_pealkirjad.add(voti)
 
-        # Kui pilt on suhteline URL, teeme täislingiks
         if img_src and img_src.startswith("/"):
             domeen = "/".join(keskus["url"].split("/")[:3])
             img_src = domeen + img_src
