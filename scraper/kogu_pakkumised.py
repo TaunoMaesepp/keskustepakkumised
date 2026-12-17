@@ -1,4 +1,5 @@
 import json
+import os
 import re
 from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
@@ -9,6 +10,7 @@ KESKUSED = [
     {"name": "Rocca al Mare", "city": "Tallinn", "url": "https://www.roccaalmare.ee/pakkumised/", "type": "citycon"},
     {"name": "Kristiine Keskus", "city": "Tallinn", "url": "https://www.kristiinekeskus.ee/pakkumised", "type": "citycon"},
     {"name": "Lasnamäe Centrum", "city": "Tallinn", "url": "https://lasnamaecentrum.ee/pakkumised/", "type": "custom"},
+    {"name": "Solaris", "city": "Tallinn", "url": "https://solaris.ee/pakkumised/", "type": "custom"},
     {"name": "Nautica", "city": "Tallinn", "url": "https://www.nautica.ee/pakkumised/", "type": "custom"},
     {"name": "Järve Keskus", "city": "Tallinn", "url": "https://jarvekeskus.ee/pakkumised/", "type": "custom"},
     {"name": "Magistral", "city": "Tallinn", "url": "https://magistral.ee/pakkumised/", "type": "custom"},
@@ -54,10 +56,10 @@ def leia_allahindlus(tekst):
 
 def kraabi_keskus(page, keskus):
     pakkumised_dict = {}
-    page.goto(keskus["url"], timeout=25000, wait_until="domcontentloaded")
-    page.wait_for_timeout(3000)
+    page.goto(keskus["url"], timeout=45000, wait_until="domcontentloaded")
+    page.wait_for_timeout(4500 if keskus["type"] in ["astri", "custom", "eften"] else 3500)
 
-    for btn_text in ["Nõustun", "Luba kõik", "Accept", "Selge", "Sain aru", "OK", "Olgu"]:
+    for btn_text in ["Nõustun", "Luba kõik", "Accept", "Accept all", "Selge", "Sain aru", "OK", "Olgu"]:
         try:
             btn = page.locator(f"button:has-text('{btn_text}')").first
             if btn.is_visible(timeout=300):
@@ -66,7 +68,7 @@ def kraabi_keskus(page, keskus):
         except Exception:
             pass
 
-    for pos in [1000, 2200, 3500, 5000]:
+    for pos in [1000, 2200, 3500, 5000, 6500]:
         page.mouse.wheel(0, pos)
         page.wait_for_timeout(500)
 
@@ -114,12 +116,12 @@ def kraabi_keskus(page, keskus):
         }
 
         const tulemused = [];
-        const selektorid = 'article, [class*="offer"], [class*="campaign"], [class*="pakkumi"], [class*="kampaani"], [class*="card"], main a, .content a';
+        const selektorid = 'article, [class*="offer"], [class*="campaign"], [class*="pakkumi"], [class*="kampaani"], [class*="card"], [class*="item"], [class*="promo"], main a, section a, .content a';
         const elemendid = Array.from(document.querySelectorAll(selektorid));
 
         for (const el of elemendid) {
             const tekst = (el.innerText || '').trim();
-            if (tekst.length < 15 || tekst.length > 1200) continue;
+            if (tekst.length < 10 || tekst.length > 1200) continue;
             if (el.tagName === 'NAV' || el.closest('header, footer, nav')) continue;
 
             let href = '';
@@ -173,7 +175,7 @@ def kraabi_keskus(page, keskus):
             pealkiri = puhtad[1][:120]
             kirjeldus = " • ".join(puhtad[1:])[:320]
         else:
-            if len(puhtad[0]) < 15:
+            if len(puhtad[0]) < 10:
                 continue
             pood = keskus["name"]
             pealkiri = puhtad[0][:120]
@@ -218,6 +220,20 @@ def main():
     koik_pakkumised = []
     aruande_read = []
 
+    # Laeme eelmise käivituse pakkumised varukoopiaks
+    vanad_keskuse_kaupa = {}
+    json_tee = "data/pakkumised.json"
+    if os.path.exists(json_tee):
+        try:
+            with open(json_tee, "r", encoding="utf-8") as f:
+                vana_data = json.load(f)
+            for item in vana_data.get("offers", []):
+                m = item.get("mall", "")
+                if m:
+                    vanad_keskuse_kaupa.setdefault(m, []).append(item)
+        except Exception as e:
+            print(f"Hoiatus: eelmist faili ei õnnestunud lugeda: {e}")
+
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -227,15 +243,31 @@ def main():
         page = context.new_page()
 
         for keskus in KESKUSED:
-            print(f"Kogun: {keskus['name']}...")
+            nimi = keskus["name"]
+            print(f"Kogun: {nimi}...")
             try:
                 leitud = kraabi_keskus(page, keskus)
-                koik_pakkumised.extend(leitud)
-                aruande_read.append(f"{keskus['name']}: {len(leitud)} pakkumist")
-                print(f"  -> {len(leitud)} pakkumist")
+                if len(leitud) > 0:
+                    koik_pakkumised.extend(leitud)
+                    aruande_read.append(f"{nimi}: {len(leitud)} pakkumist")
+                    print(f"  -> {len(leitud)} pakkumist")
+                elif nimi in vanad_keskuse_kaupa:
+                    vanad = vanad_keskuse_kaupa[nimi]
+                    koik_pakkumised.extend(vanad)
+                    aruande_read.append(f"{nimi}: 0 uut (säilitati {len(vanad)} eelmist)")
+                    print(f"  -> 0 uut, säilitati {len(vanad)} eelmist")
+                else:
+                    aruande_read.append(f"{nimi}: 0 pakkumist")
+                    print("  -> 0 pakkumist")
             except Exception as e:
-                aruande_read.append(f"{keskus['name']}: VIGA ({str(e)[:60]})")
-                print(f"  -> Viga: {e}")
+                if nimi in vanad_keskuse_kaupa:
+                    vanad = vanad_keskuse_kaupa[nimi]
+                    koik_pakkumised.extend(vanad)
+                    aruande_read.append(f"{nimi}: VIGA (säilitati {len(vanad)} eelmist)")
+                    print(f"  -> Viga ({e}), säilitati {len(vanad)} eelmist")
+                else:
+                    aruande_read.append(f"{nimi}: VIGA ({str(e)[:60]})")
+                    print(f"  -> Viga: {e}")
 
         browser.close()
 
@@ -249,7 +281,7 @@ def main():
         "offers": koik_pakkumised
     }
 
-    with open("data/pakkumised.json", "w", encoding="utf-8") as f:
+    with open(json_tee, "w", encoding="utf-8") as f:
         json.dump(valjund, f, ensure_ascii=False, indent=2)
     print(f"Valmis! Kokku {len(koik_pakkumised)} pakkumist.")
 
