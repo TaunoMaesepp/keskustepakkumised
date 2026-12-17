@@ -1,10 +1,10 @@
 {
-  "updated_at": "17.12.2026 kell 13:12 UTC",
-  "count": 640,
+  "updated_at": "17.12.2026 kell 13:38 UTC",
+  "count": 664,
   "summary": [
     "Ülemiste Keskus: 28 pakkumist",
     "Viru Keskus: 7 pakkumist",
-    "Rocca al Mare: 150 pakkumist",
+    "Rocca al Mare: VIGA (säilitati 150 eelmist)",
     "Kristiine Keskus: 67 pakkumist",
     "Lasnamäe Centrum: 36 pakkumist",
     "Solaris: 0 pakkumist",
@@ -15,12 +15,12 @@
     "Tartu Kaubamaja: 9 pakkumist",
     "Tasku Keskus: 20 pakkumist",
     "Pärnu Keskus: 12 pakkumist",
-    "Kaubamajakas: 62 pakkumist",
+    "Kaubamajakas: 0 uut (säilitati 62 eelmist)",
     "Port Artur 2: 22 pakkumist",
     "Astri Keskus: 9 pakkumist",
     "Fama Keskus: 9 pakkumist",
     "Uku Keskus: 10 pakkumist",
-    "Pargi Keskus: 0 pakkumist",
+    "Pargi Keskus: 24 pakkumist",
     "Põhjakeskus: 27 pakkumist",
     "Kagukeskus: 1 pakkumist",
     "Auriga: 3 pakkumist",
@@ -448,7 +448,7 @@
     {
       "mall": "Viru Keskus",
       "city": "Tallinn",
-      "store": "163",
+      "store": "170",
       "category": "Muu",
       "title": "Vaba parkimiskohta",
       "description": "Vaba parkimiskohta • Est • Eng • Otsi • Menüü",
@@ -476,8 +476,8 @@
       "city": "Tallinn",
       "store": "EstEng",
       "category": "Muu",
-      "title": "163",
-      "description": "163 • Vaba parkimiskohta",
+      "title": "170",
+      "description": "170 • Vaba parkimiskohta",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://virukeskus.com/wp/wp-content/themes/virukeskus/assets/images/icons/icon-facebook.svg",
@@ -3880,40 +3880,40 @@
     {
       "mall": "Nautica",
       "city": "Tallinn",
-      "store": "NORMAN-OPTIKA",
-      "category": "Ilu ja tervis",
-      "title": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%!",
-      "description": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
-      "discount": "50%soodsam",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kingi-sara-koik-prilliraamid-2050-soodsamalt-ja-prilliklaasid-kuni-30/",
-      "id": 297
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "DEICHMANN",
-      "category": "Jalatsid",
-      "title": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodust",
-      "description": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodustust! • Pakkumine kehtib kuni 21.12.2026",
+      "store": "PEPCO",
+      "category": "Kodu ja sisustus",
+      "title": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁",
+      "description": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁 • Pakkumine kehtib kuni 23.12.2026",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/otsid-kingitust-voi-soovid-lihtsalt-oma-kodujalatseid-uuendada-nuud-saad-kogu-kodujalatsite-valikult-lausa-20-soodustust/",
-      "id": 298
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/tee-oma-kodust-kaunis-joulupesa-kulasta-pepcot-ja-loo-hubane-puhadeatmosfaar-soodsa-hinnaga/",
+      "id": 297
     },
     {
       "mall": "Nautica",
       "city": "Tallinn",
       "store": "LCOSMETICS",
       "category": "Muu",
-      "title": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%!",
-      "description": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%! • Pakkumine kehtib kuni 31.12.2026",
+      "title": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12.",
+      "description": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12. • Pakkumine kehtib kuni 31.12.2026",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/detsembris-koik-holika-holika-tooted-kliendikaardiga-25/",
+      "sourceUrl": "https://www.nautica.ee/offer/kui-ostad-kaks-voi-rohkem-kangas-voi-hudrogeelmaski-saad-30-soodustust-pakkumine-kehtib-kliendikaardiga-213112/",
+      "id": 298
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "NORMAN-OPTIKA",
+      "category": "Ilu ja tervis",
+      "title": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%!",
+      "description": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
+      "discount": "50%soodsam",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koik-prilliraamid-2050-soodsamalt-prilliklaasid-kuni-30-pakkumine-kehtib-1611030127/",
       "id": 299
     },
     {
@@ -3932,80 +3932,15 @@
     {
       "mall": "Nautica",
       "city": "Tallinn",
-      "store": "NORMAN-OPTIKA",
-      "category": "Ilu ja tervis",
-      "title": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%!",
-      "description": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
-      "discount": "50%soodsam",
+      "store": "PETCITY",
+      "category": "Muu",
+      "title": "Säästa kuni 30%! Pakkumine kehtib 9.–24. detsembrini PetCity kauplustes ja e-poes.",
+      "description": "Säästa kuni 30%! Pakkumine kehtib 9.–24. detsembrini PetCity kauplustes ja e-poes. • Pakkumine kehtib kuni 24.12.2026",
+      "discount": "kuni30%",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koik-prilliraamid-2050-soodsamalt-prilliklaasid-kuni-30-pakkumine-kehtib-1611030127/",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/petcity.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/saasta-kuni-30-pakkumine-kehtib-924-detsembrini-petcity-kauplustes-ja-e-poes/",
       "id": 301
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "TAKKO FASHION",
-      "category": "Muu",
-      "title": "Paljud hooajatooted 10.–31. detsembrini allahindlusega!",
-      "description": "Paljud hooajatooted 10.–31. detsembrini allahindlusega! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/takko.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/paljud-hooajatooted-1031-detsembrini-allahindlusega/",
-      "id": 302
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "HESBURGER",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 €",
-      "description": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 € • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/hesburger.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kauaoodatud-ja-imemaitsev-krobe-kalafileeburger-nuud-koigis-hesburgeri-restoranides-see-on-imeline-kooslus-mille-loovad-pehme-burgerikukkel-krobe-kalafilee-cheddari-juust-varske-jaasalat-rostitud-sibu/",
-      "id": 303
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "ALPAKA",
-      "category": "Muu",
-      "title": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke!",
-      "description": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2025/05/alpaka.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koige-soojemad-pakkumised-ikka-alpakast-detsembris-teenindame-eelisjarjekorras-koiki-pakapikke/",
-      "id": 304
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "PEPCO",
-      "category": "Kodu ja sisustus",
-      "title": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁",
-      "description": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁 • Pakkumine kehtib kuni 23.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/tee-oma-kodust-kaunis-joulupesa-kulasta-pepcot-ja-loo-hubane-puhadeatmosfaar-soodsa-hinnaga/",
-      "id": 305
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "NORMAN-OPTIKA",
-      "category": "Ilu ja tervis",
-      "title": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini.",
-      "description": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini. • Pakkumine kehtib kuni 10.01.2027",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kingi-nagemine-kui-ostad-100-e-kinkekaardi-kingime-20-e-juurde-pakkumine-kehtib-kuni-10-jaanuarini/",
-      "id": 306
     },
     {
       "mall": "Nautica",
@@ -4018,46 +3953,33 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
       "sourceUrl": "https://www.nautica.ee/offer/osta-2-kampaanias-osalevat-joulutoodet-ja-saad-20-soodustust-ostes-3-toodet-saad-30-soodustust-ning-ostes-4-voi-rohkem-toodet-saad-lausa-40-soodustust/",
-      "id": 307
+      "id": 302
     },
     {
       "mall": "Nautica",
       "city": "Tallinn",
-      "store": "LCOSMETICS",
+      "store": "ALPAKA",
       "category": "Muu",
-      "title": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12.",
-      "description": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12. • Pakkumine kehtib kuni 20.12.2026",
+      "title": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke!",
+      "description": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke! • Pakkumine kehtib kuni 31.12.2026",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koik-kinkekomplektid-30-pakkumine-kehtib-112012/",
-      "id": 308
+      "image": "https://www.nautica.ee/wp-content/uploads/2025/05/alpaka.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koige-soojemad-pakkumised-ikka-alpakast-detsembris-teenindame-eelisjarjekorras-koiki-pakapikke/",
+      "id": 303
     },
     {
       "mall": "Nautica",
       "city": "Tallinn",
-      "store": "LCOSMETICS",
-      "category": "Muu",
-      "title": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12.",
-      "description": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12. • Pakkumine kehtib kuni 31.12.2026",
+      "store": "HESBURGER",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 €",
+      "description": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 € • Pakkumine kehtib kuni 31.12.2026",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kui-ostad-kaks-voi-rohkem-kangas-voi-hudrogeelmaski-saad-30-soodustust-pakkumine-kehtib-kliendikaardiga-213112/",
-      "id": 309
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "PETCITY",
-      "category": "Muu",
-      "title": "Säästa kuni 30%! Pakkumine kehtib 9.–24. detsembrini PetCity kauplustes ja e-poes.",
-      "description": "Säästa kuni 30%! Pakkumine kehtib 9.–24. detsembrini PetCity kauplustes ja e-poes. • Pakkumine kehtib kuni 24.12.2026",
-      "discount": "kuni30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/petcity.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/saasta-kuni-30-pakkumine-kehtib-924-detsembrini-petcity-kauplustes-ja-e-poes/",
-      "id": 310
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/hesburger.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kauaoodatud-ja-imemaitsev-krobe-kalafileeburger-nuud-koigis-hesburgeri-restoranides-see-on-imeline-kooslus-mille-loovad-pehme-burgerikukkel-krobe-kalafilee-cheddari-juust-varske-jaasalat-rostitud-sibu/",
+      "id": 304
     },
     {
       "mall": "Nautica",
@@ -4070,7 +3992,59 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2018/07/miniso_logo.svg",
       "sourceUrl": "https://www.nautica.ee/offer/leia-kingitused-minisost-120-detsembrini-koik-joulutooted-25/",
-      "id": 311
+      "id": 305
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "TAKKO FASHION",
+      "category": "Muu",
+      "title": "Paljud hooajatooted 10.–31. detsembrini allahindlusega!",
+      "description": "Paljud hooajatooted 10.–31. detsembrini allahindlusega! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/takko.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/paljud-hooajatooted-1031-detsembrini-allahindlusega/",
+      "id": 306
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "LCOSMETICS",
+      "category": "Muu",
+      "title": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%!",
+      "description": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/detsembris-koik-holika-holika-tooted-kliendikaardiga-25/",
+      "id": 307
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "NORMAN-OPTIKA",
+      "category": "Ilu ja tervis",
+      "title": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%!",
+      "description": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
+      "discount": "50%soodsam",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kingi-sara-koik-prilliraamid-2050-soodsamalt-ja-prilliklaasid-kuni-30/",
+      "id": 308
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "DEICHMANN",
+      "category": "Jalatsid",
+      "title": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodust",
+      "description": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodustust! • Pakkumine kehtib kuni 21.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/otsid-kingitust-voi-soovid-lihtsalt-oma-kodujalatseid-uuendada-nuud-saad-kogu-kodujalatsite-valikult-lausa-20-soodustust/",
+      "id": 309
     },
     {
       "mall": "Nautica",
@@ -4083,6 +4057,32 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2015/11/sydame-apteek.svg",
       "sourceUrl": "https://www.nautica.ee/offer/valitud-ilu-ja-tervisetooted-joulukuul-kuni-50-soodsamalt/",
+      "id": 310
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "NORMAN-OPTIKA",
+      "category": "Ilu ja tervis",
+      "title": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini.",
+      "description": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini. • Pakkumine kehtib kuni 10.01.2027",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kingi-nagemine-kui-ostad-100-e-kinkekaardi-kingime-20-e-juurde-pakkumine-kehtib-kuni-10-jaanuarini/",
+      "id": 311
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "LCOSMETICS",
+      "category": "Muu",
+      "title": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12.",
+      "description": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12. • Pakkumine kehtib kuni 20.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koik-kinkekomplektid-30-pakkumine-kehtib-112012/",
       "id": 312
     },
     {
@@ -7297,6 +7297,318 @@
       "id": 559
     },
     {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #1",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797508851.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 560
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #2",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797325973.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 561
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #3",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797318313.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 562
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #4",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797246805.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 563
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #5",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797246780.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 564
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #6",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796970105.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 565
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #7",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796388501.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 566
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #8",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796388425.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 567
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #9",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796204225.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 568
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #10",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796202122.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 569
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #11",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796202085.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 570
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #12",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796124400.png",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 571
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #13",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796124379.png",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 572
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #14",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796123994.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 573
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #15",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796123980.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 574
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #16",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796021042.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 575
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #17",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795778308.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 576
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #18",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795778292.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 577
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #19",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795674629.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 578
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #20",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793878808.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 579
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #21",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793701310.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 580
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #22",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793615900.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 581
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #23",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1791274410.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 582
+    },
+    {
+      "mall": "Pargi Keskus",
+      "city": "Jõhvi",
+      "store": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonn",
+      "category": "Muu",
+      "title": "Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumine #24",
+      "description": "Vaata Kampaaniad\nParimad Sooduspakkumised Jõhvi Piirkonnas kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1780056065.jpg",
+      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
+      "id": 583
+    },
+    {
       "mall": "Põhjakeskus",
       "city": "Rakvere",
       "store": "Kampaaniad",
@@ -7307,7 +7619,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/joulujook_uus-1-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/16-2712-joulujook/",
-      "id": 560
+      "id": 584
     },
     {
       "mall": "Põhjakeskus",
@@ -7320,7 +7632,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/joulujook_uus-1-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/16-2712-joulujook/",
-      "id": 561
+      "id": 585
     },
     {
       "mall": "Põhjakeskus",
@@ -7333,7 +7645,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/900x900_EE_footwear-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/10-2412-osta-2-paari-jalanousid-ja-saad-odavama-70/",
-      "id": 562
+      "id": 586
     },
     {
       "mall": "Põhjakeskus",
@@ -7346,7 +7658,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/900x900_EE_2-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/11-3112-koik-kotid-kohvrid-ja-seljakotid-50/",
-      "id": 563
+      "id": 587
     },
     {
       "mall": "Põhjakeskus",
@@ -7359,7 +7671,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Rocca-Rakvere-800x800-detsember-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/14-3112-koik-diivanid-ja-tugitoolid-vahemalt-20/",
-      "id": 564
+      "id": 588
     },
     {
       "mall": "Põhjakeskus",
@@ -7372,7 +7684,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/MULTIBUY_christmas_ALL-XMAS-ITEMS_PLA-A_1080x1080_EE-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/11-1912-allahindluste-laviin-kuni-40/",
-      "id": 565
+      "id": 589
     },
     {
       "mall": "Põhjakeskus",
@@ -7385,7 +7697,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/EV_raamid-klaasid_1200x1200-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/1112-2802-raamid-voi-klaasid-50/",
-      "id": 566
+      "id": 590
     },
     {
       "mall": "Põhjakeskus",
@@ -7398,7 +7710,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Goldtime_SH_Dets2026_800x800px_EST-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/11-2012-suur-hinnasadu-20/",
-      "id": 567
+      "id": 591
     },
     {
       "mall": "Põhjakeskus",
@@ -7411,7 +7723,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Pohjakeskus-1-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/10-1412-koik-kodujalatsid-20/",
-      "id": 568
+      "id": 592
     },
     {
       "mall": "Põhjakeskus",
@@ -7424,7 +7736,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Rocca-Rakvere-800x800-ehted-30-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/09-3112-koik-jouluehted-30/",
-      "id": 569
+      "id": 593
     },
     {
       "mall": "Põhjakeskus",
@@ -7437,7 +7749,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/lego_xmas_1080x1080_ee-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/0312-0401-valitud-lego-komplektid-30/",
-      "id": 570
+      "id": 594
     },
     {
       "mall": "Põhjakeskus",
@@ -7450,7 +7762,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/pausikarp-suur_25.11-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/pausikarp-rohkem-aega-olla-pariselt-kohal/",
-      "id": 571
+      "id": 595
     },
     {
       "mall": "Põhjakeskus",
@@ -7463,7 +7775,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/ripsmetussid-1080x1080-1-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-koik-ripsmetusid-25-2/",
-      "id": 572
+      "id": 596
     },
     {
       "mall": "Põhjakeskus",
@@ -7476,7 +7788,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Detsembri-Kuujoogi-Cappuccino-Reklaam-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-kuujook-white-dream-cappuccino/",
-      "id": 573
+      "id": 597
     },
     {
       "mall": "Põhjakeskus",
@@ -7489,7 +7801,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/pusik_uld-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-pusikliendi-pakkumised-kuni-30/",
-      "id": 574
+      "id": 598
     },
     {
       "mall": "Põhjakeskus",
@@ -7502,7 +7814,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Pohjakeskus-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-valitud-tooted-kuni-50/",
-      "id": 575
+      "id": 599
     },
     {
       "mall": "Põhjakeskus",
@@ -7515,7 +7827,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/EST_DEC26_shopping-centres-banner_900x900px-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-hesbirgeri-kuupakkumine-kalafileeburger/",
-      "id": 576
+      "id": 600
     },
     {
       "mall": "Põhjakeskus",
@@ -7528,20 +7840,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/2-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/jenny-nine-westi-ja-gino-rossi-parfuumikollektsioon/",
-      "id": 577
-    },
-    {
-      "mall": "Põhjakeskus",
-      "city": "Rakvere",
-      "store": "Põhjakeskus",
-      "category": "Muu",
-      "title": "01.-31.12 Kogu tootevalik -20%",
-      "description": "01.-31.12 Kogu tootevalik -20%",
-      "discount": "-20%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/ilusaimad-jouluhinnad-002-500x500.png",
-      "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-kogu-tootevalik-20/",
-      "id": 578
+      "id": 601
     },
     {
       "mall": "Põhjakeskus",
@@ -7554,7 +7853,20 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/1-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-joulukingid-sokisahtlist/",
-      "id": 579
+      "id": 602
+    },
+    {
+      "mall": "Põhjakeskus",
+      "city": "Rakvere",
+      "store": "Põhjakeskus",
+      "category": "Muu",
+      "title": "01.-31.12 Kogu tootevalik -20%",
+      "description": "01.-31.12 Kogu tootevalik -20%",
+      "discount": "-20%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/ilusaimad-jouluhinnad-002-500x500.png",
+      "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-kogu-tootevalik-20/",
+      "id": 603
     },
     {
       "mall": "Põhjakeskus",
@@ -7567,7 +7879,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Apotheka_Kingi_ilu_ja_tervist_2026_detsember_900x900px-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-ilu-ja-tervisetooted-kuni-50/",
-      "id": 580
+      "id": 604
     },
     {
       "mall": "Põhjakeskus",
@@ -7580,7 +7892,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/1080x1080-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-2412-ideaalis-24-paeva-iluullatusi/",
-      "id": 581
+      "id": 605
     },
     {
       "mall": "Põhjakeskus",
@@ -7593,7 +7905,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/10/bztACiA-1-500x500.jpeg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/211-3112-raamid-kuni-75-voi-prilliklaasid-kuni-50-2/",
-      "id": 582
+      "id": 606
     },
     {
       "mall": "Põhjakeskus",
@@ -7606,7 +7918,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/RahvaRaamat_joulud_2026_1080x1080px-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/1711-0401-parim-kink-on-raamat/",
-      "id": 583
+      "id": 607
     },
     {
       "mall": "Põhjakeskus",
@@ -7619,7 +7931,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Rocca-Rakvere-800x800-1-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/06-11-3112-puhade-ootel-pakkumised-kuni-50/",
-      "id": 584
+      "id": 608
     },
     {
       "mall": "Põhjakeskus",
@@ -7632,7 +7944,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Juku-xmas-1080x1080-EE-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/0611-0401-sajad-manguasjad-kuni-50/",
-      "id": 585
+      "id": 609
     },
     {
       "mall": "Põhjakeskus",
@@ -7645,7 +7957,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Xmas-catalogue-1080x1080-EE-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/juku-joulukataloog-on-kohal/",
-      "id": 586
+      "id": 610
     },
     {
       "mall": "Kagukeskus",
@@ -7658,7 +7970,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.kagukeskus.ee/wp-content/uploads/2017/10/Untitled-768x432.jpg",
       "sourceUrl": "https://www.kagukeskus.ee/i-korrus/rahva-raamat/",
-      "id": 587
+      "id": 611
     },
     {
       "mall": "Auriga",
@@ -7671,7 +7983,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://auriga.ee/kinkekaardid/",
-      "id": 588
+      "id": 612
     },
     {
       "mall": "Auriga",
@@ -7684,7 +7996,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://auriga.ee/auriga/",
-      "id": 589
+      "id": 613
     },
     {
       "mall": "Auriga",
@@ -7697,7 +8009,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://auriga.ee/auriga/bussigraafik/",
-      "id": 590
+      "id": 614
     },
     {
       "mall": "Viimsi Keskus",
@@ -7710,7 +8022,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0004_Selver.png",
       "sourceUrl": "https://viimsikeskus.ee/pakkumised/",
-      "id": 591
+      "id": 615
     },
     {
       "mall": "Viimsi Keskus",
@@ -7723,7 +8035,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0004_Selver.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/hea-mote-head-pakkumised/",
-      "id": 592
+      "id": 616
     },
     {
       "mall": "Viimsi Keskus",
@@ -7736,7 +8048,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0004_Selver.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/hea-mote-head-pakkumised/",
-      "id": 593
+      "id": 617
     },
     {
       "mall": "Viimsi Keskus",
@@ -7749,7 +8061,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/0016_GoldTome.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/suur-hinnasadu-30/",
-      "id": 594
+      "id": 618
     },
     {
       "mall": "Viimsi Keskus",
@@ -7762,7 +8074,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/0005_ProOptika.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/raamid-voi-klaasid-50/",
-      "id": 595
+      "id": 619
     },
     {
       "mall": "Viimsi Keskus",
@@ -7775,7 +8087,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0014_MakeYourID.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/laste-juukseloikus-al-18-e/",
-      "id": 596
+      "id": 620
     },
     {
       "mall": "Viimsi Keskus",
@@ -7788,7 +8100,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/pakkumised/",
-      "id": 597
+      "id": 621
     },
     {
       "mall": "Viimsi Keskus",
@@ -7801,7 +8113,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/p-n-kingituseks-1-tund-bowlingut/",
-      "id": 598
+      "id": 622
     },
     {
       "mall": "Viimsi Keskus",
@@ -7814,7 +8126,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/laste-bowlingupakett-e-r-25/",
-      "id": 599
+      "id": 623
     },
     {
       "mall": "Viimsi Keskus",
@@ -7827,7 +8139,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/e-n-toidumenuu-sooduskoodiga-30/",
-      "id": 600
+      "id": 624
     },
     {
       "mall": "Viimsi Keskus",
@@ -7840,7 +8152,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/pasta-carbonara-coca-cola-12-e/",
-      "id": 601
+      "id": 625
     },
     {
       "mall": "Viimsi Keskus",
@@ -7853,7 +8165,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/apollo-klubi-liikmetele-risotto-funghi-vaid-990-e/",
-      "id": 602
+      "id": 626
     },
     {
       "mall": "Viimsi Keskus",
@@ -7866,7 +8178,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/opilastele-e-r-kella-14-17-lemmikroad-vaid-6-50-e/",
-      "id": 603
+      "id": 627
     },
     {
       "mall": "Viimsi Keskus",
@@ -7879,7 +8191,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/e-r-lounapakkumised-al-750-e/",
-      "id": 604
+      "id": 628
     },
     {
       "mall": "Keila Keskus",
@@ -7892,7 +8204,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/sportlandis-on-alanud-ostufestival/?from=2410",
-      "id": 605
+      "id": 629
     },
     {
       "mall": "Keila Keskus",
@@ -7905,7 +8217,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/instrumentariumi-pakkumine/?from=2410",
-      "id": 606
+      "id": 630
     },
     {
       "mall": "Keila Keskus",
@@ -7918,7 +8230,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/coop_nadalapakkumine/?from=2410",
-      "id": 607
+      "id": 631
     },
     {
       "mall": "Keila Keskus",
@@ -7931,7 +8243,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/suur-hinnasadu/?from=2410",
-      "id": 608
+      "id": 632
     },
     {
       "mall": "Keila Keskus",
@@ -7944,7 +8256,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/vaarikate-eriseanss-seatapp/?from=2410",
-      "id": 609
+      "id": 633
     },
     {
       "mall": "Keila Keskus",
@@ -7957,7 +8269,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/ideaal-kosmeetika-pakkumised/?from=2410",
-      "id": 610
+      "id": 634
     },
     {
       "mall": "Keila Keskus",
@@ -7970,7 +8282,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/joulukink-apollo-kinost/?from=2410",
-      "id": 611
+      "id": 635
     },
     {
       "mall": "Keila Keskus",
@@ -7983,7 +8295,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/apollo-kinos-swedbanki-teisipaev/?from=2410",
-      "id": 612
+      "id": 636
     },
     {
       "mall": "Keila Keskus",
@@ -7996,7 +8308,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/rikets-lilled-puhade-ootus-algab-siit/?from=2410",
-      "id": 613
+      "id": 637
     },
     {
       "mall": "Keila Keskus",
@@ -8009,7 +8321,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/kingisoovid-taituvad-apollos/?from=2410",
-      "id": 614
+      "id": 638
     },
     {
       "mall": "Keila Keskus",
@@ -8022,7 +8334,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/monk_pidupaevakombo/?from=2410",
-      "id": 615
+      "id": 639
     },
     {
       "mall": "Keila Keskus",
@@ -8035,7 +8347,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/poke-bowl/?from=2410",
-      "id": 616
+      "id": 640
     },
     {
       "mall": "Keila Keskus",
@@ -8048,7 +8360,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/kinopilet_monk/?from=2410",
-      "id": 617
+      "id": 641
     },
     {
       "mall": "Keila Keskus",
@@ -8061,7 +8373,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/trenn_tehtud/?from=2410",
-      "id": 618
+      "id": 642
     },
     {
       "mall": "Keila Keskus",
@@ -8074,7 +8386,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/koolikombo_roccos/?from=2410",
-      "id": 619
+      "id": 643
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8087,7 +8399,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/12/1512%D0%94%D0%95%D0%9ATC_BANERI_w51_DEC_II_524-x-524_EE.jpg",
       "sourceUrl": "javascript:;",
-      "id": 620
+      "id": 644
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8100,7 +8412,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/12/1512ДЕКTC_BANERI_w51_DEC_II_524-x-524_EE.jpg",
       "sourceUrl": "javascript:;",
-      "id": 621
+      "id": 645
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8113,7 +8425,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/12/11DECGoldtime_SH_Dets2026_1080x1080px_EST.jpg",
       "sourceUrl": "javascript:;",
-      "id": 622
+      "id": 646
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8126,7 +8438,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/11/NOW2026-11-30-Humana-uus-kaup-koduleht.png",
       "sourceUrl": "javascript:;",
-      "id": 623
+      "id": 647
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8139,7 +8451,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/11/NOW2026-11-30-Humana-uus-kaup-koduleht.png",
       "sourceUrl": "javascript:;",
-      "id": 624
+      "id": 648
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8152,7 +8464,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/11/NOW2026-11-30-Humana-uus-kaup-koduleht.png",
       "sourceUrl": "javascript:;",
-      "id": 625
+      "id": 649
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8165,7 +8477,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/PEPCO.P05_06_Newness_SM_Master_Line-1_PLA-A_1x1_EE.jpg",
       "sourceUrl": "javascript:;",
-      "id": 626
+      "id": 650
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8178,7 +8490,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/PEPCO.P05_06_Newness_SM_Master_Line-1_PLA-A_1x1_EE.jpg",
       "sourceUrl": "javascript:;",
-      "id": 627
+      "id": 651
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8191,7 +8503,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/PEPCO.P05_06_Newness_SM_Master_Line-1_PLA-A_1x1_EE.jpg",
       "sourceUrl": "javascript:;",
-      "id": 628
+      "id": 652
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8204,7 +8516,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/PEPCO.P05_06_Newness_SM_Master_Line-1_PLA-A_1x1_EE.jpg",
       "sourceUrl": "javascript:;",
-      "id": 629
+      "id": 653
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8217,7 +8529,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/NEWTC_baneri_bedlinen_EE_524-x-524.jpg",
       "sourceUrl": "javascript:;",
-      "id": 630
+      "id": 654
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8230,7 +8542,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/NEWTC_baneri_bedlinen_EE_524-x-524.jpg",
       "sourceUrl": "javascript:;",
-      "id": 631
+      "id": 655
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8243,7 +8555,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/NEWTC_baneri_bedlinen_EE_524-x-524.jpg",
       "sourceUrl": "javascript:;",
-      "id": 632
+      "id": 656
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8256,7 +8568,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/NEWTC_baneri_bedlinen_EE_524-x-524.jpg",
       "sourceUrl": "javascript:;",
-      "id": 633
+      "id": 657
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8269,7 +8581,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/1080x1080.png",
       "sourceUrl": "javascript:;",
-      "id": 634
+      "id": 658
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8282,7 +8594,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/1080x1080.png",
       "sourceUrl": "javascript:;",
-      "id": 635
+      "id": 659
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8295,7 +8607,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/1080x1080.png",
       "sourceUrl": "javascript:;",
-      "id": 636
+      "id": 660
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8308,7 +8620,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/07/3.Digital_NPZ_21_2026.07-3-karusele-LT.jpeg",
       "sourceUrl": "javascript:;",
-      "id": 637
+      "id": 661
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8321,7 +8633,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/07/3.Digital_NPZ_21_2026.07-3-karusele-LT.jpeg",
       "sourceUrl": "javascript:;",
-      "id": 638
+      "id": 662
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8334,7 +8646,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/07/3.Digital_NPZ_21_2026.07-3-karusele-LT.jpeg",
       "sourceUrl": "javascript:;",
-      "id": 639
+      "id": 663
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -8347,7 +8659,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/06/K0206upong-1080x1080-1.png",
       "sourceUrl": "javascript:;",
-      "id": 640
+      "id": 664
     }
   ]
 }
