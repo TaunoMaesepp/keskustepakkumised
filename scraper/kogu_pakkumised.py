@@ -52,37 +52,24 @@ def leia_allahindlus(tekst):
     match = re.search(r'(-\s*\d+\s*%|−\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*[-−]?\s*\d+\s*%|2\s*=\s*3|1\s*\+\s*1)', tekst, re.IGNORECASE)
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
-def ava_leht(page, url):
-    for katse in range(2):
-        try:
-            page.goto(url, timeout=90000, wait_until="domcontentloaded")
-            return
-        except Exception as e:
-            if katse == 1:
-                raise e
-            page.wait_for_timeout(3000)
-
 def kraabi_keskus(page, keskus):
     pakkumised = []
-    ava_leht(page, keskus["url"])
-
-    if keskus["type"] == "astri":
-        page.wait_for_timeout(7000)
-    else:
-        page.wait_for_timeout(5000)
+    # Range 25-sekundiline piirang, et üks aeglane leht ei blokeeriks kogu tööd
+    page.goto(keskus["url"], timeout=25000, wait_until="domcontentloaded")
+    page.wait_for_timeout(3000)
 
     for btn_text in ["Nõustun", "Luba kõik", "Accept", "Selge", "Sain aru", "OK", "Olgu"]:
         try:
             btn = page.locator(f"button:has-text('{btn_text}')").first
-            if btn.is_visible(timeout=400):
+            if btn.is_visible(timeout=300):
                 btn.click()
-                page.wait_for_timeout(400)
+                page.wait_for_timeout(300)
         except Exception:
             pass
 
-    for pos in [800, 1800, 3000, 4500, 6000]:
+    for pos in [1000, 2500, 4000]:
         page.mouse.wheel(0, pos)
-        page.wait_for_timeout(700)
+        page.wait_for_timeout(400)
 
     kaardid = page.evaluate("""() => {
         const tulemused = [];
@@ -211,7 +198,7 @@ def main():
                 aruande_read.append(f"{keskus['name']}: {len(leitud)} pakkumist")
                 print(f"  -> {len(leitud)} pakkumist")
             except Exception as e:
-                aruande_read.append(f"{keskus['name']}: VIGA ({str(e)[:80]})")
+                aruande_read.append(f"{keskus['name']}: VIGA ({str(e)[:60]})")
                 print(f"  -> Viga: {e}")
 
         browser.close()
