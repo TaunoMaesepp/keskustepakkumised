@@ -121,6 +121,12 @@ def kraabi_keskus(page, keskus):
                 const esimene = source.srcset.split(',')[0].trim().split(' ')[0];
                 if (esimene && !esimene.startsWith('data:')) return esimene;
             }
+            const styleEl = konteiner.querySelector('[style*="background-image"], [style*="url("]');
+            if (styleEl) {
+                const st = styleEl.getAttribute('style') || '';
+                const m = st.match(/url\\(["']?(.*?)["']?\\)/);
+                if (m && m[1] && !m[1].includes('data:image/svg')) return m[1];
+            }
             const bgAttrEl = konteiner.querySelector('[data-bg], [data-background], [data-background-image]');
             if (bgAttrEl) {
                 const val = bgAttrEl.getAttribute('data-bg') || bgAttrEl.getAttribute('data-background') || bgAttrEl.getAttribute('data-background-image');
@@ -158,9 +164,17 @@ def kraabi_keskus(page, keskus):
                 href = '';
             }
 
+            // Otsime pilti elemendist ja kuni 3 taset vanem-elementidest (Astri/Auriga jaoks)
             let imgSrc = leiaPilt(el);
-            if (!imgSrc && el.parentElement && (el.parentElement.innerText || '').length < 1500) {
-                imgSrc = leiaPilt(el.parentElement);
+            if (!imgSrc) {
+                let p = el.parentElement;
+                for (let i = 0; i < 3 && p; i++) {
+                    if ((p.innerText || '').length < 1500) {
+                        imgSrc = leiaPilt(p);
+                        if (imgSrc) break;
+                    }
+                    p = p.parentElement;
+                }
             }
 
             tulemused.push({ href, tekst, imgSrc });
@@ -168,7 +182,7 @@ def kraabi_keskus(page, keskus):
         return tulemused;
     }""")
 
-    # Pargi Keskuse eripüüdja: nende kampaaniad on ilma tekstita piltidena (/campaign-pictures/)
+    # Pargi Keskuse eripüüdja: kampaaniad on ilma tekstita piltidena (/campaign-pictures/)
     if "pargikeskus.ee" in keskus["url"]:
         pargi_pildid = page.evaluate("""() => {
             const tulemused = [];
@@ -179,7 +193,6 @@ def kraabi_keskus(page, keskus):
                 if (!src || nahtud.has(src)) continue;
                 nahtud.add(src);
                 
-                // Proovime leida pildi lähima pealkirja (nt poe nime), kui see on olemas
                 let pood = '';
                 const konteiner = el.closest('.module_column, article, .builder-posts-wrap > div, .tb_text_wrap');
                 if (konteiner) {
@@ -197,7 +210,6 @@ def kraabi_keskus(page, keskus):
                 img_url = domeen + img_url
             
             pood_nimi = (pp["pood"] or "").strip()
-            # Välistame üldised lehe pealkirjad
             if not pood_nimi or "kampaania" in pood_nimi.lower() or "sooduspakkumised" in pood_nimi.lower() or len(pood_nimi) > 40:
                 pood_nimi = "Pargi Keskus"
 
@@ -214,6 +226,130 @@ def kraabi_keskus(page, keskus):
                 "sourceUrl": keskus["url"]
             }
 
+    # Auriga eripüüdja: haarab kõik sooduskampaania kaardid ja pildid ka lühikese tekstiga
+    if "auriga.ee" in keskus["url"]:
+        auriga_kaardid = page.evaluate("""() => {
+            const tulemused = [];
+            const elemendid = Array.from(document.querySelectorAll('.module_column, article, .builder-posts-wrap > div, [class*="kampaani"], [class*="pakkumi"]'));
+            const nahtudImg = new Set();
+            for (const el of elemendid) {
+                if (el.closest('header, footer, nav')) continue;
+                const img = el.querySelector('img');
+                if (!img) continue;
+                const src = img.currentSrc || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || img.src || '';
+                if (!src || src.includes('logo') || src.startsWith('data:image/svg') || nahtudImg.has(src)) continue;
+                nahtudImg.add(src);
+
+                let tekst = (el.innerText || '').trim();
+                if (!tekst) tekst = (img.getAttribute('alt') || img.getAttribute('title') || '').trim();
+                const a = el.querySelector('a');
+                const href = a ? (a.href || '') : '';
+                tulemused.push({ src, tekst, href });
+            }
+            return tulemused;
+        }""")
+        domeen = "/".join(keskus["url"].split("/")[:3])
+        for idx, ak in enumerate(auriga_kaardid, start=1):
+            img_url = ak["src"]
+            if img_url.startswith("//"):
+                img_url = "https:" + img_url
+            elif img_url.startswith("/"):
+                img_url = domeen + img_url
+
+            read = [r.strip() for r in ak["tekst"].split("\n") if len(r.strip()) > 2]
+            pood = read[0][:50] if read else "Auriga"
+            pealkiri = read[1][:120] if len(read) >= 2 else (read[0][:120] if read else f"Auriga pakkumine #{idx}")
+            kirjeldus = " • ".join(read[1:])[:320] if len(read) >= 2 else "Vaata sooduspakkumist pildilt."
+            href = ak["href"] if ak["href"].startswith("http") else keskus["url"]
+
+            pakkumised_dict[f"auriga_{img_url}"] = {
+                "mall": keskus["name"],
+                "city": keskus["city"],
+                "store": pood,
+                "category": maara_kategooria(ak["tekst"]),
+                "title": pealkiri,
+                "description": kirjeldus,
+                "discount": leia_allahindlus(ak["tekst"]),
+                "validUntil": "Vaata keskuse lehelt",
+                "image": img_url,
+                "sourceUrl": href
+            }
+
+    # Järve Keskuse eripüüdja: vajutab laadimisnuppe ja eristab pakkumisi URL-i / pildi järgi
+    if "jarvekeskus.ee" in keskus["url"]:
+        for _ in range(10):
+            leitud_nupp = False
+            for txt in ["Lae rohkem", "Laadi rohkem", "Kuva rohkem", "Näita rohkem", "Näita veel", "Vaata veel", "Rohkem pakkumisi"]:
+                try:
+                    btn = page.locator(f"button:has-text('{txt}'), a:has-text('{txt}')").first
+                    if btn.is_visible(timeout=500):
+                        btn.click()
+                        page.wait_for_timeout(1200)
+                        leitud_nupp = True
+                        break
+                except Exception:
+                    pass
+            if not leitud_nupp:
+                break
+
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(1000)
+
+        jarve_kaardid = page.evaluate("""() => {
+            const tulemused = [];
+            const elemendid = Array.from(document.querySelectorAll('article, [class*="offer"], [class*="pakkumi"], [class*="campaign"], [class*="card"], [class*="post"], main a'));
+            const nahtud = new Set();
+            for (const el of elemendid) {
+                if (el.closest('header, footer, nav')) continue;
+                const a = el.tagName === 'A' ? el : el.querySelector('a');
+                const href = a ? (a.href || '') : '';
+                const img = el.querySelector('img');
+                const src = img ? (img.currentSrc || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || img.src || '') : '';
+                const tekst = (el.innerText || '').trim();
+
+                if (tekst.length < 5 && !src) continue;
+                const voti = href && href !== document.location.href ? href : (src || tekst.slice(0, 40));
+                if (nahtud.has(voti)) continue;
+                nahtud.add(voti);
+
+                tulemused.push({ href, src, tekst });
+            }
+            return tulemused;
+        }""")
+        domeen = "/".join(keskus["url"].split("/")[:3])
+        for idx, jk in enumerate(jarve_kaardid, start=1):
+            href = jk["href"] or keskus["url"]
+            if any(w in href.lower() for w in ["privaatsus", "kontakt", "parkimine", "facebook", "instagram", "kinkekaart", "lahtioleku"]):
+                continue
+            img_url = jk["src"]
+            if img_url.startswith("//"):
+                img_url = "https:" + img_url
+            elif img_url.startswith("/"):
+                img_url = domeen + img_url
+            if not img_url.startswith("http"):
+                img_url = ""
+
+            read = [r.strip() for r in jk["tekst"].split("\n") if len(r.strip()) > 2]
+            if not read and not img_url:
+                continue
+            pood = read[0][:50] if read else "Järve Keskus"
+            pealkiri = read[1][:120] if len(read) >= 2 else (read[0][:120] if read else f"Järve Keskuse pakkumine #{idx}")
+            kirjeldus = " • ".join(read[1:])[:320] if len(read) >= 2 else (read[0][:320] if read else "Vaata pakkumist Järve Keskuse lehelt.")
+
+            voti = f"jarve_{href.split('?')[0].rstrip('/').lower()}" if href != keskus["url"] else f"jarve_{img_url or pealkiri[:30]}"
+            pakkumised_dict[voti] = {
+                "mall": keskus["name"],
+                "city": keskus["city"],
+                "store": pood,
+                "category": maara_kategooria(jk["tekst"]),
+                "title": pealkiri,
+                "description": kirjeldus,
+                "discount": leia_allahindlus(jk["tekst"]),
+                "validUntil": "Vaata keskuse lehelt",
+                "image": img_url,
+                "sourceUrl": href
+            }
+
     keelatud = [
         "privaatsus", "küpsised", "kontakt", "lahtiolekuajad", "kuidas tulla",
         "kinkekaart", "vabad pinnad", "meist", "facebook", "instagram", "youtube",
@@ -226,7 +362,6 @@ def kraabi_keskus(page, keskus):
         tekst = k["tekst"]
         img_src = (k["imgSrc"] or "").strip()
 
-        # Kontrollime keelatud sõnu ainult URL-is, et päris pakkumiste tekstid ei kaoks
         if any(w in href.lower() for w in keelatud):
             continue
 
@@ -270,7 +405,6 @@ def kraabi_keskus(page, keskus):
         )
 
         if on_goldtime_erand:
-            # Eristame Goldtime I ja Goldtime II pakkumisi poe nime + URL-i + pealkirja järgi
             voti = f"gt_{keskus['name']}_{puhas_pood}_{puhas_href}_{puhas_pealkiri[:30]}"
         elif len(puhas_pealkiri) >= 12:
             voti = f"txt_{keskus['name']}_{puhas_pealkiri[:45]}"
@@ -290,8 +424,6 @@ def kraabi_keskus(page, keskus):
             "sourceUrl": href
         }
 
-        # Kui sama pakkumine on juba olemas, eelistame seda, millel on pilt
-        # ja pikem/sisukam kirjeldus
         if voti not in pakkumised_dict:
             pakkumised_dict[voti] = uus_kirje
         else:
@@ -307,7 +439,6 @@ def main():
     koik_pakkumised = []
     aruande_read = []
 
-    # Laeme eelmise käivituse pakkumised varukoopiaks
     vanad_keskuse_kaupa = {}
     json_tee = "data/pakkumised.json"
     if os.path.exists(json_tee):
