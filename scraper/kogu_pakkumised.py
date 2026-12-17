@@ -168,6 +168,41 @@ def kraabi_keskus(page, keskus):
         return tulemused;
     }""")
 
+    # Pargi Keskuse eripüüdja: nende kampaaniad on ilma tekstita piltidena (/campaign-pictures/)
+    if "pargikeskus.ee" in keskus["url"]:
+        pargi_pildid = page.evaluate("""() => {
+            const tulemused = [];
+            const h1 = document.querySelector('h1');
+            const h1Tekst = h1 ? h1.innerText.trim() : '';
+            const lingid = Array.from(document.querySelectorAll('a[href*="campaign-pictures"], img[src*="campaign-pictures"]'));
+            const nahtud = new Set();
+            for (const el of lingid) {
+                let src = el.tagName === 'IMG' ? (el.getAttribute('src') || el.src) : (el.getAttribute('href') || el.href);
+                if (!src || nahtud.has(src)) continue;
+                nahtud.add(src);
+                tulemused.push({ src, h1Tekst });
+            }
+            return tulemused;
+        }""")
+        domeen = "/".join(keskus["url"].split("/")[:3])
+        for idx, pp in enumerate(pargi_pildid, start=1):
+            img_url = pp["src"]
+            if img_url.startswith("/"):
+                img_url = domeen + img_url
+            pood_nimi = pp["h1Tekst"].split(" Pargi")[0].strip() if pp["h1Tekst"] else "Pargi Keskus"
+            pakkumised_dict[f"pargi_{img_url}"] = {
+                "mall": keskus["name"],
+                "city": keskus["city"],
+                "store": pood_nimi[:50],
+                "category": maara_kategooria(pood_nimi),
+                "title": f"{pood_nimi} kampaaniapakkumine #{idx}",
+                "description": f"Vaata {pood_nimi} kampaaniapakkumist pildilt või Pargi Keskuse lehelt.",
+                "discount": "Eripakkumine",
+                "validUntil": "Vaata keskuse lehelt",
+                "image": img_url,
+                "sourceUrl": keskus["url"]
+            }
+
     keelatud = [
         "privaatsus", "küpsised", "kontakt", "lahtiolekuajad", "kuidas tulla",
         "kinkekaart", "vabad pinnad", "meist", "facebook", "instagram", "youtube",
