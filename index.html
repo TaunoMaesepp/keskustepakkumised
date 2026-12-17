@@ -100,7 +100,7 @@
     const ALL_MALLS = [
       { name: "Ülemiste Keskus", city: "Tallinn" },
       { name: "Viru Keskus", city: "Tallinn" },
-      { name: "Rocca al Mare Kaubanduskeskus", city: "Tallinn" },
+      { name: "Rocca al Mare", city: "Tallinn" },
       { name: "Kristiine Keskus", city: "Tallinn" },
       { name: "Lasnamäe Centrum", city: "Tallinn" },
       { name: "Solaris", city: "Tallinn" },
@@ -144,7 +144,6 @@
     const resetFiltersBtn = document.getElementById("resetFiltersBtn");
 
     function populateFilters() {
-      // Loendame pakkumised iga tunnuse järgi
       const cityCounts = {};
       const mallCounts = {};
       const categoryCounts = {};
@@ -157,7 +156,6 @@
         if (o.store) storeCounts[o.store] = (storeCounts[o.store] || 0) + 1;
       });
 
-      // Linnad
       citySelect.innerHTML = `<option value="">Kõik linnad (${offers.length})</option>`;
       const cities = [...new Set([...ALL_MALLS.map(m => m.city), ...Object.keys(cityCounts)])]
         .sort((a, b) => a.localeCompare(b, "et"));
@@ -166,7 +164,6 @@
         citySelect.add(new Option(`${city} (${count})`, city));
       });
 
-      // Kaubanduskeskused (ilma linna nimeta, sulgudes pakkumiste arv)
       mallSelect.innerHTML = `<option value="">Kõik keskused (${offers.length})</option>`;
       const mallNames = [...new Set([...ALL_MALLS.map(m => m.name), ...Object.keys(mallCounts)])]
         .sort((a, b) => a.localeCompare(b, "et"));
@@ -175,14 +172,12 @@
         mallSelect.add(new Option(`${name} (${count})`, name));
       });
 
-      // Kaubagrupid
       categorySelect.innerHTML = `<option value="">Kõik kaubagrupid (${offers.length})</option>`;
       const categories = Object.keys(categoryCounts).sort((a, b) => a.localeCompare(b, "et"));
       categories.forEach(cat => {
         categorySelect.add(new Option(`${cat} (${categoryCounts[cat]})`, cat));
       });
 
-      // Kauplused
       storeSelect.innerHTML = `<option value="">Kõik kauplused (${offers.length})</option>`;
       const stores = Object.keys(storeCounts).sort((a, b) => a.localeCompare(b, "et"));
       stores.forEach(store => {
@@ -254,7 +249,10 @@
         const res = await fetch("data/pakkumised.json?v=" + Date.now());
         if (res.ok) {
           const data = await res.json();
-          offers = data.offers || [];
+          offers = (data.offers || []).map(o => ({
+            ...o,
+            mall: o.mall === "Rocca al Mare Kaubanduskeskus" ? "Rocca al Mare" : o.mall
+          }));
           lastUpdated.textContent = `Viimati uuendatud: ${data.updated_at}`;
         }
       } catch (e) {
