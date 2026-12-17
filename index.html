@@ -131,30 +131,45 @@
 
     function onSobivPood(rida) {
       const r = String(rida || "").trim();
-      if (r.length < 2 || r.length > 45) return false;
+      if (r.length < 2 || r.length > 40) return false;
       const rLow = r.toLowerCase();
 
-      // Välista koodijupid ja tehnilised sümbolid
-      if (/[{}<>;]|\/\*|\*\/|function\(|var |const |http|www\.|src=|alt=/i.test(r)) return false;
+      // Välista koodijupid, protsendid ja hinnad
+      if (/[{}<>;%€$]|\/\*|\*\/|function\(|var |const |http|www\.|src=|alt=/i.test(r)) return false;
 
-      // Välista kuupäevad ja kuupäevavahemikud
+      // Välista kuupäevad ja lahtiolekuajad (nt "E-L 10-20, P 10-18", "12.12-17.12")
       if (/\d{1,2}\s*\.\s*\d{1,2}/.test(r)) return false;
-      if (/\d{4}/.test(r) && /(kuni|alates|kehtib|\.|-|–|—)/.test(rLow)) return false;
-      if (/(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)/.test(rLow) && /\d/.test(r)) return false;
+      if (/\b[e-p]\s*[-–—]\s*[e-p]\b/.test(rLow) || /\d{1,2}\s*[-–—]\s*\d{1,2}/.test(r)) return false;
+      if (/(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)/.test(rLow)) return false;
 
-      // Välista puhtad numbrid, hinnad ja protsendid
-      if (/^[\d\s.,:%€$+\-−–—=/()]+$/.test(r)) return false;
-      if (r.startsWith("-") && r.includes("%")) return false;
+      // Välista puhtad numbrid ja sümbolid
+      if (/^[\d\s.,:+\-−–—=/()]+$/.test(r)) return false;
 
-      // Välista üldised sildid, mis ei ole kaupluse nimed
+      // Välista kaubagrupid ja kategooriad
+      const kaubagrupid = new Set([
+        "mood", "riided", "riided ja mood", "rõivad", "jalatsid", "jalanõud", "jalanõud ja kotid",
+        "ilu", "tervis", "ilu ja tervis", "ilu / tervis", "mood / kingad", "mood ja ehted",
+        "ehted", "ehted ja kingitused", "aksessuaarid", "elektroonika", "elektroonika ja tehnika",
+        "kodu", "sisustus", "kodu ja sisustus", "kodu ja tehnika", "kodu ja loomad", "toitlustus",
+        "toit", "toitlustus ja toidukaubad", "toidukaubad", "toidukohad", "söök ja jook",
+        "raamatud", "raamatud ja vaba aeg", "vaba aeg", "sport ja vaba aeg", "lapsed",
+        "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik"
+      ]);
+      if (kaubagrupid.has(rLow)) return false;
+
+      // Välista tüüpilised reklaamlaused ja keskuse üldlehed
       const keelatud = [
         "kehtib", "kuni", "alates", "vaata", "loe ", "kampaania", "eripakkumine",
         "sooduspakkumine", "allahindlus", "uus kollektsioon", "lõpumüük", "tühjendusmüük",
-        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised",
-        "kõik", "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo",
-        "keskusest", "lahtioleku", "infopunkt"
+        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised", "kõik ",
+        "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo", "keskusest",
+        "lahtioleku", "infopunkt", "uudised", "brändid", "valik ", "24 päeva", "iluüllatusi",
+        "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade", "talvine",
+        "suvine", "sügis", "kevad", "säästa", "kingi ", "kingisoovid", "must nädal",
+        "must reede", "suur hinnasadu", "hea mõte"
       ];
-      if (keelatud.some(w => rLow === w || rLow.startsWith(w))) return false;
+      if (keelatud.some(w => rLow === w.trim() || rLow.startsWith(w))) return false;
+      if (/(iluüllatusi|eripakkumine|kuupakkumine|sooduspakkumine|allahindlus|uudised|brändid|kingitusi)/.test(rLow)) return false;
 
       return true;
     }
