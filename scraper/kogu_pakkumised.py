@@ -50,13 +50,23 @@ def leia_allahindlus(tekst):
     match = re.search(r'(-\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*-?\s*\d+\s*%|2\s*=\s*3|1\s*\+\s*1)', tekst, re.IGNORECASE)
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
+def ava_leht(page, url):
+    for katse in range(2):
+        try:
+            page.goto(url, timeout=90000, wait_until="domcontentloaded")
+            return
+        except Exception as e:
+            if katse == 1:
+                raise e
+            page.wait_for_timeout(3000)
+
 def kraabi_keskus(page, keskus):
     pakkumised = []
-    page.goto(keskus["url"], timeout=45000, wait_until="domcontentloaded")
-    page.wait_for_timeout(4000)
+    ava_leht(page, keskus["url"])
+    page.wait_for_timeout(5000)
 
     # Sulgeme küpsiste akna
-    for btn_text in ["Nõustun", "Luba kõik", "Accept", "Selge", "Sain aru", "OK"]:
+    for btn_text in ["Nõustun", "Luba kõik", "Accept", "Selge", "Sain aru", "OK", "Olgu"]:
         try:
             btn = page.locator(f"button:has-text('{btn_text}')").first
             if btn.is_visible(timeout=400):
@@ -65,15 +75,15 @@ def kraabi_keskus(page, keskus):
         except Exception:
             pass
 
-    # Kerime sujuvalt alla, et kõik pildid laeksid
-    for pos in [800, 1800, 3000, 4500]:
+    # Kerime sujuvalt alla, et kõik pildid ja dünaamilised kaardid laeksid
+    for pos in [800, 1800, 3000, 4500, 6000]:
         page.mouse.wheel(0, pos)
         page.wait_for_timeout(700)
 
     # Otsime JavaScriptiga üles kaardid (article, li, div või a), kus on koos nii link, tekst kui ka pilt
     kaardid = page.evaluate("""() => {
         const tulemused = [];
-        const lingid = Array.from(document.querySelectorAll('main a, .content a, article a, [class*="offer"] a, [class*="campaign"] a, a[href*="pakkumi"], a[href*="kampaan"]'));
+        const lingid = Array.from(document.querySelectorAll('main a, .content a, article a, [class*="offer"] a, [class*="campaign"] a, [class*="card"] a, a[href*="pakkumi"], a[href*="kampaan"]'));
         const kasutatavadLingid = lingid.length > 0 ? lingid : Array.from(document.querySelectorAll('a'));
 
         for (const a of kasutatavadLingid) {
@@ -87,7 +97,7 @@ def kraabi_keskus(page, keskus):
             }
 
             const tekst = (konteiner.innerText || a.innerText || '').trim();
-            if (tekst.length < 12) continue;
+            if (tekst.length < 10) continue;
 
             // Otsime pilti konteineri seest (img või CSS background-image)
             let imgSrc = '';
@@ -117,7 +127,7 @@ def kraabi_keskus(page, keskus):
     keelatud = [
         "privaatsus", "küpsised", "kontakt", "lahtiolekuajad", "kuidas tulla",
         "kinkekaart", "vabad pinnad", "meist", "facebook", "instagram", "youtube",
-        "logi sisse", "ostukorv", "parkimine", "majajuht"
+        "logi sisse", "ostukorv", "parkimine", "majajuht", "linkedin", "tiktok"
     ]
 
     nahtud_lingid = set()
@@ -135,16 +145,10 @@ def kraabi_keskus(page, keskus):
         if any(w in href.lower() or w in tekst.lower() for w in keelatud):
             continue
 
-        # Kontrollime, et link viitaks päris pakkumisele
-        if keskus["type"] == "astri" and "/pakkumised/" not in href:
-            continue
-        if keskus["type"] == "eften" and "/kampaaniad/" not in href and "/pakkumised/" not in href:
-            continue
-
         read = [r.strip() for r in tekst.split("\n") if len(r.strip()) > 2]
         puhtad = [r for r in read if r.lower() not in [
             "pakkumine", "eripakkumine", "kampaania", "uus", "vaata lähemalt",
-            "loe lähemalt", "vaata pakkumist", "kõik pakkumised"
+            "loe lähemalt", "vaata pakkumist", "kõik pakkumised", "kõik kampaaniad"
         ]]
         if not puhtad:
             continue
