@@ -129,6 +129,36 @@
         .replace(/"/g, "&quot;");
     }
 
+    function onSobivPood(rida) {
+      const r = String(rida || "").trim();
+      if (r.length < 2 || r.length > 45) return false;
+      const rLow = r.toLowerCase();
+
+      // Välista koodijupid ja tehnilised sümbolid
+      if (/[{}<>;]|\/\*|\*\/|function\(|var |const |http|www\.|src=|alt=/i.test(r)) return false;
+
+      // Välista kuupäevad ja kuupäevavahemikud
+      if (/\d{1,2}\s*\.\s*\d{1,2}/.test(r)) return false;
+      if (/\d{4}/.test(r) && /(kuni|alates|kehtib|\.|-|–|—)/.test(rLow)) return false;
+      if (/(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)/.test(rLow) && /\d/.test(r)) return false;
+
+      // Välista puhtad numbrid, hinnad ja protsendid
+      if (/^[\d\s.,:%€$+\-−–—=/()]+$/.test(r)) return false;
+      if (r.startsWith("-") && r.includes("%")) return false;
+
+      // Välista üldised sildid, mis ei ole kaupluse nimed
+      const keelatud = [
+        "kehtib", "kuni", "alates", "vaata", "loe ", "kampaania", "eripakkumine",
+        "sooduspakkumine", "allahindlus", "uus kollektsioon", "lõpumüük", "tühjendusmüük",
+        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised",
+        "kõik", "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo",
+        "keskusest", "lahtioleku", "infopunkt"
+      ];
+      if (keelatud.some(w => rLow === w || rLow.startsWith(w))) return false;
+
+      return true;
+    }
+
     function teeVarupilt(pood, keskus) {
       const tekst = encodeURIComponent((pood || "Pakkumine") + "\n" + (keskus || ""));
       return "https://placehold.co/600x260/eef2ff/4338ca?text=" + tekst;
@@ -157,7 +187,9 @@
         if (o.city) cityCounts[o.city] = (cityCounts[o.city] || 0) + 1;
         if (o.mall) mallCounts[o.mall] = (mallCounts[o.mall] || 0) + 1;
         if (o.category) categoryCounts[o.category] = (categoryCounts[o.category] || 0) + 1;
-        if (o.store) storeCounts[o.store] = (storeCounts[o.store] || 0) + 1;
+        if (o.store && onSobivPood(o.store)) {
+          storeCounts[o.store] = (storeCounts[o.store] || 0) + 1;
+        }
       });
 
       citySelect.innerHTML = `<option value="">Kõik linnad (${offers.length})</option>`;
@@ -181,8 +213,9 @@
         categorySelect.add(new Option(`${cat} (${categoryCounts[cat]})`, cat));
       });
 
-      storeSelect.innerHTML = `<option value="">Kõik kauplused (${offers.length})</option>`;
-      Object.keys(storeCounts).sort((a, b) => a.localeCompare(b, "et")).forEach(function (store) {
+      const validStores = Object.keys(storeCounts).sort((a, b) => a.localeCompare(b, "et"));
+      storeSelect.innerHTML = `<option value="">Kõik kauplused (${validStores.length})</option>`;
+      validStores.forEach(function (store) {
         storeSelect.add(new Option(`${store} (${storeCounts[store]})`, store));
       });
     }
