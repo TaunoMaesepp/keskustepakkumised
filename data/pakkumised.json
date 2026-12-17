@@ -1,8 +1,8 @@
 {
-  "updated_at": "16.12.2026 kell 01:55 UTC",
-  "count": 209,
+  "updated_at": "17.12.2026 kell 01:46 UTC",
+  "count": 192,
   "summary": [
-    "Ülemiste Keskus: 12 pakkumist",
+    "Ülemiste Keskus: 13 pakkumist",
     "Viru Keskus: 3 pakkumist",
     "Rocca al Mare Kaubanduskeskus: VIGA (Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.ro)",
     "Kristiine Keskus: 22 pakkumist",
@@ -10,11 +10,11 @@
     "Nautica: 18 pakkumist",
     "Järve Keskus: 20 pakkumist",
     "Magistral: 8 pakkumist",
-    "Lõunakeskus: 36 pakkumist",
+    "Lõunakeskus: 37 pakkumist",
     "Tartu Kaubamaja: 11 pakkumist",
     "Tasku Keskus: 14 pakkumist",
     "Pärnu Keskus: 0 pakkumist",
-    "Kaubamajakas: 19 pakkumist",
+    "Kaubamajakas: 0 pakkumist",
     "Port Artur 2: 3 pakkumist",
     "Astri Keskus: 0 pakkumist",
     "Fama Keskus: 0 pakkumist",
@@ -107,6 +107,19 @@
     {
       "mall": "Ülemiste Keskus",
       "city": "Tallinn",
+      "store": "Blender",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Toitlustus",
+      "description": "Toitlustus",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.ulemiste.ee/wordpress/wp-content/uploads/2024/03/elinstow_logo_id-30663.png",
+      "sourceUrl": "https://www.ulemiste.ee/toitlustus/blender/",
+      "id": 7
+    },
+    {
+      "mall": "Ülemiste Keskus",
+      "city": "Tallinn",
       "store": "Ülemiste Keskus",
       "category": "Muu",
       "title": "LIITU UUDISKIRJAGA",
@@ -115,7 +128,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.ulemiste.ee/wordpress/wp-content/themes/ulemiste/images/icon-arrow-right-white.svg",
       "sourceUrl": "https://ulemiste.sendsmaily.net/landing-pages/36a4f442-ca55-4599-b05b-d61fb8a4f4a9/html/",
-      "id": 7
+      "id": 8
     },
     {
       "mall": "Ülemiste Keskus",
@@ -128,7 +141,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.ulemiste.ee/ulemistest/vastutustundlikkus/",
-      "id": 8
+      "id": 9
     },
     {
       "mall": "Ülemiste Keskus",
@@ -141,7 +154,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "http://ulemiste.ee/kupsiste-tingimused",
-      "id": 9
+      "id": 10
     },
     {
       "mall": "Ülemiste Keskus",
@@ -154,7 +167,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.ulemiste.ee/wordpress/wp-content/uploads/2026/10/Kinkekaardi-kasutamise-juhised-veebi.pdf",
-      "id": 10
+      "id": 11
     },
     {
       "mall": "Ülemiste Keskus",
@@ -167,7 +180,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.ulemiste.ee/uudiskirja-tingimused/",
-      "id": 11
+      "id": 12
     },
     {
       "mall": "Ülemiste Keskus",
@@ -180,7 +193,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.ulemiste.ee/wordpress/wp-content/uploads/2026/07/hoone_kasutusjuhend_20260708.pdf",
-      "id": 12
+      "id": 13
     },
     {
       "mall": "Viru Keskus",
@@ -193,7 +206,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://virukeskus.com/wp/wp-content/themes/virukeskus/assets/images/icons/icon-facebook.svg",
       "sourceUrl": "https://open.spotify.com/user/313doz66tzpj67txodu37w2izbza",
-      "id": 13
+      "id": 14
     },
     {
       "mall": "Viru Keskus",
@@ -206,7 +219,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://virukeskus.com/wp/wp-content/themes/virukeskus/assets/images/viru-logo-black.svg",
       "sourceUrl": "https://virukeskus.com/",
-      "id": 14
+      "id": 15
     },
     {
       "mall": "Viru Keskus",
@@ -219,7 +232,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://virukeskus.com/wp/wp-content/themes/virukeskus/assets/images/icons/icon-search.svg",
       "sourceUrl": "https://virukeskus.com/en/special-offers",
-      "id": 15
+      "id": 16
     },
     {
       "mall": "Kristiine Keskus",
@@ -232,7 +245,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19340/ruut%20%282%29.png?accessKey=mLNFzeXiWTqeCTaM&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/teenused/t-shirt-store/-/26a",
-      "id": 16
+      "id": 17
     },
     {
       "mall": "Kristiine Keskus",
@@ -245,7 +258,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19648/BdH30jfA.jpeg?accessKey=jalSTxUCQV89TAAo&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/mood-ja-aksessuaarid/samsonite/-/22a",
-      "id": 17
+      "id": 18
     },
     {
       "mall": "Kristiine Keskus",
@@ -258,7 +271,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19551/1070x768%20EST%20%2847%29.png?accessKey=hBkY0vyhkl78inni&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kosmeetika-ja-apteegid/macta-beauty/-/242",
-      "id": 18
+      "id": 19
     },
     {
       "mall": "Kristiine Keskus",
@@ -271,7 +284,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19586/KRISTIINE%20%281%29.jpg?accessKey=YB6ghaF86JeWH486&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/mood-ja-aksessuaarid/deichmann/-/216",
-      "id": 19
+      "id": 20
     },
     {
       "mall": "Kristiine Keskus",
@@ -284,7 +297,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19623/TC_BANERI_w51_DEC_II_384%20x%20384_EE.jpg?accessKey=JONy2FMEZj666nbn&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kodu-ja-spordikaubad/jysk/-/234",
-      "id": 20
+      "id": 21
     },
     {
       "mall": "Kristiine Keskus",
@@ -297,7 +310,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19220/Goldtime_SH_Dets2026_800x800px_EST.jpg?accessKey=ws1oNdJxsP1NCsKd&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/mood-ja-aksessuaarid/goldtime-i/-/222",
-      "id": 21
+      "id": 22
     },
     {
       "mall": "Kristiine Keskus",
@@ -310,7 +323,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19221/Goldtime_SH_Dets2026_800x800px_EST.jpg?accessKey=LyCiSlSp3mbeA3kh&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/mood-ja-aksessuaarid/goldtime-ii/-/223",
-      "id": 22
+      "id": 23
     },
     {
       "mall": "Kristiine Keskus",
@@ -323,7 +336,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19605/MULTIBUY_christmas_ALL%20XMAS%20ITEMS_PLA%20A_1080x1080_EE.jpg?accessKey=HPrlbEjTPqap7oxc&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/mood-ja-aksessuaarid/pepco/-/252",
-      "id": 23
+      "id": 24
     },
     {
       "mall": "Kristiine Keskus",
@@ -336,7 +349,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19532/Talvenauding_1080x1080_EST.jpg?accessKey=zisqdBUf6DpdVelB&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kohvikud-ja-restoranid/mysushi/-/249",
-      "id": 24
+      "id": 25
     },
     {
       "mall": "Kristiine Keskus",
@@ -349,7 +362,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19590/SS26TriumphSaleEE_BA_800x800.jpg?accessKey=4TQEvgfpCMeGeyhN&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/mood-ja-aksessuaarid/triumph/-/271",
-      "id": 25
+      "id": 26
     },
     {
       "mall": "Kristiine Keskus",
@@ -362,7 +375,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19181/EST_DEC26_shopping-centres-banner_1080x1080px.jpg?accessKey=vvAgoaPoPjJe0ZLi&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kohvikud-ja-restoranid/hesburger/-/227",
-      "id": 26
+      "id": 27
     },
     {
       "mall": "Kristiine Keskus",
@@ -375,7 +388,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19198/Ko%CC%83ik%20parker%20tooted%20-25_1000x1000px.jpg?accessKey=JZesl0fGi2KA2Peh&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/vaba-aeg/charlot/-/20e",
-      "id": 27
+      "id": 28
     },
     {
       "mall": "Kristiine Keskus",
@@ -388,7 +401,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19213/Parafiini%20man%20tekstiga.jpg?accessKey=0SNwrR0khvegBFFg&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/ilu/nailspa/-/24a",
-      "id": 28
+      "id": 29
     },
     {
       "mall": "Kristiine Keskus",
@@ -401,7 +414,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19287/Coffee%20In%20detsember.jpg?accessKey=DN39EajVdxIhmibM&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kohvikud-ja-restoranid/coffee-in-ou/-/211",
-      "id": 29
+      "id": 30
     },
     {
       "mall": "Kristiine Keskus",
@@ -414,7 +427,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19302/PO-talvekampaania26-bannerid-rocca-800x800px-50%EF%BF%BD-naised.jpg?accessKey=eGQMKrlipwbAzeHg&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kosmeetika-ja-apteegid/prooptika/-/257",
-      "id": 30
+      "id": 31
     },
     {
       "mall": "Kristiine Keskus",
@@ -427,7 +440,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19338/rkiosk_sussipakkumised%20%281%29.png?accessKey=rtGpbm042o7hQokt&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/toidupoed/r-kiosk/-/259",
-      "id": 31
+      "id": 32
     },
     {
       "mall": "Kristiine Keskus",
@@ -440,7 +453,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19351/IMG_20261130_151358_538.jpg?accessKey=bwE9A0dVGc8xN9dx&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/spetsiaalkauplused/aromatic89/-/7b8",
-      "id": 32
+      "id": 33
     },
     {
       "mall": "Kristiine Keskus",
@@ -453,7 +466,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/18997/j%C3%B5ul-25.png?accessKey=9mbMV5zSAnKbTRin&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kodu-ja-spordikaubad/miniso/-/245",
-      "id": 33
+      "id": 34
     },
     {
       "mall": "Kristiine Keskus",
@@ -466,7 +479,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19276/1047954%201047945%201047950%201047959%201047952%20Top%205%20Global%20Butters%20200ml%20INAKQPS074.jpg?accessKey=xX0u8j3XnQKUMmBk&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kosmeetika-ja-apteegid/the-body-shop/-/26e",
-      "id": 34
+      "id": 35
     },
     {
       "mall": "Kristiine Keskus",
@@ -479,7 +492,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/19024/Must%20kohv%20kristiine%20keskuse%20sunny%20pocket-4.jpg?accessKey=hrgTnOzXK0lTATiL&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kohvikud-ja-restoranid/sunny-pocket/-/48d",
-      "id": 35
+      "id": 36
     },
     {
       "mall": "Kristiine Keskus",
@@ -492,7 +505,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/18872/800x800_apollo_joul_keskus.jpg?accessKey=00g1KU9HoNvRhOPo&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kodu-ja-spordikaubad/apollo/-/202",
-      "id": 36
+      "id": 37
     },
     {
       "mall": "Kristiine Keskus",
@@ -505,7 +518,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://manage-eu.c1.cdn.hyperin.com/o/hyperin-portal/imageserver/assets/18746/Pere%20Optika_1080x1080.jpg?accessKey=bBgTAQ5w5YAKtoAV&w=600",
       "sourceUrl": "https://www.kristiinekeskus.ee/kauplused/kosmeetika-ja-apteegid/pere-optika/-/4a0",
-      "id": 37
+      "id": 38
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -518,7 +531,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/pepco.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/lapsed/pepco/?offer=12476",
-      "id": 38
+      "id": 39
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -531,7 +544,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/sinsay.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/mood-ja-ehted/sinsay/?offer=12616",
-      "id": 39
+      "id": 40
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -544,7 +557,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/apollo.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/lapsed/apollo/?offer=12981",
-      "id": 40
+      "id": 41
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -557,7 +570,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/l-cosmetics.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/ilu-ja-tervis/l-cosmetics/?offer=12966",
-      "id": 41
+      "id": 42
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -570,7 +583,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/mysushi.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/soogikohad/mysushi/?offer=12976",
-      "id": 42
+      "id": 43
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -583,7 +596,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/coffee_in.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/soogikohad/coffee-in/?offer=12956",
-      "id": 43
+      "id": 44
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -596,7 +609,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/logo-charlot.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/kodu-ja-loomad/charlot/?offer=12916",
-      "id": 44
+      "id": 45
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -609,7 +622,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/takko.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/mood-ja-ehted/takko-fashion/?offer=12946",
-      "id": 45
+      "id": 46
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -622,7 +635,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/l-cosmetics.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/ilu-ja-tervis/l-cosmetics/?offer=12961",
-      "id": 46
+      "id": 47
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -635,7 +648,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/goldtime_bb_logo.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/mood-ja-ehted/goldtime/?offer=12926",
-      "id": 47
+      "id": 48
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -648,7 +661,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/pepco.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/lapsed/pepco/?offer=13068",
-      "id": 48
+      "id": 49
     },
     {
       "mall": "Lasnamäe Centrum",
@@ -661,7 +674,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://lasnamaecentrum.ee/static/l-cosmetics.svg",
       "sourceUrl": "https://lasnamaecentrum.ee/poed/ilu-ja-tervis/l-cosmetics/?offer=12971",
-      "id": 49
+      "id": 50
     },
     {
       "mall": "Nautica",
@@ -674,32 +687,19 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.nautica.ee/sisekorraeeskiri/",
-      "id": 50
+      "id": 51
     },
     {
       "mall": "Nautica",
       "city": "Tallinn",
       "store": "NORMAN-OPTIKA",
       "category": "Ilu ja tervis",
-      "title": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini.",
-      "description": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini. • Pakkumine kehtib kuni 10.01.2027",
-      "discount": "Eripakkumine",
+      "title": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%!",
+      "description": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
+      "discount": "50%soodsam",
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kingi-nagemine-kui-ostad-100-e-kinkekaardi-kingime-20-e-juurde-pakkumine-kehtib-kuni-10-jaanuarini/",
-      "id": 51
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "LCOSMETICS",
-      "category": "Muu",
-      "title": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12.",
-      "description": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12. • Pakkumine kehtib kuni 20.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koik-kinkekomplektid-30-pakkumine-kehtib-112012/",
+      "sourceUrl": "https://www.nautica.ee/offer/koik-prilliraamid-2050-soodsamalt-prilliklaasid-kuni-30-pakkumine-kehtib-1611030127/",
       "id": 52
     },
     {
@@ -718,136 +718,6 @@
     {
       "mall": "Nautica",
       "city": "Tallinn",
-      "store": "LCOSMETICS",
-      "category": "Muu",
-      "title": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%!",
-      "description": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/detsembris-koik-holika-holika-tooted-kliendikaardiga-25/",
-      "id": 54
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "NORMAN-OPTIKA",
-      "category": "Ilu ja tervis",
-      "title": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%!",
-      "description": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
-      "discount": "50%soodsam",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koik-prilliraamid-2050-soodsamalt-prilliklaasid-kuni-30-pakkumine-kehtib-1611030127/",
-      "id": 55
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "TAKKO FASHION",
-      "category": "Muu",
-      "title": "Paljud hooajatooted 10.–31. detsembrini allahindlusega!",
-      "description": "Paljud hooajatooted 10.–31. detsembrini allahindlusega! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/takko.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/paljud-hooajatooted-1031-detsembrini-allahindlusega/",
-      "id": 56
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "SÜDAMEAPTEEK",
-      "category": "Ilu ja tervis",
-      "title": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt!",
-      "description": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2015/11/sydame-apteek.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/valitud-ilu-ja-tervisetooted-joulukuul-kuni-50-soodsamalt/",
-      "id": 57
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "PEPCO",
-      "category": "Kodu ja sisustus",
-      "title": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohke",
-      "description": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohkem toodet saad lausa 40% soodustust • Pakkumine kehtib kuni 19.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/osta-2-kampaanias-osalevat-joulutoodet-ja-saad-20-soodustust-ostes-3-toodet-saad-30-soodustust-ning-ostes-4-voi-rohkem-toodet-saad-lausa-40-soodustust/",
-      "id": 58
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "HESBURGER",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 €",
-      "description": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 € • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/hesburger.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kauaoodatud-ja-imemaitsev-krobe-kalafileeburger-nuud-koigis-hesburgeri-restoranides-see-on-imeline-kooslus-mille-loovad-pehme-burgerikukkel-krobe-kalafilee-cheddari-juust-varske-jaasalat-rostitud-sibu/",
-      "id": 59
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "DEICHMANN",
-      "category": "Jalatsid",
-      "title": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodust",
-      "description": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodustust! • Pakkumine kehtib kuni 21.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/otsid-kingitust-voi-soovid-lihtsalt-oma-kodujalatseid-uuendada-nuud-saad-kogu-kodujalatsite-valikult-lausa-20-soodustust/",
-      "id": 60
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "ALPAKA",
-      "category": "Muu",
-      "title": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke!",
-      "description": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2025/05/alpaka.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koige-soojemad-pakkumised-ikka-alpakast-detsembris-teenindame-eelisjarjekorras-koiki-pakapikke/",
-      "id": 61
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "PEPCO",
-      "category": "Kodu ja sisustus",
-      "title": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁",
-      "description": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁 • Pakkumine kehtib kuni 23.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/tee-oma-kodust-kaunis-joulupesa-kulasta-pepcot-ja-loo-hubane-puhadeatmosfaar-soodsa-hinnaga/",
-      "id": 62
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "DEICHMANN",
-      "category": "Muu",
-      "title": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad!",
-      "description": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/avasta-oma-lemmikstiilid-veelgi-soodsama-hinnaga-valitud-tooted-detsembris-kuni-50-soodsamad/",
-      "id": 63
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
       "store": "DOUGLAS",
       "category": "Ilu ja tervis",
       "title": "Nautica Douglasest leiad parfüümid, meigi- ja nahahooldustooted märgisega “Super hind” kuni 35% soodsamalt.",
@@ -856,7 +726,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2024/12/douglas.svg",
       "sourceUrl": "https://www.nautica.ee/offer/kas-otsid-joulukinki-voi-soovid-endale-midagi-head-lubada-nautica-douglasest-leiad-parfuumid-meigi-ja-nahahooldustooted-margisega-super-hind-kuni-35-soodsamalt/",
-      "id": 64
+      "id": 54
     },
     {
       "mall": "Nautica",
@@ -869,7 +739,59 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
       "sourceUrl": "https://www.nautica.ee/offer/kingi-sara-koik-prilliraamid-2050-soodsamalt-ja-prilliklaasid-kuni-30/",
-      "id": 65
+      "id": 55
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "SÜDAMEAPTEEK",
+      "category": "Ilu ja tervis",
+      "title": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt!",
+      "description": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "kuni50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2015/11/sydame-apteek.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/valitud-ilu-ja-tervisetooted-joulukuul-kuni-50-soodsamalt/",
+      "id": 56
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "PEPCO",
+      "category": "Kodu ja sisustus",
+      "title": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohke",
+      "description": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohkem toodet saad lausa 40% soodustust • Pakkumine kehtib kuni 19.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/osta-2-kampaanias-osalevat-joulutoodet-ja-saad-20-soodustust-ostes-3-toodet-saad-30-soodustust-ning-ostes-4-voi-rohkem-toodet-saad-lausa-40-soodustust/",
+      "id": 57
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "TAKKO FASHION",
+      "category": "Muu",
+      "title": "Paljud hooajatooted 10.–31. detsembrini allahindlusega!",
+      "description": "Paljud hooajatooted 10.–31. detsembrini allahindlusega! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/takko.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/paljud-hooajatooted-1031-detsembrini-allahindlusega/",
+      "id": 58
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "DEICHMANN",
+      "category": "Muu",
+      "title": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad!",
+      "description": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "kuni50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/avasta-oma-lemmikstiilid-veelgi-soodsama-hinnaga-valitud-tooted-detsembris-kuni-50-soodsamad/",
+      "id": 59
     },
     {
       "mall": "Nautica",
@@ -882,7 +804,46 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2018/07/miniso_logo.svg",
       "sourceUrl": "https://www.nautica.ee/offer/leia-kingitused-minisost-120-detsembrini-koik-joulutooted-25/",
-      "id": 66
+      "id": 60
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "HESBURGER",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 €",
+      "description": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 € • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/hesburger.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kauaoodatud-ja-imemaitsev-krobe-kalafileeburger-nuud-koigis-hesburgeri-restoranides-see-on-imeline-kooslus-mille-loovad-pehme-burgerikukkel-krobe-kalafilee-cheddari-juust-varske-jaasalat-rostitud-sibu/",
+      "id": 61
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "LCOSMETICS",
+      "category": "Muu",
+      "title": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12.",
+      "description": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12. • Pakkumine kehtib kuni 20.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koik-kinkekomplektid-30-pakkumine-kehtib-112012/",
+      "id": 62
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "PEPCO",
+      "category": "Kodu ja sisustus",
+      "title": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁",
+      "description": "Tee oma kodust kaunis jõulupesa! Külasta Pepcot ja loo hubane pühadeatmosfäär soodsa hinnaga! 🎁 • Pakkumine kehtib kuni 23.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/tee-oma-kodust-kaunis-joulupesa-kulasta-pepcot-ja-loo-hubane-puhadeatmosfaar-soodsa-hinnaga/",
+      "id": 63
     },
     {
       "mall": "Nautica",
@@ -895,7 +856,59 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
       "sourceUrl": "https://www.nautica.ee/offer/kui-ostad-kaks-voi-rohkem-kangas-voi-hudrogeelmaski-saad-30-soodustust-pakkumine-kehtib-kliendikaardiga-213112/",
+      "id": 64
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "NORMAN-OPTIKA",
+      "category": "Ilu ja tervis",
+      "title": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini.",
+      "description": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini. • Pakkumine kehtib kuni 10.01.2027",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kingi-nagemine-kui-ostad-100-e-kinkekaardi-kingime-20-e-juurde-pakkumine-kehtib-kuni-10-jaanuarini/",
+      "id": 65
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "DEICHMANN",
+      "category": "Jalatsid",
+      "title": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodust",
+      "description": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodustust! • Pakkumine kehtib kuni 21.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/otsid-kingitust-voi-soovid-lihtsalt-oma-kodujalatseid-uuendada-nuud-saad-kogu-kodujalatsite-valikult-lausa-20-soodustust/",
+      "id": 66
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "LCOSMETICS",
+      "category": "Muu",
+      "title": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%!",
+      "description": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/detsembris-koik-holika-holika-tooted-kliendikaardiga-25/",
       "id": 67
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "ALPAKA",
+      "category": "Muu",
+      "title": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke!",
+      "description": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2025/05/alpaka.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koige-soojemad-pakkumised-ikka-alpakast-detsembris-teenindame-eelisjarjekorras-koiki-pakapikke/",
+      "id": 68
     },
     {
       "mall": "Järve Keskus",
@@ -908,7 +921,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://cookiedatabase.org/tcf/purposes/",
-      "id": 68
+      "id": 69
     },
     {
       "mall": "Järve Keskus",
@@ -921,7 +934,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/kupsiste-kasutamise-tingimused/",
-      "id": 69
+      "id": 70
     },
     {
       "mall": "Järve Keskus",
@@ -934,7 +947,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=ehted",
-      "id": 70
+      "id": 71
     },
     {
       "mall": "Järve Keskus",
@@ -947,7 +960,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=roivad",
-      "id": 71
+      "id": 72
     },
     {
       "mall": "Järve Keskus",
@@ -960,7 +973,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=kodu",
-      "id": 72
+      "id": 73
     },
     {
       "mall": "Järve Keskus",
@@ -973,7 +986,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=ilu",
-      "id": 73
+      "id": 74
     },
     {
       "mall": "Järve Keskus",
@@ -986,7 +999,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=lastekaubad",
-      "id": 74
+      "id": 75
     },
     {
       "mall": "Järve Keskus",
@@ -999,7 +1012,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=hobi",
-      "id": 75
+      "id": 76
     },
     {
       "mall": "Järve Keskus",
@@ -1012,7 +1025,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=sisustus",
-      "id": 76
+      "id": 77
     },
     {
       "mall": "Järve Keskus",
@@ -1025,7 +1038,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=vaba-aeg",
-      "id": 77
+      "id": 78
     },
     {
       "mall": "Järve Keskus",
@@ -1038,7 +1051,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/pakkumised/?_category_offer=tervis",
-      "id": 78
+      "id": 79
     },
     {
       "mall": "Järve Keskus",
@@ -1051,7 +1064,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/inspiratsioon/",
-      "id": 79
+      "id": 80
     },
     {
       "mall": "Järve Keskus",
@@ -1064,7 +1077,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/milline-n%c3%a4eb-v%c3%a4lja-kaasaegne-l%c3%bchter/",
-      "id": 80
+      "id": 81
     },
     {
       "mall": "Järve Keskus",
@@ -1077,7 +1090,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/k/",
-      "id": 81
+      "id": 82
     },
     {
       "mall": "Järve Keskus",
@@ -1090,7 +1103,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/hea-uni-algab-%c3%b5igest-voodist/",
-      "id": 82
+      "id": 83
     },
     {
       "mall": "Järve Keskus",
@@ -1103,7 +1116,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/kuidas-kasutada-ai-d-sisekujunduses/",
-      "id": 83
+      "id": 84
     },
     {
       "mall": "Järve Keskus",
@@ -1116,7 +1129,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://jarvekeskus.ee/wp-content/uploads/2026/05/idee-ja-lahendus-2026-pais-1-363x486.jpg.webp",
       "sourceUrl": "https://jarvekeskus.sendsmaily.net/landing-pages/fd4cd968-81bd-4a22-9f96-6c8a76ce6ec9/html/",
-      "id": 84
+      "id": 85
     },
     {
       "mall": "Järve Keskus",
@@ -1129,7 +1142,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/jarve-keskus-suurim-kodu-ja-sisustuskaupade-keskus-eestis/",
-      "id": 85
+      "id": 86
     },
     {
       "mall": "Järve Keskus",
@@ -1142,7 +1155,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/reklaami-jarve-keskuses/",
-      "id": 86
+      "id": 87
     },
     {
       "mall": "Järve Keskus",
@@ -1155,20 +1168,20 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://jarvekeskus.ee/inspiratsiooni-ideid-ja-lahendusi-meie-ajakirjast/",
-      "id": 87
+      "id": 88
     },
     {
       "mall": "Magistral",
       "city": "Tallinn",
-      "store": "Takko Fashion",
+      "store": "Humana",
       "category": "Jalatsid",
       "title": "Mood / Kingad",
-      "description": "Mood / Kingad • Takkos allahindlus kuni -50%!",
-      "discount": "kuni-50%",
+      "description": "Mood / Kingad • Humanas kõik poole hinnaga",
+      "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://magistral.ee/wp-content/uploads/2013/03/takko_logo-map-150x150.jpg",
-      "sourceUrl": "https://magistral.ee/offers/takkos-allahindlus-kuni-50/",
-      "id": 88
+      "image": "https://magistral.ee/wp-content/uploads/2013/03/humana_logo-map-150x150.jpg",
+      "sourceUrl": "https://magistral.ee/offers/humanas-koik-poole-hinnaga/",
+      "id": 89
     },
     {
       "mall": "Magistral",
@@ -1181,7 +1194,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://magistral.ee/wp-content/uploads/2016/11/tervise-abi_logo-map-150x150.jpg",
       "sourceUrl": "https://magistral.ee/offers/tervise-abi-kingiideed-ja-kinkekaardid/",
-      "id": 89
+      "id": 90
     },
     {
       "mall": "Magistral",
@@ -1194,7 +1207,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://magistral.ee/wp-content/themes/magistral2/images/profile-logo.png?ver=1789490465",
       "sourceUrl": "https://magistral.ee/offers/talvenauding-soodushinnaga-35-70-e/",
-      "id": 90
+      "id": 91
     },
     {
       "mall": "Magistral",
@@ -1207,7 +1220,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://magistral.ee/wp-content/uploads/2013/03/hesburger_logo-map-150x150.jpg",
       "sourceUrl": "https://magistral.ee/offers/kalafileeburger-alates-290-e/",
-      "id": 91
+      "id": 92
     },
     {
       "mall": "Magistral",
@@ -1220,7 +1233,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://magistral.ee/wp-content/uploads/2016/03/charlot_logo-map-150x150.jpg",
       "sourceUrl": "https://magistral.ee/offers/koik-parker-tooted-25/",
-      "id": 92
+      "id": 93
     },
     {
       "mall": "Magistral",
@@ -1233,7 +1246,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://magistral.ee/wp-content/uploads/2018/05/pepco_logo-map-150x150.jpg",
       "sourceUrl": "https://magistral.ee/offers/pepco-uus-kollektsioon-alates-250-e/",
-      "id": 93
+      "id": 94
     },
     {
       "mall": "Magistral",
@@ -1246,7 +1259,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://magistral.ee/wp-content/uploads/2013/03/coop-pank_logo-map-150x150.jpg",
       "sourceUrl": "https://magistral.ee/offers/mida-varem-palga-suunad-seda-suurem-voimalus-on-voita/",
-      "id": 94
+      "id": 95
     },
     {
       "mall": "Magistral",
@@ -1259,7 +1272,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://maps.app.goo.gl/AfoqJC25gvbao6R66",
-      "id": 95
+      "id": 96
     },
     {
       "mall": "Lõunakeskus",
@@ -1272,7 +1285,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759743766-6d15a61396e21e382563033b1b57cf7e.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/lounapakkumised-e-r-1100-1500-alates-595-eur/",
-      "id": 96
+      "id": 97
     },
     {
       "mall": "Lõunakeskus",
@@ -1285,7 +1298,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1750278886-bb8df38ff690e466de0711015a88ece6.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/alzgamer-ostab-ja-vahetab-konsoole-ja-mange/",
-      "id": 97
+      "id": 98
     },
     {
       "mall": "Lõunakeskus",
@@ -1298,7 +1311,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1751872686-ecb67ee4e8f425aab422fe4654c41c2b.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/kas-raamid-voi-klaasid-50/",
-      "id": 98
+      "id": 99
     },
     {
       "mall": "Lõunakeskus",
@@ -1311,7 +1324,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1750278828-89980bfa24eac642e778e19607e3556d.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/puhade-ootel-pakkumised-kuni-50/",
-      "id": 99
+      "id": 100
     },
     {
       "mall": "Lõunakeskus",
@@ -1324,7 +1337,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1791448578-e6aeb751aa1fcc6e5e22887fa332ae10.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/karl-lagerfeld-allahindlus-kuni-50/",
-      "id": 100
+      "id": 101
     },
     {
       "mall": "Lõunakeskus",
@@ -1337,7 +1350,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759744461-c775264e496b56fca98076588e7304b0.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/vali-ise-raamid-kuni-75-voi-klaasid-kuni-50/",
-      "id": 101
+      "id": 102
     },
     {
       "mall": "Lõunakeskus",
@@ -1350,7 +1363,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759744596-743dd16bf77f928c5bafe1a23414a7b9.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/saasta-kuni-30/",
-      "id": 102
+      "id": 103
     },
     {
       "mall": "Lõunakeskus",
@@ -1363,7 +1376,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759744502-7b268120f002bf8df8cb161249528026.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/hoiame-kokku-juba-35-aastat/",
-      "id": 103
+      "id": 104
     },
     {
       "mall": "Lõunakeskus",
@@ -1376,7 +1389,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759744281-c463f6db85656b308b636dce43942109.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/detsembri-kuujook-white-dream-cappuccino/",
-      "id": 104
+      "id": 105
     },
     {
       "mall": "Lõunakeskus",
@@ -1389,7 +1402,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759744357-eff9c1b8854b980c4688cc53f6992b4c.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/ideaal-kosmeetika-advendikalender-24-paeva-iluullatusi/",
-      "id": 105
+      "id": 106
     },
     {
       "mall": "Lõunakeskus",
@@ -1402,7 +1415,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759744357-eff9c1b8854b980c4688cc53f6992b4c.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/ideaal-kosmeetikas-koik-ripsmetusid-25/",
-      "id": 106
+      "id": 107
     },
     {
       "mall": "Lõunakeskus",
@@ -1415,7 +1428,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1750278740-ef3f937101cc2bdc1b38c2df4c0ec268.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/koik-sturoporist-tooted-40/",
-      "id": 107
+      "id": 108
     },
     {
       "mall": "Lõunakeskus",
@@ -1428,7 +1441,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1750278740-ef3f937101cc2bdc1b38c2df4c0ec268.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/koik-parker-tooted-25/",
-      "id": 108
+      "id": 109
     },
     {
       "mall": "Lõunakeskus",
@@ -1441,7 +1454,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1796378721-27a3deef74df0eec82d5bf9091128476.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/magamistoa-tekstiilid-kuni-30/",
-      "id": 109
+      "id": 110
     },
     {
       "mall": "Lõunakeskus",
@@ -1454,7 +1467,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1796378721-27a3deef74df0eec82d5bf9091128476.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/piano-voodid-15/",
-      "id": 110
+      "id": 111
     },
     {
       "mall": "Lõunakeskus",
@@ -1467,7 +1480,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1796378721-27a3deef74df0eec82d5bf9091128476.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/harmonija-ja-harmonija-plius-15/",
-      "id": 111
+      "id": 112
     },
     {
       "mall": "Lõunakeskus",
@@ -1480,7 +1493,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1793694529-9a220b35edde7f3f34ac3a67442aeb79.jpg?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/valitud-lego-komplektid-30-1/",
-      "id": 112
+      "id": 113
     },
     {
       "mall": "Lõunakeskus",
@@ -1493,7 +1506,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1793694529-9a220b35edde7f3f34ac3a67442aeb79.jpg?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/suur-valik-manguasju-kuni-50-3/",
-      "id": 113
+      "id": 114
     },
     {
       "mall": "Lõunakeskus",
@@ -1506,7 +1519,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1793694529-9a220b35edde7f3f34ac3a67442aeb79.jpg?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/20-sophie-la-girafe-beebitooted/",
-      "id": 114
+      "id": 115
     },
     {
       "mall": "Lõunakeskus",
@@ -1519,7 +1532,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1793694529-9a220b35edde7f3f34ac3a67442aeb79.jpg?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/20-valitud-soogitoolid-kiiktoolid-ja-kaimistoolid/",
-      "id": 115
+      "id": 116
     },
     {
       "mall": "Lõunakeskus",
@@ -1532,7 +1545,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1759743766-6d15a61396e21e382563033b1b57cf7e.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/joulud-koos-puhade-ambri-einediilidega/",
-      "id": 116
+      "id": 117
     },
     {
       "mall": "Lõunakeskus",
@@ -1545,7 +1558,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1750278948-1c7645c67f86c679f3dacf8be9a8d569.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/koik-joulutooted-kuni-30/",
-      "id": 117
+      "id": 118
     },
     {
       "mall": "Lõunakeskus",
@@ -1558,7 +1571,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1751977939-377e340090bb5a32a72c846805a8021d.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/ostes-rohkem-saastad-rohkem/",
-      "id": 118
+      "id": 119
     },
     {
       "mall": "Lõunakeskus",
@@ -1571,19 +1584,6 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1764081471-b50d4d2cdb873d9da00356c8a671646e.png?h=60&fit=max&fm=webp&q=auto",
       "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/brandid-kuni-40/",
-      "id": 119
-    },
-    {
-      "mall": "Lõunakeskus",
-      "city": "Tartu",
-      "store": "50%",
-      "category": "Muu",
-      "title": "Sinu lemmikud kuni 50% soodsamalt",
-      "description": "Sinu lemmikud kuni 50% soodsamalt • 1. korrus",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1750278783-684cf7d69256e1364f016ecfe4e58d1b.png?h=60&fit=max&fm=webp&q=auto",
-      "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/sinu-lemmikud-kuni-50-soodsamalt/",
       "id": 120
     },
     {
@@ -1719,6 +1719,32 @@
     {
       "mall": "Lõunakeskus",
       "city": "Tartu",
+      "store": "40%",
+      "category": "Jalatsid",
+      "title": "Talverõivad ja -jalatsid kuni −40%!",
+      "description": "Talverõivad ja -jalatsid kuni −40%! • 1. korrus",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1751888629-5aa1889974fe92cd217e2c1c523abf16.png?h=60&fit=max&fm=webp&q=auto",
+      "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/talveroivad-ja-jalatsid-kuni-40/",
+      "id": 131
+    },
+    {
+      "mall": "Lõunakeskus",
+      "city": "Tartu",
+      "store": "25%",
+      "category": "Jalatsid",
+      "title": "Talvesaapad -25%",
+      "description": "Talvesaapad -25% • 1. korrus",
+      "discount": "-25%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.astri.ee/lounakeskus/get/image/userfiles/external/1751977939-377e340090bb5a32a72c846805a8021d.png?h=60&fit=max&fm=webp&q=auto",
+      "sourceUrl": "https://www.astri.ee/lounakeskus/pakkumised/pakkumine/talvesaapad-25/",
+      "id": 132
+    },
+    {
+      "mall": "Lõunakeskus",
+      "city": "Tartu",
       "store": "Eesti keeles",
       "category": "Muu",
       "title": "In English",
@@ -1727,7 +1753,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.astri.ee/lounakeskus/et/pakkumised/",
-      "id": 131
+      "id": 133
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1740,7 +1766,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/themes/tartukaubamaja/assets/dist/gfx/tartu-kaubamaja.svg",
       "sourceUrl": "https://www.tartukaubamaja.ee/",
-      "id": 132
+      "id": 134
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1753,7 +1779,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.tartukaubamaja.ee/ajakiri/",
-      "id": 133
+      "id": 135
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1766,7 +1792,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2017/10/Untitled-1-192x80.png",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/kingisoovid-taituvad-apollos/",
-      "id": 134
+      "id": 136
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1779,7 +1805,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2017/10/charlot-200x80.png",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/koik-parker-tooted-25/",
-      "id": 135
+      "id": 137
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1792,7 +1818,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2017/10/charlot-200x80.png",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/koik-sturoporist-tooted-40/",
-      "id": 136
+      "id": 138
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1805,7 +1831,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2017/10/sokisahtel-logo-200x80.png",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/lustakad-ja-praktilised-joulukingid/",
-      "id": 137
+      "id": 139
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1818,7 +1844,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2017/10/600x250_PO-logo-rgb-landscape-192x80.png",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/raamid-voi-klaasid-50-2/",
-      "id": 138
+      "id": 140
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1831,7 +1857,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2017/10/Goldtime_logo-2-200x80.jpg",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/suur-hinnasadu-20/",
-      "id": 139
+      "id": 141
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1844,7 +1870,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2017/10/womens-secret-logo-200x80.png",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/taishinnaga-tooted-30-9/",
-      "id": 140
+      "id": 142
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1857,7 +1883,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.tartukaubamaja.ee/wp-content/uploads/2021/01/Nimetu-kujundus-67-142x80.png",
       "sourceUrl": "https://www.tartukaubamaja.ee/offer/talvine-allahindlus-kuni-50/",
-      "id": 141
+      "id": 143
     },
     {
       "mall": "Tartu Kaubamaja",
@@ -1870,7 +1896,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.qualityunit.com/privacy-policy/",
-      "id": 142
+      "id": 144
     },
     {
       "mall": "Tasku Keskus",
@@ -1883,7 +1909,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/paevapakkumised/",
-      "id": 143
+      "id": 145
     },
     {
       "mall": "Tasku Keskus",
@@ -1896,7 +1922,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/keskusest/",
-      "id": 144
+      "id": 146
     },
     {
       "mall": "Tasku Keskus",
@@ -1909,7 +1935,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/stiilinoustamine/",
-      "id": 145
+      "id": 147
     },
     {
       "mall": "Tasku Keskus",
@@ -1922,7 +1948,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/teerajajate-allee/",
-      "id": 146
+      "id": 148
     },
     {
       "mall": "Tasku Keskus",
@@ -1935,7 +1961,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/reklaam/",
-      "id": 147
+      "id": 149
     },
     {
       "mall": "Tasku Keskus",
@@ -1948,7 +1974,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/en/info-kulastajale/",
-      "id": 148
+      "id": 150
     },
     {
       "mall": "Tasku Keskus",
@@ -1961,7 +1987,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/pakkumine/ideaal-kosmeetika-19/",
-      "id": 149
+      "id": 151
     },
     {
       "mall": "Tasku Keskus",
@@ -1974,7 +2000,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/pakkumine/da-vinci-pasta-pizz/",
-      "id": 150
+      "id": 152
     },
     {
       "mall": "Tasku Keskus",
@@ -1987,7 +2013,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/pakkumine/change-lingerie-21/",
-      "id": 151
+      "id": 153
     },
     {
       "mall": "Tasku Keskus",
@@ -2000,7 +2026,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/pakkumine/gardest-lillepood-10/",
-      "id": 152
+      "id": 154
     },
     {
       "mall": "Tasku Keskus",
@@ -2013,7 +2039,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/pakkumine/babyback-ribs-bbq-2/",
-      "id": 153
+      "id": 155
     },
     {
       "mall": "Tasku Keskus",
@@ -2026,7 +2052,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/pakkumine/isic-estonia-x-d-paike-eripakkumine/",
-      "id": 154
+      "id": 156
     },
     {
       "mall": "Tasku Keskus",
@@ -2039,7 +2065,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/uuripinnad/",
-      "id": 155
+      "id": 157
     },
     {
       "mall": "Tasku Keskus",
@@ -2052,254 +2078,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://tasku.ee/sisekorraeeskirjad/",
-      "id": 156
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Muu",
-      "title": "E-L 10-20 P 10-18",
-      "description": "E-L 10-20 P 10-18",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/",
-      "id": 157
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Lõunapakkumised",
-      "description": "Lõunapakkumised",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/toidukohad/lounapakkumised/",
       "id": 158
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Muu",
-      "title": "Kuidas meile tulla?",
-      "description": "Kuidas meile tulla?",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kuidas-meile-tulla/",
-      "id": 159
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Muu",
-      "title": "Sisekorraeeskiri",
-      "description": "Sisekorraeeskiri",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/sisekorraeeskiri/",
-      "id": 160
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Muu",
-      "title": "Lahtiolekuaegade erisused",
-      "description": "Lahtiolekuaegade erisused",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/lahtiolekuaegade-erisused/",
-      "id": 161
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Muu",
-      "title": "Rendi- ja reklaampinnad",
-      "description": "Rendi- ja reklaampinnad",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/rendi-ja-reklaampinnad/",
-      "id": 162
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 18.11.2026 - 04.01.2027",
-      "category": "Raamatud ja vaba aeg",
-      "title": "Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unusta",
-      "description": "Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unustamatule seiklusele? Ja kingitus pole lihtsalt kingitus, vaid unistus, mis saab teoks? Sest kujutlusvõime näeb enamat. Ja jõulude ajal võivad täituda ka kõige suuremad unistused, sest kõik kingisoovid t",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/apollo/",
-      "id": 163
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 01.12.2026 - 31.12.2026",
-      "category": "Muu",
-      "title": "Valik tervisetooteid -50%",
-      "description": "Valik tervisetooteid -50% • Kaupluse lehele",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/benu-apteek/",
-      "id": 164
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 01.12.2026 - 31.12.2026",
-      "category": "Kodu ja sisustus",
-      "title": "🌿 Igapäevased lemmikud kuni –30%",
-      "description": "🌿 Igapäevased lemmikud kuni –30% • Detsembris ootavad Bio4You püsikliente erihinnaga toiduained, toidulisandid ning kodu- ja kehahooldustooted kuni –30%. Avasta praktilised ökovalikud igaks päevaks Bio4You kaupluses! • Kaupluse lehele",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/bio4you-okopood/",
-      "id": 165
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 11.12.2026 - 24.12.2026",
-      "category": "Muu",
-      "title": "Kaupluse lehele",
-      "description": "Kaupluse lehele",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/cityalko/",
-      "id": 166
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 10.12.2026 - 21.12.2026",
-      "category": "Jalatsid",
-      "title": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodust",
-      "description": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodustust! 😊 • Kaupluse lehele",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/deichmann/",
-      "id": 167
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 11.12.2026 - 28.02.2027",
-      "category": "Muu",
-      "title": "Pakkumine kehtib uutele tellimustele raami ja klaaside koosostul. Pakkumine kehtib kõikidele Hoya prilliklaasidele. Ei k",
-      "description": "Pakkumine kehtib uutele tellimustele raami ja klaaside koosostul. Pakkumine kehtib kõikidele Hoya prilliklaasidele. Ei kehti kaubamärkidele Dior, Victoria Beckham, Celine, Chloe. Pakkumist ei saa kombineerida teiste soodustustega. • Täpsem info kaupluses. • Kaupluse lehele",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/eagle-vision/",
-      "id": 168
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 11.12.2026 - 20.12.2026",
-      "category": "Ilu ja tervis",
-      "title": "Parimad kingitused leiad Goldtime’ist -20% ilusama hinnaga!🎁✨  Suur Hinnasadu serveerib 11.-20. detsembrini kogu kauba -",
-      "description": "Parimad kingitused leiad Goldtime’ist -20% ilusama hinnaga!🎁✨  Suur Hinnasadu serveerib 11.-20. detsembrini kogu kauba -20% magusama hinnaga.✨ Pakkumine kehtib tavahinnaga toodetele. V.a valik brände. • Kaupluse lehele",
-      "discount": "-20%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/goldtime/",
-      "id": 169
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 01.12.2026 - 31.12.2026",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Kalafileeburger- 2,90€",
-      "description": "Kalafileeburger- 2,90€ • Kalafileeburger eine- 5,50€ • Kalafileeburger suur eine- 6,70€ • Toidukoha lehele",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/hesburger/",
-      "id": 170
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 15.12.2026 - 24.12.2026",
-      "category": "Riided ja mood",
-      "title": "Säästa kuni 70% jõulutoodetelt, madratsitelt, mööblilt, voodipesult ja sisustusdekoratsioonidelt",
-      "description": "Säästa kuni 70% jõulutoodetelt, madratsitelt, mööblilt, voodipesult ja sisustusdekoratsioonidelt • Kaupluse lehele",
-      "discount": "kuni70%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/jysk/",
-      "id": 171
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 02.11.2026 - 31.12.2026",
-      "category": "Ilu ja tervis",
-      "title": "Õhtud on pimedad ja pühad tulekul. Kui uued prillid on juba mõnda aega mõttes olnud, on hea hetk tulla valima.",
-      "description": "Õhtud on pimedad ja pühad tulekul. Kui uued prillid on juba mõnda aega mõttes olnud, on hea hetk tulla valima. • Kui oled mõnele raamile juba mitu korda tagasi vaadanud, vali soodustus raamile. Kui prillid käivad iga päev kaasas tööl, roolis, ekraani ees ja õhtul lugedes, vali soodustus klaasidele. Just praegu on raami",
-      "discount": "kuni-75%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/pere-optika/",
-      "id": 172
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kampaania kehtib 01.12.2026 - 31.12.2026",
-      "category": "Muu",
-      "title": "Detsembris on salon+ salongides kogu tootevalik -20% allahindlusega.",
-      "description": "Detsembris on salon+ salongides kogu tootevalik -20% allahindlusega. • Kaupluse lehele",
-      "discount": "-20%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused/salon/",
-      "id": 173
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Muu",
-      "title": "Kauplused ja esindused",
-      "description": "Kauplused ja esindused",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/kauplused-ja-esindused/",
-      "id": 174
-    },
-    {
-      "mall": "Kaubamajakas",
-      "city": "Pärnu",
-      "store": "Kaubamajakas",
-      "category": "Muu",
-      "title": "Toidukohad - Gurmaania",
-      "description": "Toidukohad - Gurmaania",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://kaubamajakas.ee/toidukohad/",
-      "id": 175
     },
     {
       "mall": "Port Artur 2",
@@ -2312,7 +2091,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/port-artur-meedia/",
-      "id": 176
+      "id": 159
     },
     {
       "mall": "Port Artur 2",
@@ -2325,7 +2104,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/?category=aksessuaarid",
-      "id": 177
+      "id": 160
     },
     {
       "mall": "Port Artur 2",
@@ -2338,7 +2117,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/aida10arimaja/",
-      "id": 178
+      "id": 161
     },
     {
       "mall": "Viimsi Keskus",
@@ -2351,7 +2130,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0004_Selver.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/hea-mote-head-pakkumised/",
-      "id": 179
+      "id": 162
     },
     {
       "mall": "Viimsi Keskus",
@@ -2364,7 +2143,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/Viimsi_Keskus_kl_630x235_Apollo_Pood.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/kingisoovid-taituvad-apollos/",
-      "id": 180
+      "id": 163
     },
     {
       "mall": "Viimsi Keskus",
@@ -2377,7 +2156,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/0016_GoldTome.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/suur-hinnasadu-30/",
-      "id": 181
+      "id": 164
     },
     {
       "mall": "Viimsi Keskus",
@@ -2390,7 +2169,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/0005_ProOptika.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/raamid-voi-klaasid-50/",
-      "id": 182
+      "id": 165
     },
     {
       "mall": "Viimsi Keskus",
@@ -2403,7 +2182,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0014_MakeYourID.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/laste-juukseloikus-al-18-e/",
-      "id": 183
+      "id": 166
     },
     {
       "mall": "Viimsi Keskus",
@@ -2416,7 +2195,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/p-n-kingituseks-1-tund-bowlingut/",
-      "id": 184
+      "id": 167
     },
     {
       "mall": "Viimsi Keskus",
@@ -2429,7 +2208,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/laste-bowlingupakett-e-r-25/",
-      "id": 185
+      "id": 168
     },
     {
       "mall": "Viimsi Keskus",
@@ -2442,7 +2221,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/e-n-toidumenuu-sooduskoodiga-30/",
-      "id": 186
+      "id": 169
     },
     {
       "mall": "Viimsi Keskus",
@@ -2455,7 +2234,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/pasta-carbonara-coca-cola-12-e/",
-      "id": 187
+      "id": 170
     },
     {
       "mall": "Viimsi Keskus",
@@ -2468,7 +2247,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/apollo-klubi-liikmetele-risotto-funghi-vaid-990-e/",
-      "id": 188
+      "id": 171
     },
     {
       "mall": "Viimsi Keskus",
@@ -2481,7 +2260,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/opilastele-e-r-kella-14-17-lemmikroad-vaid-6-50-e/",
-      "id": 189
+      "id": 172
     },
     {
       "mall": "Viimsi Keskus",
@@ -2494,7 +2273,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/e-r-lounapakkumised-al-750-e/",
-      "id": 190
+      "id": 173
     },
     {
       "mall": "Keila Keskus",
@@ -2507,7 +2286,33 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/uploads/2022/11/Group-38-1.svg",
       "sourceUrl": "https://keilakeskus.ee/",
-      "id": 191
+      "id": 174
+    },
+    {
+      "mall": "Keila Keskus",
+      "city": "Keila",
+      "store": "16.12.26",
+      "category": "Jalatsid",
+      "title": "Sportlandis on alanud OSTUFESTIVAL!",
+      "description": "Sportlandis on alanud OSTUFESTIVAL! • Hinnad all kuni -60%! Sind ootab lai valik spordi- ja vabaajatooteid eriti heade hindadega. • Loe edasi",
+      "discount": "kuni-60%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
+      "sourceUrl": "https://keilakeskus.ee/sportlandis-on-alanud-ostufestival/?from=2410",
+      "id": 175
+    },
+    {
+      "mall": "Keila Keskus",
+      "city": "Keila",
+      "store": "16.12.26",
+      "category": "Ilu ja tervis",
+      "title": "Instrumentariumi jõulukampaania",
+      "description": "Instrumentariumi jõulukampaania • Jõulukampaania raames -40% kogu prillilt kuni 24.detsembrini. • Loe edasi",
+      "discount": "-40%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
+      "sourceUrl": "https://keilakeskus.ee/instrumentariumi-pakkumine/?from=2410",
+      "id": 176
     },
     {
       "mall": "Keila Keskus",
@@ -2520,7 +2325,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/coop_nadalapakkumine/?from=2410",
-      "id": 192
+      "id": 177
     },
     {
       "mall": "Keila Keskus",
@@ -2533,20 +2338,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/suur-hinnasadu/?from=2410",
-      "id": 193
-    },
-    {
-      "mall": "Keila Keskus",
-      "city": "Keila",
-      "store": "03.12.26",
-      "category": "Ilu ja tervis",
-      "title": "Instrumentariumi pakkumine",
-      "description": "Instrumentariumi pakkumine • Kas uued raamid või klaasid? Nüüd saad mõlemad kuni -50% soodsamalt! • Loe edasi",
-      "discount": "kuni-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
-      "sourceUrl": "https://keilakeskus.ee/instrumentariumi-pakkumine/?from=2410",
-      "id": 194
+      "id": 178
     },
     {
       "mall": "Keila Keskus",
@@ -2559,7 +2351,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/vaarikate-eriseanss-seatapp/?from=2410",
-      "id": 195
+      "id": 179
     },
     {
       "mall": "Keila Keskus",
@@ -2572,7 +2364,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/ideaal-kosmeetika-pakkumised/?from=2410",
-      "id": 196
+      "id": 180
     },
     {
       "mall": "Keila Keskus",
@@ -2585,7 +2377,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/joulukink-apollo-kinost/?from=2410",
-      "id": 197
+      "id": 181
     },
     {
       "mall": "Keila Keskus",
@@ -2598,7 +2390,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/apollo-kinos-swedbanki-teisipaev/?from=2410",
-      "id": 198
+      "id": 182
     },
     {
       "mall": "Keila Keskus",
@@ -2611,7 +2403,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/rikets-lilled-puhade-ootus-algab-siit/?from=2410",
-      "id": 199
+      "id": 183
     },
     {
       "mall": "Keila Keskus",
@@ -2624,7 +2416,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/kingisoovid-taituvad-apollos/?from=2410",
-      "id": 200
+      "id": 184
     },
     {
       "mall": "Keila Keskus",
@@ -2637,7 +2429,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/monk_pidupaevakombo/?from=2410",
-      "id": 201
+      "id": 185
     },
     {
       "mall": "Keila Keskus",
@@ -2650,7 +2442,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/poke-bowl/?from=2410",
-      "id": 202
+      "id": 186
     },
     {
       "mall": "Keila Keskus",
@@ -2663,7 +2455,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/kinopilet_monk/?from=2410",
-      "id": 203
+      "id": 187
     },
     {
       "mall": "Keila Keskus",
@@ -2676,7 +2468,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/trenn_tehtud/?from=2410",
-      "id": 204
+      "id": 188
     },
     {
       "mall": "Keila Keskus",
@@ -2689,20 +2481,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
       "sourceUrl": "https://keilakeskus.ee/koolikombo_roccos/?from=2410",
-      "id": 205
-    },
-    {
-      "mall": "Keila Keskus",
-      "city": "Keila",
-      "store": "09.09.26",
-      "category": "Ilu ja tervis",
-      "title": "Keila Keskuses prilliraamid ja päikeseprillid kuni -70%",
-      "description": "Keila Keskuses prilliraamid ja päikeseprillid kuni -70% • Kuni 70% soodsamad raamid ja päikeseprillid on Keila Keskuse Instrumentariumis teile 7 päeva nädalas. Kiirustage! • Loe edasi",
-      "discount": "kuni-70%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://keilakeskus.ee/wp-content/themes/keilakeskus/images/pinkK.svg",
-      "sourceUrl": "https://keilakeskus.ee/instrumentarium_suvi_sygis/?from=2410",
-      "id": 206
+      "id": 189
     },
     {
       "mall": "Keila Keskus",
@@ -2715,7 +2494,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://reaktiiv.com/",
-      "id": 207
+      "id": 190
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -2728,7 +2507,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "javascript:;",
-      "id": 208
+      "id": 191
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -2741,7 +2520,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://emojipedia.org/sparkles",
-      "id": 209
+      "id": 192
     }
   ]
 }
