@@ -53,8 +53,7 @@ def leia_allahindlus(tekst):
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
 def kraabi_keskus(page, keskus):
-    pakkumised = []
-    # Range 25-sekundiline piirang, et üks aeglane leht ei blokeeriks kogu tööd
+    pakkumised_dict = {}
     page.goto(keskus["url"], timeout=25000, wait_until="domcontentloaded")
     page.wait_for_timeout(3000)
 
@@ -67,11 +66,53 @@ def kraabi_keskus(page, keskus):
         except Exception:
             pass
 
-    for pos in [1000, 2500, 4000]:
+    for pos in [1000, 2200, 3500, 5000]:
         page.mouse.wheel(0, pos)
-        page.wait_for_timeout(400)
+        page.wait_for_timeout(500)
 
     kaardid = page.evaluate("""() => {
+        function leiaPilt(konteiner) {
+            if (!konteiner) return '';
+            const img = konteiner.querySelector('img');
+            if (img) {
+                const kandidaadid = [
+                    img.currentSrc,
+                    img.getAttribute('data-src'),
+                    img.getAttribute('data-lazy-src'),
+                    img.getAttribute('data-original'),
+                    img.src
+                ];
+                for (const c of kandidaadid) {
+                    if (c && !c.startsWith('data:image/svg') && !c.includes('placeholder') && c.length > 5) {
+                        return c;
+                    }
+                }
+                if (img.srcset) {
+                    const esimene = img.srcset.split(',')[0].trim().split(' ')[0];
+                    if (esimene && !esimene.startsWith('data:')) return esimene;
+                }
+            }
+            const source = konteiner.querySelector('source[srcset]');
+            if (source && source.srcset) {
+                const esimene = source.srcset.split(',')[0].trim().split(' ')[0];
+                if (esimene && !esimene.startsWith('data:')) return esimene;
+            }
+            const bgAttrEl = konteiner.querySelector('[data-bg], [data-background], [data-background-image]');
+            if (bgAttrEl) {
+                const val = bgAttrEl.getAttribute('data-bg') || bgAttrEl.getAttribute('data-background') || bgAttrEl.getAttribute('data-background-image');
+                if (val && val.length > 5) return val;
+            }
+            const koik = [konteiner, ...Array.from(konteiner.querySelectorAll('div, span, figure, a'))];
+            for (const node of koik) {
+                const bg = window.getComputedStyle(node).backgroundImage;
+                if (bg && bg !== 'none' && bg.includes('url(') && !bg.includes('data:image/svg')) {
+                    const m = bg.match(/url\\(["']?(.*?)["']?\\)/);
+                    if (m && m[1]) return m[1];
+                }
+            }
+            return '';
+        }
+
         const tulemused = [];
         const selektorid = 'article, [class*="offer"], [class*="campaign"], [class*="pakkumi"], [class*="kampaani"], [class*="card"], main a, .content a';
         const elemendid = Array.from(document.querySelectorAll(selektorid));
@@ -93,23 +134,9 @@ def kraabi_keskus(page, keskus):
                 href = '';
             }
 
-            let imgSrc = '';
-            const img = el.querySelector('img');
-            if (img) {
-                imgSrc = img.currentSrc || img.src || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '';
-                if (!imgSrc && img.srcset) {
-                    imgSrc = img.srcset.split(',')[0].trim().split(' ')[0];
-                }
-            }
-            if (!imgSrc) {
-                const bgEl = [el, ...Array.from(el.querySelectorAll('div, span, figure'))].find(node => {
-                    const bg = window.getComputedStyle(node).backgroundImage;
-                    return bg && bg !== 'none' && bg.includes('url(');
-                });
-                if (bgEl) {
-                    const m = window.getComputedStyle(bgEl).backgroundImage.match(/url\\(["']?(.*?)["']?\\)/);
-                    if (m && m[1]) imgSrc = m[1];
-                }
+            let imgSrc = leiaPilt(el);
+            if (!imgSrc && el.parentElement && (el.parentElement.innerText || '').length < 1500) {
+                imgSrc = leiaPilt(el.parentElement);
             }
 
             tulemused.push({ href, tekst, imgSrc });
@@ -124,12 +151,10 @@ def kraabi_keskus(page, keskus):
         "üldtingimused", "kasutustingimused", "uudiskiri", "tule tööle"
     ]
 
-    nahtud_pealkirjad = set()
-
     for k in kaardid:
         href = k["href"] or keskus["url"]
         tekst = k["tekst"]
-        img_src = k["imgSrc"]
+        img_src = (k["imgSrc"] or "").strip()
 
         if any(w in href.lower() or w in tekst.lower() for w in keelatud):
             continue
@@ -154,16 +179,21 @@ def kraabi_keskus(page, keskus):
             pealkiri = puhtad[0][:120]
             kirjeldus = puhtad[0][:320]
 
-        voti = f"{keskus['name']}_{pealkiri.lower()[:40]}"
-        if voti in nahtud_pealkirjad:
-            continue
-        nahtud_pealkirjad.add(voti)
-
-        if img_src and img_src.startswith("/"):
-            domeen = "/".join(keskus["url"].split("/")[:3])
+        domeen = "/".join(keskus["url"].split("/")[:3])
+        if img_src.startswith("//"):
+            img_src = "https:" + img_src
+        elif img_src.startswith("/"):
             img_src = domeen + img_src
+        if not img_src.startswith("http"):
+            img_src = ""
 
-        pakkumised.append({
+        # Võti on kas unikaalne alamlehe link või (kui link on avaleht) pealkiri
+        if href != keskus["url"]:
+            voti = f"url_{href.rstrip('/').lower()}"
+        else:
+            voti = f"txt_{keskus['name']}_{pealkiri.lower()[:40]}"
+
+        uus_kirje = {
             "mall": keskus["name"],
             "city": keskus["city"],
             "store": pood,
@@ -172,11 +202,17 @@ def kraabi_keskus(page, keskus):
             "description": kirjeldus,
             "discount": leia_allahindlus(" ".join(puhtad)),
             "validUntil": "Vaata keskuse lehelt",
-            "image": img_src if (img_src and img_src.startswith("http")) else "",
+            "image": img_src,
             "sourceUrl": href
-        })
+        }
 
-    return pakkumised
+        # Kui sama pakkumine on juba olemas, asendame selle AINULT siis, kui uuel on pilt ja vanal pole
+        if voti not in pakkumised_dict:
+            pakkumised_dict[voti] = uus_kirje
+        elif not pakkumised_dict[voti]["image"] and img_src:
+            pakkumised_dict[voti] = uus_kirje
+
+    return list(pakkumised_dict.values())
 
 def main():
     koik_pakkumised = []
