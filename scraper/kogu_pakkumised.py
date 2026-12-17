@@ -55,40 +55,59 @@ def leia_allahindlus(tekst):
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
 def on_sobiv_pood(rida):
-    """Tagastab False, kui rida on kuupäev, kood, hind või muu mitte-kaupluse nimi."""
+    """Tagastab False, kui rida on kuupäev, lahtiolekuaeg, kaubagrupp, kampaania hüüdlause või kood."""
     r = (rida or "").strip()
-    if len(r) < 2 or len(r) > 45:
+    if len(r) < 2 or len(r) > 40:
         return False
 
     r_low = r.lower()
 
-    # Välistame ilmse koodi ja tehnilised sümbolid
-    if any(ch in r for ch in ["{", "}", "<", ">", ";", "/*", "*/", "function(", "var ", "const ", "http", "www.", "src=", "alt="]):
+    # 1. Välista ilmse koodi, protsentide ja hindadega read (nt "Brändid kuni -40%", "FRIIKAD 1.90€")
+    if any(ch in r for ch in ["{", "}", "<", ">", ";", "/*", "*/", "function(", "var ", "const ", "http", "www.", "src=", "alt=", "%", "€", "$"]):
         return False
 
-    # Välistame kuupäevad ja kuupäevavahemikud (nt 12.12.2026, 15.12 — 31.12, 16.12.26)
+    # 2. Välista kuupäevad ja lahtiolekuajad (nt "E-L 10-20, P 10-18", "12.12-17.12")
     if re.search(r"\d{1,2}\s*\.\s*\d{1,2}", r):
         return False
-    if re.search(r"\d{4}", r) and any(w in r_low for w in ["kuni", "alates", "kehtib", ".", "-", "–", "—"]):
+    if re.search(r"\b[e-p]\s*[-–—]\s*[e-p]\b", r_low) or re.search(r"\d{1,2}\s*[-–—]\s*\d{1,2}", r):
         return False
-    if re.search(r"(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)", r_low) and re.search(r"\d", r):
-        return False
-
-    # Välistame puhtad numbrid, hinnad ja allahindluse sildid (nt -20%, 19.90 €, 2=3, 181)
-    if re.fullmatch(r"[\d\s.,:%€$+\-−–—=/()]+", r):
-        return False
-    if r.startswith("-") and "%" in r:
+    if re.search(r"(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)", r_low):
         return False
 
-    # Välistame üldised päised ja sildid, mis ei ole poe nimed
+    # 3. Välista puhtad numbrid ja sümbolid
+    if re.fullmatch(r"[\d\s.,:+\-−–—=/()]+", r):
+        return False
+
+    # 4. Välista kaubagrupid ja kategooriad
+    kaubagrupid = {
+        "mood", "riided", "riided ja mood", "rõivad", "jalatsid", "jalanõud", "jalanõud ja kotid",
+        "ilu", "tervis", "ilu ja tervis", "ilu / tervis", "mood / kingad", "mood ja ehted",
+        "ehted", "ehted ja kingitused", "aksessuaarid", "elektroonika", "elektroonika ja tehnika",
+        "kodu", "sisustus", "kodu ja sisustus", "kodu ja tehnika", "kodu ja loomad", "toitlustus",
+        "toit", "toitlustus ja toidukaubad", "toidukaubad", "toidukohad", "söök ja jook",
+        "raamatud", "raamatud ja vaba aeg", "vaba aeg", "sport ja vaba aeg", "lapsed",
+        "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik"
+    }
+    if r_low in kaubagrupid:
+        return False
+
+    # 5. Välista tüüpilised reklaamlaused, kuupakkumised ja keskuse üldlehed
     keelatud_nimed = [
         "kehtib", "kuni", "alates", "vaata", "loe ", "kampaania", "eripakkumine",
         "sooduspakkumine", "allahindlus", "uus kollektsioon", "lõpumüük", "tühjendusmüük",
-        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised",
-        "kõik", "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo",
-        "keskusest", "lahtioleku", "infopunkt"
+        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised", "kõik ",
+        "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo", "keskusest",
+        "lahtioleku", "infopunkt", "uudised", "brändid", "valik ", "päeva iluüllatusi",
+        "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade", "talvine",
+        "suvine", "sügis", "kevad", "säästa", "kingi ", "kingisoovid", "must nädal",
+        "must reede", "suur hinnasadu", "hea mõte"
     ]
-    if any(r_low == w or r_low.startswith(w) for w in keelatud_nimed):
+    if any(w in r_low for w in [
+        "päeva iluüllatusi", "eripakkumine", "sooduspakkumine", "allahindlus", "uudised",
+        "brändid", "kingitusi", "iluüllatusi", "kuupakkumine"
+    ]):
+        return False
+    if any(r_low == w.strip() or r_low.startswith(w) for w in keelatud_nimed):
         return False
 
     return True
