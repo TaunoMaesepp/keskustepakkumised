@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 KESKUSED = [
     {"name": "Ülemiste Keskus", "city": "Tallinn", "url": "https://www.ulemiste.ee/pakkumised/", "type": "custom"},
     {"name": "Viru Keskus", "city": "Tallinn", "url": "https://virukeskus.com/eripakkumised", "type": "custom"},
-    {"name": "Rocca al Mare Kaubanduskeskus", "city": "Tallinn", "url": "https://www.roccaalmare.ee/pakkumised/", "type": "citycon"},
+    {"name": "Rocca al Mare", "city": "Tallinn", "url": "https://www.roccaalmare.ee/pakkumised/", "type": "citycon"},
     {"name": "Kristiine Keskus", "city": "Tallinn", "url": "https://www.kristiinekeskus.ee/pakkumised", "type": "citycon"},
     {"name": "Lasnamäe Centrum", "city": "Tallinn", "url": "https://lasnamaecentrum.ee/pakkumised/", "type": "custom"},
     {"name": "Nautica", "city": "Tallinn", "url": "https://www.nautica.ee/pakkumised/", "type": "custom"},
@@ -66,13 +66,11 @@ def kraabi_keskus(page, keskus):
     pakkumised = []
     ava_leht(page, keskus["url"])
     
-    # Astri lehtedele anname pikema ooteaja
     if keskus["type"] == "astri":
         page.wait_for_timeout(7000)
     else:
         page.wait_for_timeout(5000)
 
-    # Sulgeme küpsiste akna
     for btn_text in ["Nõustun", "Luba kõik", "Accept", "Selge", "Sain aru", "OK", "Olgu"]:
         try:
             btn = page.locator(f"button:has-text('{btn_text}')").first
@@ -82,12 +80,10 @@ def kraabi_keskus(page, keskus):
         except Exception:
             pass
 
-    # Kerime sujuvalt alla, et kõik pildid ja dünaamilised kaardid laeksid
     for pos in [800, 1800, 3000, 4500, 6000]:
         page.mouse.wheel(0, pos)
         page.wait_for_timeout(700)
 
-    # Kogume nii lingiga kaardid KUI KA ilma lingita kaardid (Eften, Auriga, Astri)
     kaardid = page.evaluate("""() => {
         const tulemused = [];
         const selektorid = 'article, [class*="offer"], [class*="campaign"], [class*="pakkumi"], [class*="kampaani"], [class*="card"], main a, .content a';
@@ -96,8 +92,6 @@ def kraabi_keskus(page, keskus):
         for (const el of elemendid) {
             const tekst = (el.innerText || '').trim();
             if (tekst.length < 15 || tekst.length > 1200) continue;
-
-            // Välistame üldised navigeerimisplokid
             if (el.tagName === 'NAV' || el.closest('header, footer, nav')) continue;
 
             let href = '';
@@ -112,7 +106,6 @@ def kraabi_keskus(page, keskus):
                 href = '';
             }
 
-            // Otsime pilti
             let imgSrc = '';
             const img = el.querySelector('img');
             if (img) {
