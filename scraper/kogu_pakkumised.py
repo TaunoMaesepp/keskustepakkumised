@@ -68,9 +68,31 @@ def kraabi_keskus(page, keskus):
         except Exception:
             pass
 
-    for pos in [1000, 2200, 3500, 5000, 6500]:
-        page.mouse.wheel(0, pos)
-        page.wait_for_timeout(500)
+    # Vajuta vajadusel "Lae rohkem" / "Näita veel" nuppe kuni 5 korda
+    for _ in range(5):
+        leitud_nupp = False
+        for tekst_nupp in ["Lae rohkem", "Näita rohkem", "Näita veel", "Rohkem pakkumisi", "Load more", "Show more"]:
+            try:
+                btn = page.locator(f"button:has-text('{tekst_nupp}'), a:has-text('{tekst_nupp}')").first
+                if btn.is_visible(timeout=400):
+                    btn.click()
+                    page.wait_for_timeout(1200)
+                    leitud_nupp = True
+                    break
+            except Exception:
+                pass
+        if not leitud_nupp:
+            break
+
+    # Dünaamiline kerimine kuni lehe tegeliku lõpuni
+    eelmine_korgus = 0
+    for _ in range(10):
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(700)
+        uus_korgus = page.evaluate("document.body.scrollHeight")
+        if uus_korgus == eelmine_korgus:
+            break
+        eelmine_korgus = uus_korgus
 
     kaardid = page.evaluate("""() => {
         function leiaPilt(konteiner) {
@@ -158,7 +180,8 @@ def kraabi_keskus(page, keskus):
         tekst = k["tekst"]
         img_src = (k["imgSrc"] or "").strip()
 
-        if any(w in href.lower() or w in tekst.lower() for w in keelatud):
+        # Kontrollime keelatud sõnu ainult URL-is, et päris pakkumiste tekstid ei kaoks
+        if any(w in href.lower() for w in keelatud):
             continue
 
         read = [r.strip() for r in tekst.split("\n") if len(r.strip()) > 2]
