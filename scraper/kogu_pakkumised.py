@@ -212,11 +212,24 @@ def kraabi_keskus(page, keskus):
         if not img_src.startswith("http"):
             img_src = ""
 
-        # Võti on kas unikaalne alamlehe link või (kui link on avaleht) pealkiri
-        if href != keskus["url"]:
-            voti = f"url_{href.rstrip('/').lower()}"
+        # Puhastame URL-i, pealkirja ja poe nime duplikaatide vältimiseks
+        puhas_href = href.split("?")[0].split("#")[0].rstrip("/").lower()
+        puhas_pealkiri = re.sub(r"\s+", " ", re.sub(r"[^a-zA-Z0-9äöüõÄÖÜÕ ]", "", pealkiri.lower())).strip()
+        puhas_pood = re.sub(r"\s+", " ", pood.lower()).strip()
+
+        # Erand: Goldtime I ja Goldtime II (Lõunakeskus, Rocca al Mare, Kristiine Keskus)
+        on_goldtime_erand = (
+            ("goldtime i" in puhas_pood or "goldtime ii" in puhas_pood or "goldtime" in puhas_pood)
+            and keskus["name"] in ["Lõunakeskus", "Rocca al Mare", "Kristiine Keskus"]
+        )
+
+        if on_goldtime_erand:
+            # Eristame Goldtime I ja Goldtime II pakkumisi poe nime + URL-i + pealkirja järgi
+            voti = f"gt_{keskus['name']}_{puhas_pood}_{puhas_href}_{puhas_pealkiri[:30]}"
+        elif len(puhas_pealkiri) >= 12:
+            voti = f"txt_{keskus['name']}_{puhas_pealkiri[:45]}"
         else:
-            voti = f"txt_{keskus['name']}_{pealkiri.lower()[:40]}"
+            voti = f"url_{puhas_href}"
 
         uus_kirje = {
             "mall": keskus["name"],
@@ -231,11 +244,16 @@ def kraabi_keskus(page, keskus):
             "sourceUrl": href
         }
 
-        # Kui sama pakkumine on juba olemas, asendame selle AINULT siis, kui uuel on pilt ja vanal pole
+        # Kui sama pakkumine on juba olemas, eelistame seda, millel on pilt
+        # ja pikem/sisukam kirjeldus
         if voti not in pakkumised_dict:
             pakkumised_dict[voti] = uus_kirje
-        elif not pakkumised_dict[voti]["image"] and img_src:
-            pakkumised_dict[voti] = uus_kirje
+        else:
+            olemas = pakkumised_dict[voti]
+            uuel_pilt = bool(img_src)
+            vanal_pilt = bool(olemas["image"])
+            if (uuel_pilt and not vanal_pilt) or (uuel_pilt == vanal_pilt and len(kirjeldus) > len(olemas["description"])):
+                pakkumised_dict[voti] = uus_kirje
 
     return list(pakkumised_dict.values())
 
