@@ -132,13 +132,24 @@
     function storeKey(name) {
       const k = String(name || "").trim().replace(/\s+/g, " ").toLowerCase();
       if (k.includes("goldtime")) return "goldtime";
+      if (k.includes("charlot")) return "charlot";
+      if (k.includes("coffee in") || k.includes("coffe in")) return "coffe in";
+      if (k.includes("l-cosmetics") || k.includes("lcosmetics")) return "lcosmetics";
+      if (k.includes("da vinci")) return "da vinci";
+      if (k.includes("takko")) return "takko";
       return k;
     }
 
     function formatStoreDisplay(name) {
       const s = String(name || "").trim().replace(/\s+/g, " ");
       if (!s) return "";
-      if (s.toLowerCase().includes("goldtime")) return "Goldtime";
+      const sLow = s.toLowerCase();
+      if (sLow.includes("goldtime")) return "Goldtime";
+      if (sLow.includes("charlot")) return "Charlot";
+      if (sLow.includes("coffee in") || sLow.includes("coffe in")) return "Coffe In";
+      if (sLow.includes("l-cosmetics") || sLow.includes("lcosmetics")) return "Lcosmetics";
+      if (sLow.includes("da vinci")) return "Da Vinci";
+      if (sLow.includes("takko")) return "Takko";
       if (s === s.toUpperCase() && s.length > 4) {
         return s.toLowerCase().replace(/\b\p{L}/gu, c => c.toUpperCase());
       }
@@ -186,11 +197,11 @@
         "toit", "toitlustus ja toidukaubad", "toidukaubad", "toidukohad", "söök ja jook",
         "raamatud", "raamatud ja vaba aeg", "vaba aeg", "sport ja vaba aeg", "lapsed",
         "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik",
-        "igapäevakaubad", "toidutänav"
+        "igapäevakaubad", "toidutänav", "sisustus, kodu, ehitus"
       ]);
       if (kaubagrupid.has(rLow)) return false;
 
-      // Välista sõnad ja fraasid, mis viitavad tootele, teenusele, soodustusele või kampaaniale
+      // Välista sõnad ja fraasid, mis viitavad tootele, teenusele, soodustusele, pangale või kampaaniale
       const keelatudSisaldub = [
         "pakkumi", "soodus", "kampaania", "allahindl", "lõpumüük", "tühjendusmüük",
         "hinnasadu", "iluüllatus", "õpilas", "eripakkum", "kuupakkum", "uudised",
@@ -200,7 +211,8 @@
         "hoiame kokku", "jooks algab", "trenn algab", "kalafileeburger", "kaupluse lehele",
         "klassikaline maniküür", "klassikaline pediküür", "klassika võlu", "kuivtoit",
         "küpsised", "parem jope", "püsikliendi", "tutvu valikuga", "täpsem info",
-        "täosem info", "tükike head", "vali raamid", "igapäevakaubad", "toidutänav"
+        "täosem info", "tükike head", "vali raamid", "igapäevakaubad", "toidutänav",
+        "astri grupp", "just tema moodi", "sisustus, kodu, ehitus", "coop pank"
       ];
       if (keelatudSisaldub.some(w => rLow.includes(w))) return false;
 
