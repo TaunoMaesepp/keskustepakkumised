@@ -130,12 +130,15 @@
     }
 
     function storeKey(name) {
-      return String(name || "").trim().replace(/\s+/g, " ").toLowerCase();
+      const k = String(name || "").trim().replace(/\s+/g, " ").toLowerCase();
+      if (k.includes("goldtime")) return "goldtime";
+      return k;
     }
 
     function formatStoreDisplay(name) {
       const s = String(name || "").trim().replace(/\s+/g, " ");
       if (!s) return "";
+      if (s.toLowerCase().includes("goldtime")) return "Goldtime";
       if (s === s.toUpperCase() && s.length > 4) {
         return s.toLowerCase().replace(/\b\p{L}/gu, c => c.toUpperCase());
       }
@@ -144,21 +147,30 @@
 
     function onSobivPood(rida) {
       const r = String(rida || "").trim();
-      if (r.length < 2 || r.length > 36) return false;
+      if (r.length < 2 || r.length > 28) return false;
       const rLow = r.toLowerCase();
 
-      // Välista kõik "pakkumi..." tüvega sõnad (pakkumine, pakkumised, sooduspakkumised jne)
-      if (rLow.includes("pakkumi")) return false;
+      // Välista kaubanduskeskused (need on eraldi Kaubanduskeskus filtris)
+      const keskusteNimed = new Set([
+        "ülemiste keskus", "viru keskus", "rocca al mare", "kristiine keskus",
+        "lasnamäe centrum", "solaris", "nautica", "järve keskus", "magistral",
+        "magistrali keskus", "lõunakeskus", "tartu kaubamaja", "tasku keskus",
+        "pärnu keskus", "kaubamajakas", "port artur", "port artur 2", "astri keskus",
+        "fama keskus", "uku keskus", "pargi keskus", "põhjakeskus", "kagukeskus",
+        "auriga", "viimsi keskus", "keila keskus", "rannarootsi keskus"
+      ]);
+      if (keskusteNimed.has(rLow)) return false;
 
-      // Välista koodijupid, protsendid, hinnad, jutumärgid ja hüüumärgid
-      if (/[{}<>;%€$"!?“”]|\/\*|\*\/|function\(|var |const |http|www\.|src=|alt=/i.test(r)) return false;
+      // Välista koodijupid, protsendid, hinnad, valemid (3=2, 1+1), jutumärgid, kolmpunktid jne
+      if (/[{}<>;%€$"!?“”=+…]|\/\*|\*\/|function\(|var |const |http|www\.|src=|alt=|\.\.\./i.test(r)) return false;
 
       // Välista sulgudes algavad sildid (nt "(Üli)õpilaspakkumine")
       if (r.startsWith("(")) return false;
 
-      // Välista kuupäevad, aastaarvud ja lahtiolekuajad (nt "2026 lõpumüük", "E-L 10-20, P 10-18")
+      // Välista kuupäevad, aastaarvud, valemid (3=2, 2+1) ja lahtiolekuajad
       if (/\b20\d{2}\b/.test(r)) return false;
       if (/\d{1,2}\s*\.\s*\d{1,2}/.test(r)) return false;
+      if (/\d\s*=\s*\d|\d\s*\+\s*\d/.test(r)) return false;
       if (/\b[e-p]\s*[-–—]\s*[e-p]\b/.test(rLow) || /\d{1,2}\s*[-–—]\s*\d{1,2}/.test(r)) return false;
       if (/(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)/.test(rLow)) return false;
 
@@ -173,22 +185,27 @@
         "kodu", "sisustus", "kodu ja sisustus", "kodu ja tehnika", "kodu ja loomad", "toitlustus",
         "toit", "toitlustus ja toidukaubad", "toidukaubad", "toidukohad", "söök ja jook",
         "raamatud", "raamatud ja vaba aeg", "vaba aeg", "sport ja vaba aeg", "lapsed",
-        "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik"
+        "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik",
+        "igapäevakaubad", "toidutänav"
       ]);
       if (kaubagrupid.has(rLow)) return false;
 
-      // Välista sõnad, mis viitavad kampaania pealkirjale või üldisele lehele
+      // Välista sõnad ja fraasid, mis viitavad tootele, teenusele, soodustusele või kampaaniale
       const keelatudSisaldub = [
-        "pakkumi", "kampaania", "allahindlus", "lõpumüük", "tühjendusmüük",
+        "pakkumi", "soodus", "kampaania", "allahindl", "lõpumüük", "tühjendusmüük",
         "hinnasadu", "iluüllatus", "õpilas", "eripakkum", "kuupakkum", "uudised",
         "avaleht", "brändid", "kingitus", "kingitusi", "kingisoovid", "hakkame",
-        "sättima", "pühadeks", "must nädal", "must reede",
-        "lahtioleku", "infopunkt", "üldinfo", "keskusest", "sorteeri", "kinkekaart"
+        "sättima", "pühadeks", "must nädal", "must reede", "hinnaga", "tavahind",
+        "lahtioleku", "infopunkt", "üldinfo", "keskusest", "sorteeri", "kinkekaart",
+        "hoiame kokku", "jooks algab", "trenn algab", "kalafileeburger", "kaupluse lehele",
+        "klassikaline maniküür", "klassikaline pediküür", "klassika võlu", "kuivtoit",
+        "küpsised", "parem jope", "püsikliendi", "tutvu valikuga", "täpsem info",
+        "täosem info", "tükike head", "vali raamid", "igapäevakaubad", "toidutänav"
       ];
       if (keelatudSisaldub.some(w => rLow.includes(w))) return false;
 
       const keelatudAlgus = [
-        "kehtib", "kuni", "alates", "vaata", "loe ", "uus kollektsioon", "soodus",
+        "kehtib", "kuni", "alates", "vaata", "loe ", "uus kollektsioon",
         "kõik ", "esc", "esteng", "est", "poed ", "kauplused", "valik ",
         "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade",
         "talvine", "suvine", "sügis", "kevad", "säästa", "kingi ", "hea mõte"
@@ -220,13 +237,13 @@
       const cityCounts = {};
       const mallCounts = {};
       const categoryCounts = {};
-      const storeMap = {}; // võti = väiketähtedes nimi, väärtus = { label, count }
+      const storeMap = {};
 
       offers.forEach(function (o) {
         if (o.city) cityCounts[o.city] = (cityCounts[o.city] || 0) + 1;
         if (o.mall) mallCounts[o.mall] = (mallCounts[o.mall] || 0) + 1;
         if (o.category) categoryCounts[o.category] = (categoryCounts[o.category] || 0) + 1;
-        if (o.store && onSobivPood(o.store) && !storeKey(o.store).includes("pakkumi")) {
+        if (o.store && onSobivPood(o.store)) {
           const key = storeKey(o.store);
           const candidateLabel = formatStoreDisplay(o.store);
           if (!storeMap[key]) {
