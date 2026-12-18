@@ -54,19 +54,38 @@ def leia_allahindlus(tekst):
     match = re.search(r'(-\s*\d+\s*%|−\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*[-−]?\s*\d+\s*%|2\s*=\s*3|1\s*\+\s*1)', tekst, re.IGNORECASE)
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
+def normaliseeri_pood_nimi(nimi):
+    """Ühtlustab kaupluse nime suurtähtede/tühikute osas (nt GOLDTIME -> Goldtime)."""
+    s = re.sub(r"\s+", " ", (nimi or "").strip())
+    if not s:
+        return ""
+    if s.isupper() and len(s) > 4:
+        return s.title()
+    return s
+
 def on_sobiv_pood(rida):
-    """Tagastab False, kui rida on kuupäev, lahtiolekuaeg, kaubagrupp, kampaania hüüdlause või kood."""
+    """Tagastab False, kui rida on kuupäev, aastaarv, kampaania pealkiri, kaubagrupp või kood."""
     r = (rida or "").strip()
-    if len(r) < 2 or len(r) > 40:
+    if len(r) < 2 or len(r) > 36:
         return False
 
     r_low = r.lower()
 
-    # 1. Välista ilmse koodi, protsentide ja hindadega read (nt "Brändid kuni -40%", "FRIIKAD 1.90€")
-    if any(ch in r for ch in ["{", "}", "<", ">", ";", "/*", "*/", "function(", "var ", "const ", "http", "www.", "src=", "alt=", "%", "€", "$"]):
+    # Välista kõik "pakkumi..." tüvega sõnad (pakkumine, pakkumised, sooduspakkumised jne)
+    if "pakkumi" in r_low:
         return False
 
-    # 2. Välista kuupäevad ja lahtiolekuajad (nt "E-L 10-20, P 10-18", "12.12-17.12")
+    # 1. Välista ilmse koodi, protsentide, hindade, jutumärkide ja hüüumärkidega read
+    if any(ch in r for ch in ["{", "}", "<", ">", ";", "/*", "*/", "function(", "var ", "const ", "http", "www.", "src=", "alt=", "%", "€", "$", '"', "!", "?", "“", "”"]):
+        return False
+
+    # 2. Välista sulgudes algavad sildid (nt "(Üli)õpilaspakkumine")
+    if r.startswith("("):
+        return False
+
+    # 3. Välista kuupäevad, aastaarvud ja lahtiolekuajad (nt "2026 lõpumüük", "E-L 10-20, P 10-18", "12.12-17.12")
+    if re.search(r"\b20\d{2}\b", r):
+        return False
     if re.search(r"\d{1,2}\s*\.\s*\d{1,2}", r):
         return False
     if re.search(r"\b[e-p]\s*[-–—]\s*[e-p]\b", r_low) or re.search(r"\d{1,2}\s*[-–—]\s*\d{1,2}", r):
@@ -74,11 +93,11 @@ def on_sobiv_pood(rida):
     if re.search(r"(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)", r_low):
         return False
 
-    # 3. Välista puhtad numbrid ja sümbolid
+    # 4. Välista puhtad numbrid ja sümbolid
     if re.fullmatch(r"[\d\s.,:+\-−–—=/()]+", r):
         return False
 
-    # 4. Välista kaubagrupid ja kategooriad
+    # 5. Välista kaubagrupid ja kategooriad
     kaubagrupid = {
         "mood", "riided", "riided ja mood", "rõivad", "jalatsid", "jalanõud", "jalanõud ja kotid",
         "ilu", "tervis", "ilu ja tervis", "ilu / tervis", "mood / kingad", "mood ja ehted",
@@ -91,23 +110,24 @@ def on_sobiv_pood(rida):
     if r_low in kaubagrupid:
         return False
 
-    # 5. Välista tüüpilised reklaamlaused, kuupakkumised ja keskuse üldlehed
-    keelatud_nimed = [
-        "kehtib", "kuni", "alates", "vaata", "loe ", "kampaania", "eripakkumine",
-        "sooduspakkumine", "allahindlus", "uus kollektsioon", "lõpumüük", "tühjendusmüük",
-        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised", "kõik ",
-        "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo", "keskusest",
-        "lahtioleku", "infopunkt", "uudised", "brändid", "valik ", "päeva iluüllatusi",
-        "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade", "talvine",
-        "suvine", "sügis", "kevad", "säästa", "kingi ", "kingisoovid", "must nädal",
-        "must reede", "suur hinnasadu", "hea mõte"
+    # 6. Välista sõnad, mis viitavad kampaania pealkirjale või üldisele lehele, mitte poe nimele
+    keelatud_sisaldub = [
+        "pakkumi", "kampaania", "allahindlus", "lõpumüük", "tühjendusmüük",
+        "hinnasadu", "iluüllatus", "õpilas", "eripakkum", "kuupakkum", "uudised",
+        "avaleht", "brändid", "kingitus", "kingitusi", "kingisoovid", "hakkame",
+        "sättima", "pühadeks", "must nädal", "must reede",
+        "lahtioleku", "infopunkt", "üldinfo", "keskusest", "sorteeri", "kinkekaart"
     ]
-    if any(w in r_low for w in [
-        "päeva iluüllatusi", "eripakkumine", "sooduspakkumine", "allahindlus", "uudised",
-        "brändid", "kingitusi", "iluüllatusi", "kuupakkumine"
-    ]):
+    if any(w in r_low for w in keelatud_sisaldub):
         return False
-    if any(r_low == w.strip() or r_low.startswith(w) for w in keelatud_nimed):
+
+    keelatud_algus = [
+        "kehtib", "kuni", "alates", "vaata", "loe ", "uus kollektsioon", "soodus",
+        "kõik ", "esc", "esteng", "est", "poed ", "kauplused", "valik ",
+        "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade",
+        "talvine", "suvine", "sügis", "kevad", "säästa", "kingi ", "hea mõte"
+    ]
+    if any(r_low == w.strip() or r_low.startswith(w) for w in keelatud_algus):
         return False
 
     return True
@@ -119,7 +139,7 @@ def vali_pood_ja_pealkiri(puhtad, keskus_nimi, fallback_pealkiri=""):
 
     sobivad_poed = [r for r in puhtad if on_sobiv_pood(r)]
     if sobivad_poed:
-        pood = sobivad_poed[0][:50]
+        pood = normaliseeri_pood_nimi(sobivad_poed[0])[:50]
         ylejaanud = [r for r in puhtad if r != sobivad_poed[0]]
         pealkiri = ylejaanud[0][:120] if ylejaanud else pood
         kirjeldus = " • ".join(ylejaanud)[:320] if ylejaanud else pealkiri
@@ -287,7 +307,6 @@ def kraabi_keskus(page, keskus):
                 href = '';
             }
 
-            // Otsime pilti elemendist ja kuni 3 taset vanem-elementidest (Astri/Auriga jaoks)
             let imgSrc = leiaPilt(el);
             if (!imgSrc) {
                 let p = el.parentElement;
@@ -305,7 +324,7 @@ def kraabi_keskus(page, keskus):
         return tulemused;
     }""")
 
-    # Pargi Keskuse eripüüdja: kampaaniad on ilma tekstita piltidena (/campaign-pictures/)
+    # Pargi Keskuse eripüüdja
     if "pargikeskus.ee" in keskus["url"]:
         pargi_pildid = page.evaluate("""() => {
             const tulemused = [];
@@ -331,8 +350,10 @@ def kraabi_keskus(page, keskus):
             if not img_url:
                 continue
             pood_nimi = (pp["pood"] or "").strip()
-            if not on_sobiv_pood(pood_nimi) or "kampaania" in pood_nimi.lower() or "sooduspakkumised" in pood_nimi.lower():
+            if not on_sobiv_pood(pood_nimi):
                 pood_nimi = "Pargi Keskus"
+            else:
+                pood_nimi = normaliseeri_pood_nimi(pood_nimi)
 
             pakkumised_dict[f"pargi_{img_url}"] = {
                 "mall": keskus["name"],
@@ -347,7 +368,7 @@ def kraabi_keskus(page, keskus):
                 "sourceUrl": keskus["url"]
             }
 
-    # Auriga eripüüdja: haarab kõik sooduskampaania kaardid ja pildid ka lühikese tekstiga
+    # Auriga eripüüdja
     if "auriga.ee" in keskus["url"]:
         auriga_kaardid = page.evaluate("""() => {
             const tulemused = [];
@@ -392,7 +413,7 @@ def kraabi_keskus(page, keskus):
                 "sourceUrl": href
             }
 
-    # Järve Keskuse eripüüdja: vajutab laadimisnuppe ja eristab pakkumisi URL-i / pildi järgi
+    # Järve Keskuse eripüüdja
     if "jarvekeskus.ee" in keskus["url"]:
         for _ in range(10):
             leitud_nupp = False
@@ -473,15 +494,11 @@ def kraabi_keskus(page, keskus):
         href_low = href.lower()
         tekst_low = tekst.lower()
 
-        # 1. Välista ilmselge prügi URL-is
         if any(w in href_low for w in keelatud_url):
             continue
-
-        # 2. Välista ilmselged mitte-pakkumiste plokid tekstis
         if any(w in tekst_low for w in keelatud_tekst):
             continue
 
-        # 3. Nõua, et kirje oleks päriselt pakkumine (URL-i või teksti järgi)
         on_pakkumise_url = any(w in href_low for w in ["/pakkum", "/kampaani", "/offer", "/promo", "/soodus", "/eripakkum"])
         on_pakkumise_tekst = any(w in tekst_low for w in pakkumise_marksonad)
         if not (on_pakkumise_url or on_pakkumise_tekst):
@@ -499,12 +516,10 @@ def kraabi_keskus(page, keskus):
         pood, pealkiri, kirjeldus = vali_pood_ja_pealkiri(puhtad, keskus["name"])
         img_src = puhasta_pilt(k["imgSrc"], domeen)
 
-        # Puhastame URL-i, pealkirja ja poe nime duplikaatide vältimiseks
         puhas_href = href.split("?")[0].split("#")[0].rstrip("/").lower()
         puhas_pealkiri = re.sub(r"\s+", " ", re.sub(r"[^a-zA-Z0-9äöüõÄÖÜÕ ]", "", pealkiri.lower())).strip()
         puhas_pood = re.sub(r"\s+", " ", pood.lower()).strip()
 
-        # Erand: Goldtime I ja Goldtime II (Lõunakeskus, Rocca al Mare, Kristiine Keskus)
         on_goldtime_erand = (
             ("goldtime i" in puhas_pood or "goldtime ii" in puhas_pood or "goldtime" in puhas_pood)
             and keskus["name"] in ["Lõunakeskus", "Rocca al Mare", "Kristiine Keskus"]
