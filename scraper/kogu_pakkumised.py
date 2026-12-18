@@ -51,53 +51,67 @@ def maara_kategooria(tekst):
     return "Muu"
 
 def leia_allahindlus(tekst):
-    match = re.search(r'(-\s*\d+\s*%|−\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*[-−]?\s*\d+\s*%|2\s*=\s*3|1\s*\+\s*1)', tekst, re.IGNORECASE)
+    match = re.search(r'(-\s*\d+\s*%|−\s*\d+\s*%|\d+\s*%\s*soodsam|kuni\s*[-−]?\s*\d+\s*%|2\s*=\s*3|3\s*=\s*2|1\s*\+\s*1|2\s*\+\s*1)', tekst, re.IGNORECASE)
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
 def normaliseeri_pood_nimi(nimi):
-    """Ühtlustab kaupluse nime suurtähtede/tühikute osas (nt GOLDTIME -> Goldtime)."""
+    """Ühtlustab kaupluse nime suurtähtede/tühikute osas ja liidab kõik Goldtime variandid üheks."""
     s = re.sub(r"\s+", " ", (nimi or "").strip())
     if not s:
         return ""
+    if "goldtime" in s.lower():
+        return "Goldtime"
     if s.isupper() and len(s) > 4:
         return s.title()
     return s
 
 def on_sobiv_pood(rida):
-    """Tagastab False, kui rida on kuupäev, aastaarv, kampaania pealkiri, kaubagrupp või kood."""
+    """Tagastab False, kui rida on keskus, kuupäev, aastaarv, soodustingimus, kampaania pealkiri, kaubagrupp või kood."""
     r = (rida or "").strip()
-    if len(r) < 2 or len(r) > 36:
+    if len(r) < 2 or len(r) > 28:
         return False
 
     r_low = r.lower()
 
-    # Välista kõik "pakkumi..." tüvega sõnad (pakkumine, pakkumised, sooduspakkumised jne)
-    if "pakkumi" in r_low:
+    # Välista kaubanduskeskused (need on eraldi Kaubanduskeskus filtris)
+    keskuste_nimed = {
+        "ülemiste keskus", "viru keskus", "rocca al mare", "kristiine keskus",
+        "lasnamäe centrum", "solaris", "nautica", "järve keskus", "magistral",
+        "magistrali keskus", "lõunakeskus", "tartu kaubamaja", "tasku keskus",
+        "pärnu keskus", "kaubamajakas", "port artur", "port artur 2", "astri keskus",
+        "fama keskus", "uku keskus", "pargi keskus", "põhjakeskus", "kagukeskus",
+        "auriga", "viimsi keskus", "keila keskus", "rannarootsi keskus"
+    }
+    if r_low in keskuste_nimed:
         return False
 
-    # 1. Välista ilmse koodi, protsentide, hindade, jutumärkide ja hüüumärkidega read
-    if any(ch in r for ch in ["{", "}", "<", ">", ";", "/*", "*/", "function(", "var ", "const ", "http", "www.", "src=", "alt=", "%", "€", "$", '"', "!", "?", "“", "”"]):
+    # Välista koodijupid, protsendid, hinnad, valemid (3=2, 1+1), jutumärgid, kolmpunktid jne
+    if any(ch in r for ch in ["{", "}", "<", ">", ";", "/*", "*/", "function(", "var ", "const ", "http", "www.", "src=", "alt=", "%", "€", "$", '"', "!", "?", "“", "”", "=", "+", "…"]):
+        return False
+    if "..." in r:
         return False
 
-    # 2. Välista sulgudes algavad sildid (nt "(Üli)õpilaspakkumine")
+    # Välista sulgudes algavad sildid (nt "(Üli)õpilaspakkumine")
     if r.startswith("("):
         return False
 
-    # 3. Välista kuupäevad, aastaarvud ja lahtiolekuajad (nt "2026 lõpumüük", "E-L 10-20, P 10-18", "12.12-17.12")
+    # Välista kuupäevad, aastaarvud, valemid (3=2, 2+1) ja lahtiolekuajad
     if re.search(r"\b20\d{2}\b", r):
         return False
     if re.search(r"\d{1,2}\s*\.\s*\d{1,2}", r):
+        return False
+    if re.search(r"\d\s*=\s*\d|\d\s*\+\s*\d", r):
         return False
     if re.search(r"\b[e-p]\s*[-–—]\s*[e-p]\b", r_low) or re.search(r"\d{1,2}\s*[-–—]\s*\d{1,2}", r):
         return False
     if re.search(r"(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)", r_low):
         return False
 
-    # 4. Välista puhtad numbrid ja sümbolid
+    # Välista puhtad numbrid ja sümbolid
     if re.fullmatch(r"[\d\s.,:+\-−–—=/()]+", r):
         return False
 
-    # 5. Välista kaubagrupid ja kategooriad
+    # Välista kaubagrupid ja kategooriad
     kaubagrupid = {
         "mood", "riided", "riided ja mood", "rõivad", "jalatsid", "jalanõud", "jalanõud ja kotid",
         "ilu", "tervis", "ilu ja tervis", "ilu / tervis", "mood / kingad", "mood ja ehted",
@@ -105,24 +119,29 @@ def on_sobiv_pood(rida):
         "kodu", "sisustus", "kodu ja sisustus", "kodu ja tehnika", "kodu ja loomad", "toitlustus",
         "toit", "toitlustus ja toidukaubad", "toidukaubad", "toidukohad", "söök ja jook",
         "raamatud", "raamatud ja vaba aeg", "vaba aeg", "sport ja vaba aeg", "lapsed",
-        "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik"
+        "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik",
+        "igapäevakaubad", "toidutänav"
     }
     if r_low in kaubagrupid:
         return False
 
-    # 6. Välista sõnad, mis viitavad kampaania pealkirjale või üldisele lehele, mitte poe nimele
+    # Välista sõnad ja fraasid, mis viitavad tootele, teenusele, soodustusele või kampaaniale
     keelatud_sisaldub = [
-        "pakkumi", "kampaania", "allahindlus", "lõpumüük", "tühjendusmüük",
+        "pakkumi", "soodus", "kampaania", "allahindl", "lõpumüük", "tühjendusmüük",
         "hinnasadu", "iluüllatus", "õpilas", "eripakkum", "kuupakkum", "uudised",
         "avaleht", "brändid", "kingitus", "kingitusi", "kingisoovid", "hakkame",
-        "sättima", "pühadeks", "must nädal", "must reede",
-        "lahtioleku", "infopunkt", "üldinfo", "keskusest", "sorteeri", "kinkekaart"
+        "sättima", "pühadeks", "must nädal", "must reede", "hinnaga", "tavahind",
+        "lahtioleku", "infopunkt", "üldinfo", "keskusest", "sorteeri", "kinkekaart",
+        "hoiame kokku", "jooks algab", "trenn algab", "kalafileeburger", "kaupluse lehele",
+        "klassikaline maniküür", "klassikaline pediküür", "klassika võlu", "kuivtoit",
+        "küpsised", "parem jope", "püsikliendi", "tutvu valikuga", "täpsem info",
+        "täosem info", "tükike head", "vali raamid", "igapäevakaubad", "toidutänav"
     ]
     if any(w in r_low for w in keelatud_sisaldub):
         return False
 
     keelatud_algus = [
-        "kehtib", "kuni", "alates", "vaata", "loe ", "uus kollektsioon", "soodus",
+        "kehtib", "kuni", "alates", "vaata", "loe ", "uus kollektsioon",
         "kõik ", "esc", "esteng", "est", "poed ", "kauplused", "valik ",
         "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade",
         "talvine", "suvine", "sügis", "kevad", "säästa", "kingi ", "hea mõte"
@@ -179,7 +198,6 @@ def kraabi_keskus(page, keskus):
         except Exception:
             pass
 
-    # Vajuta vajadusel "Lae rohkem" / "Näita veel" nuppe kuni 5 korda
     for _ in range(5):
         leitud_nupp = False
         for tekst_nupp in ["Lae rohkem", "Näita rohkem", "Näita veel", "Rohkem pakkumisi", "Load more", "Show more"]:
@@ -195,7 +213,6 @@ def kraabi_keskus(page, keskus):
         if not leitud_nupp:
             break
 
-    # Dünaamiline kerimine kuni lehe tegeliku lõpuni
     eelmine_korgus = 0
     for _ in range(10):
         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
@@ -233,7 +250,7 @@ def kraabi_keskus(page, keskus):
 
     pakkumise_marksonad = [
         "%", "€", "soodus", "allahindl", "eripakkum", "pakkumine", "kampaania",
-        "tasuta", "kingitus", "2=3", "1+1", "lõpumüük", "tühjendusmüük", "ale",
+        "tasuta", "kingitus", "2=3", "3=2", "1+1", "2+1", "lõpumüük", "tühjendusmüük", "ale",
         "soodsam", "erihind", "supersoodne", "boonus", "hinnavõit", "sooduskood"
     ]
 
@@ -518,16 +535,8 @@ def kraabi_keskus(page, keskus):
 
         puhas_href = href.split("?")[0].split("#")[0].rstrip("/").lower()
         puhas_pealkiri = re.sub(r"\s+", " ", re.sub(r"[^a-zA-Z0-9äöüõÄÖÜÕ ]", "", pealkiri.lower())).strip()
-        puhas_pood = re.sub(r"\s+", " ", pood.lower()).strip()
 
-        on_goldtime_erand = (
-            ("goldtime i" in puhas_pood or "goldtime ii" in puhas_pood or "goldtime" in puhas_pood)
-            and keskus["name"] in ["Lõunakeskus", "Rocca al Mare", "Kristiine Keskus"]
-        )
-
-        if on_goldtime_erand:
-            voti = f"gt_{keskus['name']}_{puhas_pood}_{puhas_href}_{puhas_pealkiri[:30]}"
-        elif len(puhas_pealkiri) >= 12:
+        if len(puhas_pealkiri) >= 12:
             voti = f"txt_{keskus['name']}_{puhas_pealkiri[:45]}"
         else:
             voti = f"url_{puhas_href}"
