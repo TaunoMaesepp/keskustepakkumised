@@ -55,12 +55,23 @@ def leia_allahindlus(tekst):
     return match.group(0).replace(" ", "") if match else "Eripakkumine"
 
 def normaliseeri_pood_nimi(nimi):
-    """Ühtlustab kaupluse nime suurtähtede/tühikute osas ja liidab kõik Goldtime variandid üheks."""
+    """Ühtlustab kaupluse nime suurtähtede/tühikute osas ja liidab kokku sünonüümid."""
     s = re.sub(r"\s+", " ", (nimi or "").strip())
     if not s:
         return ""
-    if "goldtime" in s.lower():
+    s_low = s.lower()
+    if "goldtime" in s_low:
         return "Goldtime"
+    if "charlot" in s_low:
+        return "Charlot"
+    if "coffee in" in s_low or "coffe in" in s_low:
+        return "Coffe In"
+    if "l-cosmetics" in s_low or "lcosmetics" in s_low:
+        return "Lcosmetics"
+    if "da vinci" in s_low:
+        return "Da Vinci"
+    if "takko" in s_low:
+        return "Takko"
     if s.isupper() and len(s) > 4:
         return s.title()
     return s
@@ -120,12 +131,12 @@ def on_sobiv_pood(rida):
         "toit", "toitlustus ja toidukaubad", "toidukaubad", "toidukohad", "söök ja jook",
         "raamatud", "raamatud ja vaba aeg", "vaba aeg", "sport ja vaba aeg", "lapsed",
         "lastekaubad", "teenused", "hobi", "ehitus", "tehnika", "meelelahutus", "muu", "kõik",
-        "igapäevakaubad", "toidutänav"
+        "igapäevakaubad", "toidutänav", "sisustus, kodu, ehitus"
     }
     if r_low in kaubagrupid:
         return False
 
-    # Välista sõnad ja fraasid, mis viitavad tootele, teenusele, soodustusele või kampaaniale
+    # Välista sõnad ja fraasid, mis viitavad tootele, teenusele, soodustusele, pangale või kampaaniale
     keelatud_sisaldub = [
         "pakkumi", "soodus", "kampaania", "allahindl", "lõpumüük", "tühjendusmüük",
         "hinnasadu", "iluüllatus", "õpilas", "eripakkum", "kuupakkum", "uudised",
@@ -135,7 +146,8 @@ def on_sobiv_pood(rida):
         "hoiame kokku", "jooks algab", "trenn algab", "kalafileeburger", "kaupluse lehele",
         "klassikaline maniküür", "klassikaline pediküür", "klassika võlu", "kuivtoit",
         "küpsised", "parem jope", "püsikliendi", "tutvu valikuga", "täpsem info",
-        "täosem info", "tükike head", "vali raamid", "igapäevakaubad", "toidutänav"
+        "täosem info", "tükike head", "vali raamid", "igapäevakaubad", "toidutänav",
+        "astri grupp", "just tema moodi", "sisustus, kodu, ehitus", "coop pank"
     ]
     if any(w in r_low for w in keelatud_sisaldub):
         return False
