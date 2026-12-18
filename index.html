@@ -129,15 +129,35 @@
         .replace(/"/g, "&quot;");
     }
 
+    function storeKey(name) {
+      return String(name || "").trim().replace(/\s+/g, " ").toLowerCase();
+    }
+
+    function formatStoreDisplay(name) {
+      const s = String(name || "").trim().replace(/\s+/g, " ");
+      if (!s) return "";
+      if (s === s.toUpperCase() && s.length > 4) {
+        return s.toLowerCase().replace(/\b\p{L}/gu, c => c.toUpperCase());
+      }
+      return s;
+    }
+
     function onSobivPood(rida) {
       const r = String(rida || "").trim();
-      if (r.length < 2 || r.length > 40) return false;
+      if (r.length < 2 || r.length > 36) return false;
       const rLow = r.toLowerCase();
 
-      // Välista koodijupid, protsendid ja hinnad
-      if (/[{}<>;%€$]|\/\*|\*\/|function\(|var |const |http|www\.|src=|alt=/i.test(r)) return false;
+      // Välista kõik "pakkumi..." tüvega sõnad (pakkumine, pakkumised, sooduspakkumised jne)
+      if (rLow.includes("pakkumi")) return false;
 
-      // Välista kuupäevad ja lahtiolekuajad (nt "E-L 10-20, P 10-18", "12.12-17.12")
+      // Välista koodijupid, protsendid, hinnad, jutumärgid ja hüüumärgid
+      if (/[{}<>;%€$"!?“”]|\/\*|\*\/|function\(|var |const |http|www\.|src=|alt=/i.test(r)) return false;
+
+      // Välista sulgudes algavad sildid (nt "(Üli)õpilaspakkumine")
+      if (r.startsWith("(")) return false;
+
+      // Välista kuupäevad, aastaarvud ja lahtiolekuajad (nt "2026 lõpumüük", "E-L 10-20, P 10-18")
+      if (/\b20\d{2}\b/.test(r)) return false;
       if (/\d{1,2}\s*\.\s*\d{1,2}/.test(r)) return false;
       if (/\b[e-p]\s*[-–—]\s*[e-p]\b/.test(rLow) || /\d{1,2}\s*[-–—]\s*\d{1,2}/.test(r)) return false;
       if (/(jaan|veebr|märts|apr|mai|juun|juul|aug|sept|okt|nov|dets)/.test(rLow)) return false;
@@ -157,19 +177,23 @@
       ]);
       if (kaubagrupid.has(rLow)) return false;
 
-      // Välista tüüpilised reklaamlaused ja keskuse üldlehed
-      const keelatud = [
-        "kehtib", "kuni", "alates", "vaata", "loe ", "kampaania", "eripakkumine",
-        "sooduspakkumine", "allahindlus", "uus kollektsioon", "lõpumüük", "tühjendusmüük",
-        "pakkumine", "pakkumised", "soodus", "kõik tooted", "kõik pakkumised", "kõik ",
-        "sorteeri", "esc", "esteng", "est", "poed ", "kauplused", "üldinfo", "keskusest",
-        "lahtioleku", "infopunkt", "uudised", "brändid", "valik ", "24 päeva", "iluüllatusi",
-        "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade", "talvine",
-        "suvine", "sügis", "kevad", "säästa", "kingi ", "kingisoovid", "must nädal",
-        "must reede", "suur hinnasadu", "hea mõte"
+      // Välista sõnad, mis viitavad kampaania pealkirjale või üldisele lehele
+      const keelatudSisaldub = [
+        "pakkumi", "kampaania", "allahindlus", "lõpumüük", "tühjendusmüük",
+        "hinnasadu", "iluüllatus", "õpilas", "eripakkum", "kuupakkum", "uudised",
+        "avaleht", "brändid", "kingitus", "kingitusi", "kingisoovid", "hakkame",
+        "sättima", "pühadeks", "must nädal", "must reede",
+        "lahtioleku", "infopunkt", "üldinfo", "keskusest", "sorteeri", "kinkekaart"
       ];
-      if (keelatud.some(w => rLow === w.trim() || rLow.startsWith(w))) return false;
-      if (/(iluüllatusi|eripakkumine|kuupakkumine|sooduspakkumine|allahindlus|uudised|brändid|kingitusi)/.test(rLow)) return false;
+      if (keelatudSisaldub.some(w => rLow.includes(w))) return false;
+
+      const keelatudAlgus = [
+        "kehtib", "kuni", "alates", "vaata", "loe ", "uus kollektsioon", "soodus",
+        "kõik ", "esc", "esteng", "est", "poed ", "kauplused", "valik ",
+        "detsembri", "novembri", "jaanuari", "veebruari", "jõulu", "pühade",
+        "talvine", "suvine", "sügis", "kevad", "säästa", "kingi ", "hea mõte"
+      ];
+      if (keelatudAlgus.some(w => rLow === w.trim() || rLow.startsWith(w))) return false;
 
       return true;
     }
@@ -196,14 +220,21 @@
       const cityCounts = {};
       const mallCounts = {};
       const categoryCounts = {};
-      const storeCounts = {};
+      const storeMap = {}; // võti = väiketähtedes nimi, väärtus = { label, count }
 
       offers.forEach(function (o) {
         if (o.city) cityCounts[o.city] = (cityCounts[o.city] || 0) + 1;
         if (o.mall) mallCounts[o.mall] = (mallCounts[o.mall] || 0) + 1;
         if (o.category) categoryCounts[o.category] = (categoryCounts[o.category] || 0) + 1;
-        if (o.store && onSobivPood(o.store)) {
-          storeCounts[o.store] = (storeCounts[o.store] || 0) + 1;
+        if (o.store && onSobivPood(o.store) && !storeKey(o.store).includes("pakkumi")) {
+          const key = storeKey(o.store);
+          const candidateLabel = formatStoreDisplay(o.store);
+          if (!storeMap[key]) {
+            storeMap[key] = { label: candidateLabel, count: 0 };
+          } else if (storeMap[key].label === storeMap[key].label.toUpperCase() && candidateLabel !== candidateLabel.toUpperCase()) {
+            storeMap[key].label = candidateLabel;
+          }
+          storeMap[key].count += 1;
         }
       });
 
@@ -228,10 +259,12 @@
         categorySelect.add(new Option(`${cat} (${categoryCounts[cat]})`, cat));
       });
 
-      const validStores = Object.keys(storeCounts).sort((a, b) => a.localeCompare(b, "et"));
-      storeSelect.innerHTML = `<option value="">Kõik kauplused (${validStores.length})</option>`;
-      validStores.forEach(function (store) {
-        storeSelect.add(new Option(`${store} (${storeCounts[store]})`, store));
+      const validStoreKeys = Object.keys(storeMap).sort((a, b) =>
+        storeMap[a].label.localeCompare(storeMap[b].label, "et")
+      );
+      storeSelect.innerHTML = `<option value="">Kõik kauplused (${validStoreKeys.length})</option>`;
+      validStoreKeys.forEach(function (key) {
+        storeSelect.add(new Option(`${storeMap[key].label} (${storeMap[key].count})`, key));
       });
     }
 
@@ -240,15 +273,15 @@
       const city = citySelect.value;
       const mall = mallSelect.value;
       const cat = categorySelect.value;
-      const store = storeSelect.value;
+      const selectedStoreKey = storeSelect.value;
 
-      resetFiltersBtn.classList.toggle("hidden", !(q || city || mall || cat || store));
+      resetFiltersBtn.classList.toggle("hidden", !(q || city || mall || cat || selectedStoreKey));
 
       const filtered = offers.filter(function (o) {
         if (city && o.city !== city) return false;
         if (mall && o.mall !== mall) return false;
         if (cat && o.category !== cat) return false;
-        if (store && o.store !== store) return false;
+        if (selectedStoreKey && storeKey(o.store) !== selectedStoreKey) return false;
         if (q) {
           const hay = `${o.title} ${o.description} ${o.store} ${o.mall} ${o.city}`.toLowerCase();
           if (!hay.includes(q)) return false;
@@ -270,7 +303,7 @@
         const imgUrl = (o.image && o.image.startsWith("http")) ? o.image : fallback;
         const safeTitle = escapeHtml(o.title);
         const safeDesc = escapeHtml(o.description);
-        const safeStore = escapeHtml(o.store);
+        const safeStore = escapeHtml(formatStoreDisplay(o.store));
         const safeMall = escapeHtml(o.mall);
         const safeCat = escapeHtml(o.category);
         const safeDiscount = escapeHtml(o.discount || "Soodus");
