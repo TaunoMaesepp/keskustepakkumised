@@ -1,6 +1,6 @@
 {
-  "updated_at": "18.12.2026 kell 12:27 UTC",
-  "count": 531,
+  "updated_at": "19.12.2026 kell 06:36 UTC",
+  "count": 534,
   "summary": [
     "Ülemiste Keskus: 10 pakkumist",
     "Viru Keskus: 5 pakkumist",
@@ -15,12 +15,12 @@
     "Tartu Kaubamaja: 10 pakkumist",
     "Tasku Keskus: 16 pakkumist",
     "Pärnu Keskus: 1 pakkumist",
-    "Kaubamajakas: 56 pakkumist",
-    "Port Artur 2: 18 pakkumist",
+    "Kaubamajakas: 58 pakkumist",
+    "Port Artur 2: 20 pakkumist",
     "Astri Keskus: 1 pakkumist",
     "Fama Keskus: 1 pakkumist",
     "Uku Keskus: 22 pakkumist",
-    "Pargi Keskus: 24 pakkumist",
+    "Pargi Keskus: 23 pakkumist",
     "Põhjakeskus: 27 pakkumist",
     "Kagukeskus: 0 uut (säilitati 1 eelmist)",
     "Auriga: 1 pakkumist",
@@ -190,8 +190,8 @@
       "city": "Tallinn",
       "store": "Vaba parkimiskohta",
       "category": "Muu",
-      "title": "163",
-      "description": "163 • Est • Eng • Otsi • Menüü",
+      "title": "294",
+      "description": "294 • Est • Eng • Otsi • Menüü",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
@@ -227,53 +227,53 @@
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Charlot",
-      "category": "Muu",
-      "title": "Kõik stüroporist tooted -40%",
-      "description": "Kõik stüroporist tooted -40% • Aeg jõulukaunistuste meisterdamiseks! Stüroporist vormid annavad lõputult võimalusi luua omanäolisi ehteid, kuusekaunistusi ja pidulikke dekoratsioone. Detsembris kõik stüropor tooted -40% soodsamad!",
-      "discount": "-40%",
+      "store": "Talvenauding",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "MySushi",
+      "description": "MySushi • Talvenauding kombo! • 01.12-28.02 • Katsu maki 8 tk + Maruyaki 8 tk + Tempura Kansei 8 tk + 3 x Coca Cola • Hind 35,70€ (Tavahind 42€)",
+      "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664974221-offer-1e87d86c-12b5-4b5c-bd30-06cbba075b3f-548e8be3eed5-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667078511-offer-f86cc245-a68a-4050-a0c3-6ee2c80c40a2-296e7a2d5bc7-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/mysushi-2/",
       "id": 16
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Charlot",
+      "store": "Talvenauding",
       "category": "Muu",
-      "title": "Aeg jõulukaunistuste meisterdamiseks! Stüroporist vormid annavad lõputult võimalusi luua omanäolisi ehteid, kuusekaunist",
-      "description": "Aeg jõulukaunistuste meisterdamiseks! Stüroporist vormid annavad lõputult võimalusi luua omanäolisi ehteid, kuusekaunistusi ja pidulikke dekoratsioone. Detsembris kõik stüropor tooted -40% soodsamad!",
-      "discount": "-40%",
+      "title": "Talvenauding",
+      "description": "Talvenauding",
+      "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667078511-offer-f86cc245-a68a-4050-a0c3-6ee2c80c40a2-296e7a2d5bc7-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
       "id": 17
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Rocca al Mare",
+      "store": "MySushi",
       "category": "Toitlustus ja toidukaubad",
-      "title": "Sushi hot dogid",
-      "description": "Sushi hot dogid",
+      "title": "Talvenauding kombo!",
+      "description": "Talvenauding kombo! • 01.12-28.02 • Katsu maki 8 tk + Maruyaki 8 tk + Tempura Kansei 8 tk + 3 x Coca Cola • Hind 35,70€ (Tavahind 42€)",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667078511-offer-be0dd94c-7553-4125-a2b5-0cfa1d6a9d46-fa3a185a4d7b-768x768.jpg",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/mysushi-2/",
       "id": 18
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "XS Mänguasjad",
-      "category": "Raamatud ja vaba aeg",
-      "title": "Must Nädal!",
-      "description": "Must Nädal! • 🖤 MUST NÄDAL 🖤 Aasta oodatuimad pakkumised on kohal! Paljud mänguasjad on nüüd eriti soodsate hindadega ning kogu tavahinnaga kaup lausa –25%! Ole nutikas ja soeta jõulukingid juba varakult, sest parimad pakkumised ei oota! Pakkumised kehtivad ainult XS Klubi liikmetele perioodil 23.11-29.11.2026!",
+      "store": "The Body Shop",
+      "category": "Muu",
+      "title": "Kehavõid 15€*",
+      "description": "Kehavõid 15€* • Pakkumine kehtib kõigile 200 ml kehavõidele tavahinnaga 23,50€. Pakkumine kehtib kliendikaardiga 30.11.2026–28.12.2026",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959669157181-offer-464d57c6-dfd5-4e0e-88a5-3096703dd38a-54d54ec12242-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/xs-manguasjad-2/",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668586301-offer-e5df6e47-e7e7-4319-9585-e33f12655a09-ced2e77e1cef-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
       "id": 19
     },
     {
@@ -292,314 +292,15 @@
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "XS Mänguasjad",
-      "category": "Raamatud ja vaba aeg",
-      "title": "🖤 MUST NÄDAL 🖤 Aasta oodatuimad pakkumised on kohal! Paljud mänguasjad on nüüd eriti soodsate hindadega ning kogu tavahi",
-      "description": "🖤 MUST NÄDAL 🖤 Aasta oodatuimad pakkumised on kohal! Paljud mänguasjad on nüüd eriti soodsate hindadega ning kogu tavahinnaga kaup lausa –25%! Ole nutikas ja soeta jõulukingid juba varakult, sest parimad pakkumised ei oota! Pakkumised kehtivad ainult XS Klubi liikmetele perioodil 23.11-29.11.2026!",
+      "store": "The Body Shop",
+      "category": "Muu",
+      "title": "Pakkumine kehtib kõigile 200 ml kehavõidele tavahinnaga 23,50€. Pakkumine kehtib kliendikaardiga 30.11.2026–28.12.2026",
+      "description": "Pakkumine kehtib kõigile 200 ml kehavõidele tavahinnaga 23,50€. Pakkumine kehtib kliendikaardiga 30.11.2026–28.12.2026",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/xs-manguasjad-2/",
+      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
       "id": 21
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Talvenauding",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "MySushi",
-      "description": "MySushi • Talvenauding kombo! • 01.12-28.02 • Katsu maki 8 tk + Maruyaki 8 tk + Tempura Kansei 8 tk + 3 x Coca Cola • Hind 35,70€ (Tavahind 42€)",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667078511-offer-f86cc245-a68a-4050-a0c3-6ee2c80c40a2-296e7a2d5bc7-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/mysushi-2/",
-      "id": 22
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "CCC",
-      "category": "Jalatsid",
-      "title": "Suur allahindlus CCC kauplustes on alanud!",
-      "description": "Suur allahindlus CCC kauplustes on alanud! • Vali oma lemmikjalatsid kuni 85% soodsamalt! • Lisaks saad kuni 24. detsembrini kahe jalatsipaari ostmisel soodsamale paarile veel 70% allahindlust. • Kui soodsam paar on juba 50% alla hinnatud, võid selle saada lausa 85% soodsamalt võrreldes alghinnaga! • Rohkem stiili, vee",
-      "discount": "kuni85%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664939881-offer-e191d798-b475-4811-9e12-0679245d6e81-bf57f3103cf0.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/ccc-2/",
-      "id": 23
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "CCC",
-      "category": "Jalatsid",
-      "title": "Vali oma lemmikjalatsid kuni 85% soodsamalt!",
-      "description": "Vali oma lemmikjalatsid kuni 85% soodsamalt! • Lisaks saad kuni 24. detsembrini kahe jalatsipaari ostmisel soodsamale paarile veel 70% allahindlust. • Kui soodsam paar on juba 50% alla hinnatud, võid selle saada lausa 85% soodsamalt võrreldes alghinnaga! • Rohkem stiili, veelgi suurem sääst! • Kohtume CCC-s!",
-      "discount": "kuni85%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/ccc-2/",
-      "id": 24
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Polarn O. Pyret",
-      "category": "Muu",
-      "title": "Hooaja allahindlus",
-      "description": "Hooaja allahindlus • Soodustus arvestatakse kassas. Pakkumisi ei saa omavahel kombineerida, kehtib kuni kaupa jätkub.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667460031-offer-aa67939c-34b6-458c-93ff-844d06b5c021-768x770.png",
-      "sourceUrl": "https://www.roccaalmare.ee/store/polarn-o-pyret-2/",
-      "id": 25
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Polarn O. Pyret",
-      "category": "Muu",
-      "title": "Soodustus arvestatakse kassas. Pakkumisi ei saa omavahel kombineerida, kehtib kuni kaupa jätkub.",
-      "description": "Soodustus arvestatakse kassas. Pakkumisi ei saa omavahel kombineerida, kehtib kuni kaupa jätkub.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/polarn-o-pyret-2/",
-      "id": 26
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Riided ja mood",
-      "title": "12.12 Kõik riided 5€",
-      "description": "12.12 Kõik riided 5€ • UK Ringlusbutiik (Uuskasutuskeskus) • Kõige parem asi kapis… on see, millesse armud juba esimesest silmapilgust. • Tee endale jõulude eel üks eriline kingitus – Stiiliringluspäev 12. detsembril UK Ringlusbutiigis Rocca al Mare keskuses. • Ootamas on stiil, hea muusika, mull ja värsked moeleiud – ",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668836691-offer-b848bd80-0753-49e0-bc70-af015e9d49da-d3256ce348ab-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/uk-ringlusbutiik-uuskasutuskeskus-2/",
-      "id": 27
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Riided ja mood",
-      "title": "UK Ringlusbutiik (Uuskasutuskeskus)",
-      "description": "UK Ringlusbutiik (Uuskasutuskeskus) • Kõige parem asi kapis… on see, millesse armud juba esimesest silmapilgust. • Tee endale jõulude eel üks eriline kingitus – Stiiliringluspäev 12. detsembril UK Ringlusbutiigis Rocca al Mare keskuses. • Ootamas on stiil, hea muusika, mull ja värsked moeleiud – kõik, mida üheks stiils",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/uk-ringlusbutiik-uuskasutuskeskus-2/",
-      "id": 28
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Eesti Juveel",
-      "category": "Ilu ja tervis",
-      "title": "Kuldehted -20%",
-      "description": "Kuldehted -20% • Kehtib tavahinnaga toodetele al.20€ ostust. Kliendikaardisoodustus ei lisandu.",
-      "discount": "-20%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665354001-offer-4077e098-38d2-496d-bf94-b4c3750dd9b9-cff2c6437547-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/eesti-juveel-2/",
-      "id": 29
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Eesti Juveel",
-      "category": "Ilu ja tervis",
-      "title": "Kehtib tavahinnaga toodetele al.20€ ostust. Kliendikaardisoodustus ei lisandu.",
-      "description": "Kehtib tavahinnaga toodetele al.20€ ostust. Kliendikaardisoodustus ei lisandu.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/eesti-juveel-2/",
-      "id": 30
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Hemtex",
-      "category": "Kodu ja sisustus",
-      "title": "Püsikliendinädalad",
-      "description": "Püsikliendinädalad • -50% kogu ostult, ostes vähemalt 2 toodet",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665886041-offer-a558cc73-0043-4c37-9277-e54c3e9a1432-b22f6abe66f0-768x432.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/hemtex-2/",
-      "id": 31
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Hemtex",
-      "category": "Kodu ja sisustus",
-      "title": "-50% kogu ostult, ostes vähemalt 2 toodet",
-      "description": "-50% kogu ostult, ostes vähemalt 2 toodet",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/hemtex-2/",
-      "id": 32
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Lcosmetics",
-      "category": "Muu",
-      "title": "11.12-20.12.26 Kõik kinkekomplektid -30%",
-      "description": "11.12-20.12.26 Kõik kinkekomplektid -30% • Kõik kinkekomplektid -30%",
-      "discount": "-30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/08/chainels-111786098233429686-offer-a2145650-44e0-4968-8d96-0f8bbc50016b-4da1f37be10a-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
-      "id": 33
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Lcosmetics",
-      "category": "Muu",
-      "title": "Kõik kinkekomplektid -30%",
-      "description": "Kõik kinkekomplektid -30%",
-      "discount": "-30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
-      "id": 34
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Apollo",
-      "category": "Raamatud ja vaba aeg",
-      "title": "Kingisoovid täituvad Apollos!",
-      "description": "Kingisoovid täituvad Apollos! • Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unustamatule seiklusele? Ja kingitus pole lihtsalt kingitus, vaid unistus, mis saab teoks? • Parima valiku jõulukingitusi leiad Apollost! • Lisaks loosime kõigi jõulukingitus",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664585811-offer-a21feba3-a7bd-439d-bef2-cdfa0b39dcc7-6bf12bd8bda5-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/apollo-2/",
-      "id": 35
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Apollo",
-      "category": "Raamatud ja vaba aeg",
-      "title": "Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unusta",
-      "description": "Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unustamatule seiklusele? Ja kingitus pole lihtsalt kingitus, vaid unistus, mis saab teoks? • Parima valiku jõulukingitusi leiad Apollost! • Lisaks loosime kõigi jõulukingituse ostjate vahel välja 20×100 € v",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/apollo-2/",
-      "id": 36
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Tervise Abi",
-      "category": "Muu",
-      "title": "Kingitused, mis parandavad elukvaliteeti!",
-      "description": "Kingitused, mis parandavad elukvaliteeti! • Otsid praktilist ja hoolivat jõulukinki? Tervise Abist leiad kingitusi, mis pakuvad rõõmu, mugavust ja heaolu igas vanuses kingisaajale. Valikus on nutikad tervisetooted, massaažiseadmed, interaktiivsed robotloomad ja palju muud vajalikku. • Kui kingisoov veel täpselt teada p",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-08956356-88c3-4715-b10a-8a520c31716c-fc63e1e28c46-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
-      "id": 37
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Tervise Abi",
-      "category": "Muu",
-      "title": "Otsid praktilist ja hoolivat jõulukinki? Tervise Abist leiad kingitusi, mis pakuvad rõõmu, mugavust ja heaolu igas vanus",
-      "description": "Otsid praktilist ja hoolivat jõulukinki? Tervise Abist leiad kingitusi, mis pakuvad rõõmu, mugavust ja heaolu igas vanuses kingisaajale. Valikus on nutikad tervisetooted, massaažiseadmed, interaktiivsed robotloomad ja palju muud vajalikku. • Kui kingisoov veel täpselt teada pole, vali kinkekaart väärtuses 10 €, 20 € võ",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
-      "id": 38
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Muu",
-      "title": "Tavahinnaga tooted -30%",
-      "description": "Tavahinnaga tooted -30% • Cortefiel/Pedro del Hierro/women´secret • Pehme mugavus, südamlik soojus ja piduliku hooaja hellus – esimesed kingikotid saavad siit oma kõige armsamad lemmikud. Tule uudista häid pakkumisi! • Kampaania kehtib kuni 31.12.2026",
-      "discount": "-30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665057151-offer-46e8afc8-a7fd-4d2c-af7b-3c0cddb2150d-72903f2bcec2-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/cortefiel-pedro-del-hierro-womensecret-2/",
-      "id": 39
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Muu",
-      "title": "Cortefiel/Pedro del Hierro/women´secret",
-      "description": "Cortefiel/Pedro del Hierro/women´secret • Pehme mugavus, südamlik soojus ja piduliku hooaja hellus – esimesed kingikotid saavad siit oma kõige armsamad lemmikud. Tule uudista häid pakkumisi! • Kampaania kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/cortefiel-pedro-del-hierro-womensecret-2/",
-      "id": 40
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Pro Optika",
-      "category": "Ilu ja tervis",
-      "title": "Hoiame kokku juba 35 aastat!",
-      "description": "Hoiame kokku juba 35 aastat! • Vali ise soodustus, kas raamid või klaasid -50%* • *Täpsem info kaupluses. • Näeme siin!",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667526411-offer-0eef2978-bb44-4bd4-91b7-b0c49590fdc1-48cbb4d98f83-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/pro-optika-2/",
-      "id": 41
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Pro Optika",
-      "category": "Ilu ja tervis",
-      "title": "Vali ise soodustus, kas raamid või klaasid -50%*",
-      "description": "Vali ise soodustus, kas raamid või klaasid -50%* • *Täpsem info kaupluses. • Näeme siin!",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/pro-optika-2/",
-      "id": 42
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "The Body Shop",
-      "category": "Muu",
-      "title": "Sweet on You kehaspreid 100ml 2=20 €",
-      "description": "Sweet on You kehaspreid 100ml 2=20 € • Pakkumine kehtib 30.11.-28.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668586301-offer-f2c38d5b-915f-499d-87d4-081863ba59d9-0638232ea1f1-768x893.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
-      "id": 43
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "The Body Shop",
-      "category": "Muu",
-      "title": "Pakkumine kehtib 30.11.-28.12.2026",
-      "description": "Pakkumine kehtib 30.11.-28.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
-      "id": 44
     },
     {
       "mall": "Rocca al Mare",
@@ -612,7 +313,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667776521-offer-c150a30c-9f92-4499-b106-b9828992e37a-105d596f7aa2-768x768.webp",
       "sourceUrl": "https://www.roccaalmare.ee/store/reval-cafe-2/",
-      "id": 45
+      "id": 22
     },
     {
       "mall": "Rocca al Mare",
@@ -625,7 +326,202 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.roccaalmare.ee/store/reval-cafe-2/",
-      "id": 46
+      "id": 23
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Charlot",
+      "category": "Muu",
+      "title": "Kõik Parker tooted -25%",
+      "description": "Kõik Parker tooted -25% • Kingitus kogu eluks! Eksklusiivsed pastakad ja sulepead ühendavad ajatu elegantsi, kvaliteedi ja kirjutamisrõõmu. See on kingitus, millega saab kirja panna nii igapäevased mõtted kui ka elu kõige olulisemad hetked. Detsembris kõik Parker tooted -25% soodsamad!",
+      "discount": "-25%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664974221-offer-5b48cd4e-e81f-4d51-862a-40152949cda6-213e68f1ad80-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
+      "id": 24
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Charlot",
+      "category": "Muu",
+      "title": "Kingitus kogu eluks! Eksklusiivsed pastakad ja sulepead ühendavad ajatu elegantsi, kvaliteedi ja kirjutamisrõõmu. See on",
+      "description": "Kingitus kogu eluks! Eksklusiivsed pastakad ja sulepead ühendavad ajatu elegantsi, kvaliteedi ja kirjutamisrõõmu. See on kingitus, millega saab kirja panna nii igapäevased mõtted kui ka elu kõige olulisemad hetked. Detsembris kõik Parker tooted -25% soodsamad!",
+      "discount": "-25%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
+      "id": 25
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Muu",
+      "title": "Otosan loodustooted külmetushaiguste leevendamiseks!",
+      "description": "Otosan loodustooted külmetushaiguste leevendamiseks!",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-a80d3446-c688-440e-8f90-ab2ef7c35bfa-677d9e55f6b1-603-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 26
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Charlot",
+      "category": "Muu",
+      "title": "Kõik stüroporist tooted -40%",
+      "description": "Kõik stüroporist tooted -40% • Aeg jõulukaunistuste meisterdamiseks! Stüroporist vormid annavad lõputult võimalusi luua omanäolisi ehteid, kuusekaunistusi ja pidulikke dekoratsioone. Detsembris kõik stüropor tooted -40% soodsamad!",
+      "discount": "-40%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664974221-offer-1e87d86c-12b5-4b5c-bd30-06cbba075b3f-548e8be3eed5-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
+      "id": 27
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Charlot",
+      "category": "Muu",
+      "title": "Aeg jõulukaunistuste meisterdamiseks! Stüroporist vormid annavad lõputult võimalusi luua omanäolisi ehteid, kuusekaunist",
+      "description": "Aeg jõulukaunistuste meisterdamiseks! Stüroporist vormid annavad lõputult võimalusi luua omanäolisi ehteid, kuusekaunistusi ja pidulikke dekoratsioone. Detsembris kõik stüropor tooted -40% soodsamad!",
+      "discount": "-40%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
+      "id": 28
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "JUKU",
+      "category": "Raamatud ja vaba aeg",
+      "title": "Valitud LEGO komplektid -30%",
+      "description": "Valitud LEGO komplektid -30% • LEGO on alati hea idee!",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-5876bdba-2a7b-4839-a901-49333e129cb2-a400f1553bcf-535-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/juku-kidzone-2/",
+      "id": 29
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Eagle Vision",
+      "category": "Ilu ja tervis",
+      "title": "Raamid või klaasid -50%",
+      "description": "Raamid või klaasid -50% • Prillide ostul saad ise valida, kas kasutad soodustust -50% prilliraamile või -klaasidele. • Pakkumine kehtib uutele tellimustele raami ja klaaside koosostul. Pakkumine kehtib kõikidele Hoya prilliklaasidele. Ei kehti kaubamärkidele Dior, Victoria Beckham, Celine, Chloe. Pakkumist ei saa kombi",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665300771-offer-5d068034-e22d-4cde-b8a3-87928d8e61bb-d6126c64fed2-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/eagle-vision-2/",
+      "id": 30
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Eagle Vision",
+      "category": "Ilu ja tervis",
+      "title": "Prillide ostul saad ise valida, kas kasutad soodustust -50% prilliraamile või -klaasidele.",
+      "description": "Prillide ostul saad ise valida, kas kasutad soodustust -50% prilliraamile või -klaasidele. • Pakkumine kehtib uutele tellimustele raami ja klaaside koosostul. Pakkumine kehtib kõikidele Hoya prilliklaasidele. Ei kehti kaubamärkidele Dior, Victoria Beckham, Celine, Chloe. Pakkumist ei saa kombineerida teiste soodustuste",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/eagle-vision-2/",
+      "id": 31
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "DA VINCI KVALITEET, LÕUNAPAKKUMISE HINNAGA",
+      "description": "DA VINCI KVALITEET, LÕUNAPAKKUMISE HINNAGA",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665116191-offer-3aabffc2-f66f-4523-a987-a61f5aeeab83-768x768.jpg",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 32
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Pro Optika",
+      "category": "Ilu ja tervis",
+      "title": "Hoiame kokku juba 35 aastat!",
+      "description": "Hoiame kokku juba 35 aastat! • Vali ise soodustus, kas raamid või klaasid -50%* • *Täpsem info kaupluses. • Näeme siin!",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667526411-offer-0eef2978-bb44-4bd4-91b7-b0c49590fdc1-48cbb4d98f83-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/pro-optika-2/",
+      "id": 33
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Pro Optika",
+      "category": "Ilu ja tervis",
+      "title": "Vali ise soodustus, kas raamid või klaasid -50%*",
+      "description": "Vali ise soodustus, kas raamid või klaasid -50%* • *Täpsem info kaupluses. • Näeme siin!",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/pro-optika-2/",
+      "id": 34
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Lcosmetics",
+      "category": "Muu",
+      "title": "11.12-20.12.26 Kõik kinkekomplektid -30%",
+      "description": "11.12-20.12.26 Kõik kinkekomplektid -30% • Kõik kinkekomplektid -30%",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/08/chainels-111786098233429686-offer-a2145650-44e0-4968-8d96-0f8bbc50016b-4da1f37be10a-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
+      "id": 35
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Lcosmetics",
+      "category": "Muu",
+      "title": "Kõik kinkekomplektid -30%",
+      "description": "Kõik kinkekomplektid -30%",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
+      "id": 36
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Muu",
+      "title": "Tavahinnaga tooted -30%",
+      "description": "Tavahinnaga tooted -30% • Cortefiel/Pedro del Hierro/women´secret • Pehme mugavus, südamlik soojus ja piduliku hooaja hellus – esimesed kingikotid saavad siit oma kõige armsamad lemmikud. Tule uudista häid pakkumisi! • Kampaania kehtib kuni 31.12.2026",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665057151-offer-46e8afc8-a7fd-4d2c-af7b-3c0cddb2150d-72903f2bcec2-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/cortefiel-pedro-del-hierro-womensecret-2/",
+      "id": 37
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Muu",
+      "title": "Cortefiel/Pedro del Hierro/women´secret",
+      "description": "Cortefiel/Pedro del Hierro/women´secret • Pehme mugavus, südamlik soojus ja piduliku hooaja hellus – esimesed kingikotid saavad siit oma kõige armsamad lemmikud. Tule uudista häid pakkumisi! • Kampaania kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/cortefiel-pedro-del-hierro-womensecret-2/",
+      "id": 38
     },
     {
       "mall": "Rocca al Mare",
@@ -638,7 +534,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668586301-offer-15689149-9049-43fb-adff-91023d7a6d7f-7bdf81a7415f-768x884.webp",
       "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
-      "id": 47
+      "id": 39
     },
     {
       "mall": "Rocca al Mare",
@@ -651,32 +547,136 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
+      "id": 40
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Triumph",
+      "category": "Muu",
+      "title": "Talvine allahindlus",
+      "description": "Talvine allahindlus • Valitud toodetel allahindlus kuni 50% • Kiirematele suurme valik • Ole iseendale jõuluvana!",
+      "discount": "kuni50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668749711-offer-c47d92ed-8a5a-4bea-bc08-c084fa4b9eff-1dab9a4a0e07-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/triumph-2/",
+      "id": 41
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Triumph",
+      "category": "Muu",
+      "title": "Valitud toodetel allahindlus kuni 50%",
+      "description": "Valitud toodetel allahindlus kuni 50% • Kiirematele suurme valik • Ole iseendale jõuluvana!",
+      "discount": "kuni50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/triumph-2/",
+      "id": 42
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Vapiano",
+      "category": "Muu",
+      "title": "Meestekuuks särtsu taldrikule! 🌶️🍝",
+      "description": "Meestekuuks särtsu taldrikule! 🌶️🍝 • Naudi novembris Vapiano särtsakat Pasta Salame Piccantet hinnaga 9,90 € (tavahind 12,50 €). Iga päev värskelt valmistatud pasta ootab sind! • Pakkumine kehtib terve novembrikuu.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111775898404987341-offer-87d433a0-8684-48c1-b19b-5a6e9b942e1f-fe4b4af7f19f-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "id": 43
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Vapiano",
+      "category": "Muu",
+      "title": "Naudi novembris Vapiano särtsakat Pasta Salame Piccantet hinnaga 9,90 € (tavahind 12,50 €). Iga päev värskelt valmistatu",
+      "description": "Naudi novembris Vapiano särtsakat Pasta Salame Piccantet hinnaga 9,90 € (tavahind 12,50 €). Iga päev värskelt valmistatud pasta ootab sind! • Pakkumine kehtib terve novembrikuu.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "id": 44
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "GABI",
+      "category": "Muu",
+      "title": "Hangi kingitusi koos GABIga!",
+      "description": "Hangi kingitusi koos GABIga! • Kogu detsembrikuu GABI kauplustes ja veebipoes www.gabi.ee  EXTRA 20% allahindlus kottidele, • rahakottidele, sallidele, mütsidele, vihmavarjudele, kinnastele, amulettidele, • sussidele. • *Lisaallahindlus rakendub ka juba allahinnatud tootele.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665569361-offer-a2af961f-04a3-4d18-bb9d-ac7c028a03dc-08f9fa106b1e-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/gabi-2/",
+      "id": 45
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "GABI",
+      "category": "Muu",
+      "title": "Kogu detsembrikuu GABI kauplustes ja veebipoes www.gabi.ee  EXTRA 20% allahindlus kottidele,",
+      "description": "Kogu detsembrikuu GABI kauplustes ja veebipoes www.gabi.ee  EXTRA 20% allahindlus kottidele, • rahakottidele, sallidele, mütsidele, vihmavarjudele, kinnastele, amulettidele, • sussidele. • *Lisaallahindlus rakendub ka juba allahinnatud tootele.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/gabi-2/",
+      "id": 46
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Home4you",
+      "category": "Kodu ja sisustus",
+      "title": "Pühade ootel – pakkumised kuni -50%",
+      "description": "Pühade ootel – pakkumised kuni -50% • Home4you kauplustest leiad igasse tuppa midagi alates küünaldest ja kruusidest lõpetades voodi või diivaniga. Ja suur valik kingiideid kaunites kinkekarpides! Sisusta koos meiega oma toad mööbli ning jõuludekoratsioonidega. • Kampaania kestab: kuni 31.12.2026",
+      "discount": "kuni-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665982581-offer-41e39b8f-d991-4591-be87-dfa96124d4fb-1554f8d2def1-255-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
+      "id": 47
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Home4you",
+      "category": "Kodu ja sisustus",
+      "title": "Home4you kauplustest leiad igasse tuppa midagi alates küünaldest ja kruusidest lõpetades voodi või diivaniga. Ja suur va",
+      "description": "Home4you kauplustest leiad igasse tuppa midagi alates küünaldest ja kruusidest lõpetades voodi või diivaniga. Ja suur valik kingiideid kaunites kinkekarpides! Sisusta koos meiega oma toad mööbli ning jõuludekoratsioonidega. • Kampaania kestab: kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
       "id": 48
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Given",
-      "category": "Ilu ja tervis",
-      "title": "WOW teemantidega ehted -40%!",
-      "description": "WOW teemantidega ehted -40%! • Pakkumine kehtib kuni 06.01.27",
-      "discount": "-40%",
+      "store": "Tervise Abi",
+      "category": "Jalatsid",
+      "title": "Lasteabivahendite rent ja müük",
+      "description": "Lasteabivahendite rent ja müük • Kas otsid kvaliteetseid laste abivahendeid rendiks või ostmiseks? Tervise Abi valik on nüüd veelgi suurem! • Meie juurest leiad: • Ratastoolid ja käimistoolid • Vannitoa abivahendid • Inkontinentsitooted – mähkmed ja hügieenitooted • Tallatoed ja tervisejalatsid • Lai valik gapäevaelu t",
+      "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665588341-offer-289df569-2edb-45da-ad58-722342b370b0-8c84dc08bf82-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/given-2/",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-f23595f9-12f9-4f67-b6ba-ccc9f6785ebf-768x768.png",
+      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
       "id": 49
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Given",
-      "category": "Muu",
-      "title": "Pakkumine kehtib kuni 06.01.27",
-      "description": "Pakkumine kehtib kuni 06.01.27",
+      "store": "Tervise Abi",
+      "category": "Jalatsid",
+      "title": "Kas otsid kvaliteetseid laste abivahendeid rendiks või ostmiseks? Tervise Abi valik on nüüd veelgi suurem!",
+      "description": "Kas otsid kvaliteetseid laste abivahendeid rendiks või ostmiseks? Tervise Abi valik on nüüd veelgi suurem! • Meie juurest leiad: • Ratastoolid ja käimistoolid • Vannitoa abivahendid • Inkontinentsitooted – mähkmed ja hügieenitooted • Tallatoed ja tervisejalatsid • Lai valik gapäevaelu toetavaid abivahendeid • Pakume pr",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/given-2/",
+      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
       "id": 50
     },
     {
@@ -695,93 +695,28 @@
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Vapiano",
-      "category": "Muu",
-      "title": "(Üli)õpilaspakkumine on tagasi! 🎓🍝",
-      "description": "(Üli)õpilaspakkumine on tagasi! 🎓🍝 • Koolipäevad maitsevad Vapianos paremini! ❤️ Esmaspäevast reedeni kell 14–17 saavad õpilased ja üliõpilased valida pakkumise menüüst oma lemmiku vaid 6,50 € eest.",
-      "discount": "Eripakkumine",
+      "store": "CCC",
+      "category": "Jalatsid",
+      "title": "Suur allahindlus CCC kauplustes on alanud!",
+      "description": "Suur allahindlus CCC kauplustes on alanud! • Vali oma lemmikjalatsid kuni 85% soodsamalt! • Lisaks saad kuni 24. detsembrini kahe jalatsipaari ostmisel soodsamale paarile veel 70% allahindlust. • Kui soodsam paar on juba 50% alla hinnatud, võid selle saada lausa 85% soodsamalt võrreldes alghinnaga! • Rohkem stiili, vee",
+      "discount": "kuni85%",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111775898404987341-offer-3cc519e1-9ced-4f04-a906-f15807eb547e-52cfffdeb171-768x432.jpg",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664939881-offer-e191d798-b475-4811-9e12-0679245d6e81-bf57f3103cf0.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/ccc-2/",
       "id": 52
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Vapiano",
-      "category": "Muu",
-      "title": "Koolipäevad maitsevad Vapianos paremini! ❤️ Esmaspäevast reedeni kell 14–17 saavad õpilased ja üliõpilased valida pakkum",
-      "description": "Koolipäevad maitsevad Vapianos paremini! ❤️ Esmaspäevast reedeni kell 14–17 saavad õpilased ja üliõpilased valida pakkumise menüüst oma lemmiku vaid 6,50 € eest.",
-      "discount": "Eripakkumine",
+      "store": "CCC",
+      "category": "Jalatsid",
+      "title": "Vali oma lemmikjalatsid kuni 85% soodsamalt!",
+      "description": "Vali oma lemmikjalatsid kuni 85% soodsamalt! • Lisaks saad kuni 24. detsembrini kahe jalatsipaari ostmisel soodsamale paarile veel 70% allahindlust. • Kui soodsam paar on juba 50% alla hinnatud, võid selle saada lausa 85% soodsamalt võrreldes alghinnaga! • Rohkem stiili, veelgi suurem sääst! • Kohtume CCC-s!",
+      "discount": "kuni85%",
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "sourceUrl": "https://www.roccaalmare.ee/store/ccc-2/",
       "id": 53
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Weekend",
-      "category": "Muu",
-      "title": "Talvine ALE kuni -50%",
-      "description": "Talvine ALE kuni -50% • Talvine allahindlus kuni -50%. Kehtib kuni 14.12.26.",
-      "discount": "kuni-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959669065171-offer-d9964bf6-f070-463b-9a6a-37649bde923e-01ae1bd4a33a-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/weekend-2/",
-      "id": 54
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Weekend",
-      "category": "Muu",
-      "title": "Talvine allahindlus kuni -50%. Kehtib kuni 14.12.26.",
-      "description": "Talvine allahindlus kuni -50%. Kehtib kuni 14.12.26.",
-      "discount": "kuni-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/weekend-2/",
-      "id": 55
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Vapiano",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Sinu lemmikmaitsed kuuluvad jõulude juurde!",
-      "description": "Sinu lemmikmaitsed kuuluvad jõulude juurde! • Jõuluaeg on täis traditsioone, mõnusaid kohtumisi ja lemmikmaitseid. Kui otsid jõuluostude vahele maitsvat pausi või soovid sõprade ja lähedastega ühiselt head toitu nautida, ootab sind Vapiano armastatud jõulukombo. • 🍝 Pasta Carbonara • 🥤 Coca-Cola või Coca-Cola Zero Suga",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111775898404987341-offer-5159983a-0f67-431a-98ee-31ec3ba26536-4fa0bbe8a7aa-768x960.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
-      "id": 56
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Vapiano",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Jõuluaeg on täis traditsioone, mõnusaid kohtumisi ja lemmikmaitseid. Kui otsid jõuluostude vahele maitsvat pausi või soo",
-      "description": "Jõuluaeg on täis traditsioone, mõnusaid kohtumisi ja lemmikmaitseid. Kui otsid jõuluostude vahele maitsvat pausi või soovid sõprade ja lähedastega ühiselt head toitu nautida, ootab sind Vapiano armastatud jõulukombo. • 🍝 Pasta Carbonara • 🥤 Coca-Cola või Coca-Cola Zero Sugar • Eripakkumine vaid 12 € (tavahind 14,40 €) ",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
-      "id": 57
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Muu",
-      "title": "Hiina traditsioonidest inspireeritud tooted!",
-      "description": "Hiina traditsioonidest inspireeritud tooted!",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-ef3e8a42-7efb-43d7-abce-09c9c53eceb2-156d431650ea-603-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 58
     },
     {
       "mall": "Rocca al Mare",
@@ -794,124 +729,33 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667577751-offer-11f58da3-2699-455a-a29e-d742de095726-8b6ce3db1065-768x768.jpg",
       "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 59
+      "id": 54
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Muu",
-      "title": "UUS! Häirenupu täisteenus",
-      "description": "UUS! Häirenupu täisteenus",
+      "store": "Vapiano",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Sinu lemmikmaitsed kuuluvad jõulude juurde!",
+      "description": "Sinu lemmikmaitsed kuuluvad jõulude juurde! • Jõuluaeg on täis traditsioone, mõnusaid kohtumisi ja lemmikmaitseid. Kui otsid jõuluostude vahele maitsvat pausi või soovid sõprade ja lähedastega ühiselt head toitu nautida, ootab sind Vapiano armastatud jõulukombo. • 🍝 Pasta Carbonara • 🥤 Coca-Cola või Coca-Cola Zero Suga",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-5b6f2729-308d-4b48-93ac-de6d3593fd46-768x768.png",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 60
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111775898404987341-offer-5159983a-0f67-431a-98ee-31ec3ba26536-4fa0bbe8a7aa-768x960.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "id": 55
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Home4you",
-      "category": "Kodu ja sisustus",
-      "title": "Mudime hinnad alla! Kõik diivanid ja tugitoolid vähemalt -20%",
-      "description": "Mudime hinnad alla! Kõik diivanid ja tugitoolid vähemalt -20% • Pühadeks on paras aeg kogu oma elutuba üle vaadata – kas ehk vajad uut diivanit, diivanvoodit või tugitooli. Suur valik pehmet mööblit ja eripakkumised – tule läbi, proovi ja vali endale parim! Kaubad laos, kiirelt kätte! • Suurim valik meie e-poes! Kampaa",
-      "discount": "-20%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665982581-offer-8d12e34a-09b4-4f3b-8daa-0a126b55a772-120e9f541172-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
-      "id": 61
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Home4you",
-      "category": "Kodu ja sisustus",
-      "title": "Pühadeks on paras aeg kogu oma elutuba üle vaadata – kas ehk vajad uut diivanit, diivanvoodit või tugitooli. Suur valik ",
-      "description": "Pühadeks on paras aeg kogu oma elutuba üle vaadata – kas ehk vajad uut diivanit, diivanvoodit või tugitooli. Suur valik pehmet mööblit ja eripakkumised – tule läbi, proovi ja vali endale parim! Kaubad laos, kiirelt kätte! • Suurim valik meie e-poes! Kampaania kestab 14.12.2026-31.01.2027",
+      "store": "Vapiano",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Jõuluaeg on täis traditsioone, mõnusaid kohtumisi ja lemmikmaitseid. Kui otsid jõuluostude vahele maitsvat pausi või soo",
+      "description": "Jõuluaeg on täis traditsioone, mõnusaid kohtumisi ja lemmikmaitseid. Kui otsid jõuluostude vahele maitsvat pausi või soovid sõprade ja lähedastega ühiselt head toitu nautida, ootab sind Vapiano armastatud jõulukombo. • 🍝 Pasta Carbonara • 🥤 Coca-Cola või Coca-Cola Zero Sugar • Eripakkumine vaid 12 € (tavahind 14,40 €) ",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
-      "id": 62
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Goldtime",
-      "category": "Muu",
-      "title": "Kogu kaup -20%",
-      "description": "Kogu kaup -20% • Pakkumine kehtib tavahinnaga toodetele. V.a valik brände.",
-      "discount": "-20%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665632981-offer-748721c1-39d3-4388-a16c-8f4a03617961-47856b341ca1-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/goldtime-3/",
-      "id": 63
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Goldtime",
-      "category": "Muu",
-      "title": "Pakkumine kehtib tavahinnaga toodetele. V.a valik brände.",
-      "description": "Pakkumine kehtib tavahinnaga toodetele. V.a valik brände.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/goldtime-3/",
-      "id": 64
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Tervise Abi",
-      "category": "Jalatsid",
-      "title": "Lasteabivahendite rent ja müük",
-      "description": "Lasteabivahendite rent ja müük • Kas otsid kvaliteetseid laste abivahendeid rendiks või ostmiseks? Tervise Abi valik on nüüd veelgi suurem! • Meie juurest leiad: • Ratastoolid ja käimistoolid • Vannitoa abivahendid • Inkontinentsitooted – mähkmed ja hügieenitooted • Tallatoed ja tervisejalatsid • Lai valik gapäevaelu t",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-f23595f9-12f9-4f67-b6ba-ccc9f6785ebf-768x768.png",
-      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
-      "id": 65
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Tervise Abi",
-      "category": "Jalatsid",
-      "title": "Kas otsid kvaliteetseid laste abivahendeid rendiks või ostmiseks? Tervise Abi valik on nüüd veelgi suurem!",
-      "description": "Kas otsid kvaliteetseid laste abivahendeid rendiks või ostmiseks? Tervise Abi valik on nüüd veelgi suurem! • Meie juurest leiad: • Ratastoolid ja käimistoolid • Vannitoa abivahendid • Inkontinentsitooted – mähkmed ja hügieenitooted • Tallatoed ja tervisejalatsid • Lai valik gapäevaelu toetavaid abivahendeid • Pakume pr",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
-      "id": 66
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "JUKU",
-      "category": "Raamatud ja vaba aeg",
-      "title": "Valitud LEGO komplektid -30%",
-      "description": "Valitud LEGO komplektid -30% • LEGO on alati hea idee!",
-      "discount": "-30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-5876bdba-2a7b-4839-a901-49333e129cb2-a400f1553bcf-535-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/juku-kidzone-2/",
-      "id": 67
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Muu",
-      "title": "Joico -20%",
-      "description": "Joico -20% • Salon+ • Septembris on kõik Joico üksiktooted -20% allahindlusega! Pakkumine ei kehti komplektidele.",
-      "discount": "-20%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667927011-offer-219018e7-2553-4065-a9fc-44bedda701ae-584ce90039d7-768x768.png",
-      "sourceUrl": "https://www.roccaalmare.ee/store/salon-2/",
-      "id": 68
+      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "id": 56
     },
     {
       "mall": "Rocca al Mare",
@@ -924,436 +768,33 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667577751-offer-57751b7b-6310-4f94-8a15-88a0c50e400e-0de3c94bcbeb-768x768.jpg",
       "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 69
+      "id": 57
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "Marc O´Polo",
-      "category": "Muu",
-      "title": "KOGU KAUP -50%",
-      "description": "KOGU KAUP -50% • Täishinnast.",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666852881-offer-1d229ab6-828c-4a3f-8870-bd530826df53-7ab4474b10e8-768x768.jpg",
-      "sourceUrl": "https://www.roccaalmare.ee/store/marc-opolo-2/",
-      "id": 70
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Pandora",
-      "category": "Ilu ja tervis",
-      "title": "SÄÄSTA KUNI 30%",
-      "description": "SÄÄSTA KUNI 30% • Osta 2 ehet, saad –20%. Osta vähemalt 3, säästad 30%. Osta poest või veebist. V.a Harry Potter ja kuldehted.",
-      "discount": "KUNI30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667310931-offer-185b3d47-b084-4a19-919a-c271ab418830-fe144e89b117-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/pandora-2/",
-      "id": 71
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Pandora",
-      "category": "Ilu ja tervis",
-      "title": "Osta 2 ehet, saad –20%. Osta vähemalt 3, säästad 30%. Osta poest või veebist. V.a Harry Potter ja kuldehted.",
-      "description": "Osta 2 ehet, saad –20%. Osta vähemalt 3, säästad 30%. Osta poest või veebist. V.a Harry Potter ja kuldehted.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/pandora-2/",
-      "id": 72
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Lcosmetics",
-      "category": "Muu",
-      "title": "01.12-31.12.26 Holika-Holika, kogu bränd -25% (kliendikaardiga)",
-      "description": "01.12-31.12.26 Holika-Holika, kogu bränd -25% (kliendikaardiga) • Holika-Holika, kogu bränd -25% (kliendikaardiga)",
-      "discount": "-25%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/08/chainels-111786098233429686-offer-0290ed94-3980-4d1c-82a7-9f5c3f429610-3815719107db-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
-      "id": 73
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Lcosmetics",
-      "category": "Muu",
-      "title": "Holika-Holika, kogu bränd -25% (kliendikaardiga)",
-      "description": "Holika-Holika, kogu bränd -25% (kliendikaardiga)",
-      "discount": "-25%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
-      "id": 74
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Vitateka/SportFit",
-      "category": "Muu",
-      "title": "VITATEKA jõulupakkumised kuni −50%",
-      "description": "VITATEKA jõulupakkumised kuni −50% • Valitud tooted kuni 50% soodsamalt. Leiad meid Rocca al Mare keskuse 2. korruselt.",
-      "discount": "kuni−50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/09/chainels-111790585318875744-offer-a7a1ccb5-4ee7-4c54-90ff-1d3b65de237e-d39ccf9318f3-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vitateka-sportfit/",
-      "id": 75
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Vitateka/SportFit",
-      "category": "Muu",
-      "title": "Valitud tooted kuni 50% soodsamalt. Leiad meid Rocca al Mare keskuse 2. korruselt.",
-      "description": "Valitud tooted kuni 50% soodsamalt. Leiad meid Rocca al Mare keskuse 2. korruselt.",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vitateka-sportfit/",
-      "id": 76
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Home4you",
-      "category": "Kodu ja sisustus",
-      "title": "Pühade ootel – pakkumised kuni -50%",
-      "description": "Pühade ootel – pakkumised kuni -50% • Home4you kauplustest leiad igasse tuppa midagi alates küünaldest ja kruusidest lõpetades voodi või diivaniga. Ja suur valik kingiideid kaunites kinkekarpides! Sisusta koos meiega oma toad mööbli ning jõuludekoratsioonidega. • Kampaania kestab: kuni 31.12.2026",
-      "discount": "kuni-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665982581-offer-41e39b8f-d991-4591-be87-dfa96124d4fb-1554f8d2def1-255-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
-      "id": 77
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Home4you",
-      "category": "Kodu ja sisustus",
-      "title": "Home4you kauplustest leiad igasse tuppa midagi alates küünaldest ja kruusidest lõpetades voodi või diivaniga. Ja suur va",
-      "description": "Home4you kauplustest leiad igasse tuppa midagi alates küünaldest ja kruusidest lõpetades voodi või diivaniga. Ja suur valik kingiideid kaunites kinkekarpides! Sisusta koos meiega oma toad mööbli ning jõuludekoratsioonidega. • Kampaania kestab: kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
-      "id": 78
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Jack & Jones",
-      "category": "Riided ja mood",
-      "title": "ALLAHINDLUS KUNI -50%*",
-      "description": "ALLAHINDLUS KUNI -50%* • Kehtib valitud toodetele täishinnast. Tooted on markeeritud.",
-      "discount": "KUNI-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666095141-offer-7c761552-ccc0-4c27-a509-776110fb5c6e-c3455bcd5ced-768x768.jpg",
-      "sourceUrl": "https://www.roccaalmare.ee/store/jack-jones-2/",
-      "id": 79
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Vero Moda",
-      "category": "Riided ja mood",
-      "title": "Teksapüksid -25%",
-      "description": "Teksapüksid -25% • täishinnast",
-      "discount": "-25%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668952251-offer-bc1b4eee-1e4e-4385-af06-5e69a288fffa-fe66cc23cc57-768x768.jpg",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vero-moda-2/",
-      "id": 80
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "The Body Shop",
-      "category": "Muu",
-      "title": "Kehavõid 15€*",
-      "description": "Kehavõid 15€* • Pakkumine kehtib kõigile 200 ml kehavõidele tavahinnaga 23,50€. Pakkumine kehtib kliendikaardiga 30.11.2026–28.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668586301-offer-e5df6e47-e7e7-4319-9585-e33f12655a09-ced2e77e1cef-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
-      "id": 81
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "The Body Shop",
-      "category": "Muu",
-      "title": "Pakkumine kehtib kõigile 200 ml kehavõidele tavahinnaga 23,50€. Pakkumine kehtib kliendikaardiga 30.11.2026–28.12.2026",
-      "description": "Pakkumine kehtib kõigile 200 ml kehavõidele tavahinnaga 23,50€. Pakkumine kehtib kliendikaardiga 30.11.2026–28.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
-      "id": 82
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Uus hooajakohv - Pruuni suhkru Latte",
-      "description": "Uus hooajakohv - Pruuni suhkru Latte",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667776521-offer-cbbfeb45-bee2-46b4-8443-dc63ea6d4992-12e119e658a7-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 83
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Talvenauding",
-      "category": "Muu",
-      "title": "Talvenauding",
-      "description": "Talvenauding",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667078511-offer-f86cc245-a68a-4050-a0c3-6ee2c80c40a2-296e7a2d5bc7-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 84
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "MySushi",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Talvenauding kombo!",
-      "description": "Talvenauding kombo! • 01.12-28.02 • Katsu maki 8 tk + Maruyaki 8 tk + Tempura Kansei 8 tk + 3 x Coca Cola • Hind 35,70€ (Tavahind 42€)",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/mysushi-2/",
-      "id": 85
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Muu",
-      "title": "Otosan loodustooted külmetushaiguste leevendamiseks!",
-      "description": "Otosan loodustooted külmetushaiguste leevendamiseks!",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-a80d3446-c688-440e-8f90-ab2ef7c35bfa-677d9e55f6b1-603-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 86
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "DA VINCI KVALITEET, LÕUNAPAKKUMISE HINNAGA",
-      "description": "DA VINCI KVALITEET, LÕUNAPAKKUMISE HINNAGA",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665116191-offer-3aabffc2-f66f-4523-a987-a61f5aeeab83-768x768.jpg",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 87
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "JUKU",
+      "store": "XS Mänguasjad",
       "category": "Raamatud ja vaba aeg",
-      "title": "Paljud mänguasjad kuni -50%",
-      "description": "Paljud mänguasjad kuni -50% • Tule leia unistuste jõulukink oma lapsele!",
-      "discount": "kuni-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-371f06f5-346d-40c1-bc64-da38d744c93b-a8173ccc5ba2-527-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/juku-kidzone-2/",
-      "id": 88
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "GABI",
-      "category": "Muu",
-      "title": "Hangi kingitusi koos GABIga!",
-      "description": "Hangi kingitusi koos GABIga! • Kogu detsembrikuu GABI kauplustes ja veebipoes www.gabi.ee  EXTRA 20% allahindlus kottidele, • rahakottidele, sallidele, mütsidele, vihmavarjudele, kinnastele, amulettidele, • sussidele. • *Lisaallahindlus rakendub ka juba allahinnatud tootele.",
+      "title": "Must Nädal!",
+      "description": "Must Nädal! • 🖤 MUST NÄDAL 🖤 Aasta oodatuimad pakkumised on kohal! Paljud mänguasjad on nüüd eriti soodsate hindadega ning kogu tavahinnaga kaup lausa –25%! Ole nutikas ja soeta jõulukingid juba varakult, sest parimad pakkumised ei oota! Pakkumised kehtivad ainult XS Klubi liikmetele perioodil 23.11-29.11.2026!",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665569361-offer-a2af961f-04a3-4d18-bb9d-ac7c028a03dc-08f9fa106b1e-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/gabi-2/",
-      "id": 89
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959669157181-offer-464d57c6-dfd5-4e0e-88a5-3096703dd38a-54d54ec12242-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/xs-manguasjad-2/",
+      "id": 58
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
-      "store": "GABI",
-      "category": "Muu",
-      "title": "Kogu detsembrikuu GABI kauplustes ja veebipoes www.gabi.ee  EXTRA 20% allahindlus kottidele,",
-      "description": "Kogu detsembrikuu GABI kauplustes ja veebipoes www.gabi.ee  EXTRA 20% allahindlus kottidele, • rahakottidele, sallidele, mütsidele, vihmavarjudele, kinnastele, amulettidele, • sussidele. • *Lisaallahindlus rakendub ka juba allahinnatud tootele.",
+      "store": "XS Mänguasjad",
+      "category": "Raamatud ja vaba aeg",
+      "title": "🖤 MUST NÄDAL 🖤 Aasta oodatuimad pakkumised on kohal! Paljud mänguasjad on nüüd eriti soodsate hindadega ning kogu tavahi",
+      "description": "🖤 MUST NÄDAL 🖤 Aasta oodatuimad pakkumised on kohal! Paljud mänguasjad on nüüd eriti soodsate hindadega ning kogu tavahinnaga kaup lausa –25%! Ole nutikas ja soeta jõulukingid juba varakult, sest parimad pakkumised ei oota! Pakkumised kehtivad ainult XS Klubi liikmetele perioodil 23.11-29.11.2026!",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/gabi-2/",
-      "id": 90
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Riided ja mood",
-      "title": "Parem jope seljas kui...",
-      "description": "Parem jope seljas kui...",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667577751-offer-a3f90796-78b2-4717-a53e-9a9bc7c60c74-90069d07525b-768x768.jpg",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 91
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Home4you",
-      "category": "Ilu ja tervis",
-      "title": "Kõik jõuluehted -30%",
-      "description": "Kõik jõuluehted -30% • Imelised jõuluehted leiad Home4you kauplustest nüüd -30% soodsamalt! Väga palju põnevaid ja armsaid ehteid igale maitsele – tule vaata meie rikkalikult kaunistatud jõulupuid ja tee oma valik!",
-      "discount": "-30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665982581-offer-4c9c7298-a2a8-4c8b-8e9c-e7ee75517321-8f109b170439-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
-      "id": 92
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Home4you",
-      "category": "Ilu ja tervis",
-      "title": "Imelised jõuluehted leiad Home4you kauplustest nüüd -30% soodsamalt! Väga palju põnevaid ja armsaid ehteid igale maitsel",
-      "description": "Imelised jõuluehted leiad Home4you kauplustest nüüd -30% soodsamalt! Väga palju põnevaid ja armsaid ehteid igale maitsele – tule vaata meie rikkalikult kaunistatud jõulupuid ja tee oma valik!",
-      "discount": "-30%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
-      "id": 93
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Vapiano",
-      "category": "Muu",
-      "title": "Meestekuuks särtsu taldrikule! 🌶️🍝",
-      "description": "Meestekuuks särtsu taldrikule! 🌶️🍝 • Naudi novembris Vapiano särtsakat Pasta Salame Piccantet hinnaga 9,90 € (tavahind 12,50 €). Iga päev värskelt valmistatud pasta ootab sind! • Pakkumine kehtib terve novembrikuu.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111775898404987341-offer-87d433a0-8684-48c1-b19b-5a6e9b942e1f-fe4b4af7f19f-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
-      "id": 94
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Vapiano",
-      "category": "Muu",
-      "title": "Naudi novembris Vapiano särtsakat Pasta Salame Piccantet hinnaga 9,90 € (tavahind 12,50 €). Iga päev värskelt valmistatu",
-      "description": "Naudi novembris Vapiano särtsakat Pasta Salame Piccantet hinnaga 9,90 € (tavahind 12,50 €). Iga päev värskelt valmistatud pasta ootab sind! • Pakkumine kehtib terve novembrikuu.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
-      "id": 95
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Rocca al Mare",
-      "category": "Muu",
-      "title": "Hakkame sättima pühadeks!",
-      "description": "Hakkame sättima pühadeks!",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-28883e99-a210-4c09-822f-7600d990ceaa-bea07a2ac317-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 96
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Triumph",
-      "category": "Muu",
-      "title": "Talvine allahindlus",
-      "description": "Talvine allahindlus • Valitud toodetel allahindlus kuni 50% • Kiirematele suurme valik • Ole iseendale jõuluvana!",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668749711-offer-c47d92ed-8a5a-4bea-bc08-c084fa4b9eff-1dab9a4a0e07-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/triumph-2/",
-      "id": 97
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Triumph",
-      "category": "Muu",
-      "title": "Valitud toodetel allahindlus kuni 50%",
-      "description": "Valitud toodetel allahindlus kuni 50% • Kiirematele suurme valik • Ole iseendale jõuluvana!",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/triumph-2/",
-      "id": 98
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Eagle Vision",
-      "category": "Ilu ja tervis",
-      "title": "Raamid või klaasid -50%",
-      "description": "Raamid või klaasid -50% • Prillide ostul saad ise valida, kas kasutad soodustust -50% prilliraamile või -klaasidele. • Pakkumine kehtib uutele tellimustele raami ja klaaside koosostul. Pakkumine kehtib kõikidele Hoya prilliklaasidele. Ei kehti kaubamärkidele Dior, Victoria Beckham, Celine, Chloe. Pakkumist ei saa kombi",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665300771-offer-5d068034-e22d-4cde-b8a3-87928d8e61bb-d6126c64fed2-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/eagle-vision-2/",
-      "id": 99
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Eagle Vision",
-      "category": "Ilu ja tervis",
-      "title": "Prillide ostul saad ise valida, kas kasutad soodustust -50% prilliraamile või -klaasidele.",
-      "description": "Prillide ostul saad ise valida, kas kasutad soodustust -50% prilliraamile või -klaasidele. • Pakkumine kehtib uutele tellimustele raami ja klaaside koosostul. Pakkumine kehtib kõikidele Hoya prilliklaasidele. Ei kehti kaubamärkidele Dior, Victoria Beckham, Celine, Chloe. Pakkumist ei saa kombineerida teiste soodustuste",
-      "discount": "-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/eagle-vision-2/",
-      "id": 100
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "CCC",
-      "category": "Muu",
-      "title": "Pühadeaeg läheneb! Lisa oma stiilile veidi romantilist võlu! 🎀",
-      "description": "Pühadeaeg läheneb! Lisa oma stiilile veidi romantilist võlu! 🎀 • Pühadeaeg läheneb! Lisa oma stiilile veidi romantilist võlu! 🎀 • Osta CCC kaupluses vähemalt 25 € eest ja saad valitud kotilt 50% allahindlust! • Leia oma lemmik CCC kauplustest!",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664939881-offer-403baa71-2bb1-4135-add0-c4e49d46065b-90ae7e78dfad.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/ccc-2/",
-      "id": 101
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Sinsay",
-      "category": "Riided ja mood",
-      "title": "Talvine allahindlus kuni -50%",
-      "description": "Talvine allahindlus kuni -50% • Suur valik tooteid kogu perele ja koju nüüd soodsate hindadega!",
-      "discount": "kuni-50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668098011-offer-2d3cd5ee-28a6-400c-8284-b8c97258228e-873af9edc66c-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/sinsay-2/",
-      "id": 102
+      "sourceUrl": "https://www.roccaalmare.ee/store/xs-manguasjad-2/",
+      "id": 59
     },
     {
       "mall": "Rocca al Mare",
@@ -1366,7 +807,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-b2de901a-6c90-404e-a688-0c57deae4b6d-22c9d148a182-768x768.webp",
       "sourceUrl": "https://www.roccaalmare.ee/store/juku-kidzone-2/",
-      "id": 103
+      "id": 60
     },
     {
       "mall": "Rocca al Mare",
@@ -1379,59 +820,384 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.roccaalmare.ee/store/juku-kidzone-2/",
-      "id": 104
+      "id": 61
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Muu",
+      "title": "Hakkame sättima pühadeks!",
+      "description": "Hakkame sättima pühadeks!",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-28883e99-a210-4c09-822f-7600d990ceaa-bea07a2ac317-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 62
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "The Body Shop",
+      "category": "Muu",
+      "title": "Sweet on You kehaspreid 100ml 2=20 €",
+      "description": "Sweet on You kehaspreid 100ml 2=20 € • Pakkumine kehtib 30.11.-28.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668586301-offer-f2c38d5b-915f-499d-87d4-081863ba59d9-0638232ea1f1-768x893.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
+      "id": 63
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "The Body Shop",
+      "category": "Muu",
+      "title": "Pakkumine kehtib 30.11.-28.12.2026",
+      "description": "Pakkumine kehtib 30.11.-28.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/the-body-shop-2/",
+      "id": 64
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Muu",
+      "title": "Hiina traditsioonidest inspireeritud tooted!",
+      "description": "Hiina traditsioonidest inspireeritud tooted!",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-ef3e8a42-7efb-43d7-abce-09c9c53eceb2-156d431650ea-603-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 65
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Riided ja mood",
+      "title": "Parem jope seljas kui...",
+      "description": "Parem jope seljas kui...",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667577751-offer-a3f90796-78b2-4717-a53e-9a9bc7c60c74-90069d07525b-768x768.jpg",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 66
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Vitateka/SportFit",
+      "category": "Muu",
+      "title": "VITATEKA jõulupakkumised kuni −50%",
+      "description": "VITATEKA jõulupakkumised kuni −50% • Valitud tooted kuni 50% soodsamalt. Leiad meid Rocca al Mare keskuse 2. korruselt.",
+      "discount": "kuni−50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/09/chainels-111790585318875744-offer-a7a1ccb5-4ee7-4c54-90ff-1d3b65de237e-d39ccf9318f3-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vitateka-sportfit/",
+      "id": 67
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Vitateka/SportFit",
+      "category": "Muu",
+      "title": "Valitud tooted kuni 50% soodsamalt. Leiad meid Rocca al Mare keskuse 2. korruselt.",
+      "description": "Valitud tooted kuni 50% soodsamalt. Leiad meid Rocca al Mare keskuse 2. korruselt.",
+      "discount": "kuni50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vitateka-sportfit/",
+      "id": 68
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Sinsay",
+      "category": "Riided ja mood",
+      "title": "Talvine allahindlus kuni -50%",
+      "description": "Talvine allahindlus kuni -50% • Suur valik tooteid kogu perele ja koju nüüd soodsate hindadega!",
+      "discount": "kuni-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668098011-offer-2d3cd5ee-28a6-400c-8284-b8c97258228e-873af9edc66c-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/sinsay-2/",
+      "id": 69
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Uus hooajakohv - Pruuni suhkru Latte",
+      "description": "Uus hooajakohv - Pruuni suhkru Latte",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667776521-offer-cbbfeb45-bee2-46b4-8443-dc63ea6d4992-12e119e658a7-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 70
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
       "store": "Vero Moda",
       "category": "Riided ja mood",
-      "title": "Kudumid -25%",
-      "description": "Kudumid -25% • täishinnast",
+      "title": "Teksapüksid -25%",
+      "description": "Teksapüksid -25% • täishinnast",
       "discount": "-25%",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668952251-offer-e1968d11-36f0-4f06-b129-b8e75e031cac-42e8a3fb3349-768x768.jpg",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668952251-offer-bc1b4eee-1e4e-4385-af06-5e69a288fffa-fe66cc23cc57-768x768.jpg",
       "sourceUrl": "https://www.roccaalmare.ee/store/vero-moda-2/",
-      "id": 105
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Charlot",
-      "category": "Muu",
-      "title": "Kõik Parker tooted -25%",
-      "description": "Kõik Parker tooted -25% • Kingitus kogu eluks! Eksklusiivsed pastakad ja sulepead ühendavad ajatu elegantsi, kvaliteedi ja kirjutamisrõõmu. See on kingitus, millega saab kirja panna nii igapäevased mõtted kui ka elu kõige olulisemad hetked. Detsembris kõik Parker tooted -25% soodsamad!",
-      "discount": "-25%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664974221-offer-5b48cd4e-e81f-4d51-862a-40152949cda6-213e68f1ad80-768x768.webp",
-      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
-      "id": 106
-    },
-    {
-      "mall": "Rocca al Mare",
-      "city": "Tallinn",
-      "store": "Charlot",
-      "category": "Muu",
-      "title": "Kingitus kogu eluks! Eksklusiivsed pastakad ja sulepead ühendavad ajatu elegantsi, kvaliteedi ja kirjutamisrõõmu. See on",
-      "description": "Kingitus kogu eluks! Eksklusiivsed pastakad ja sulepead ühendavad ajatu elegantsi, kvaliteedi ja kirjutamisrõõmu. See on kingitus, millega saab kirja panna nii igapäevased mõtted kui ka elu kõige olulisemad hetked. Detsembris kõik Parker tooted -25% soodsamad!",
-      "discount": "-25%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://www.roccaalmare.ee/store/charlot-2/",
-      "id": 107
+      "id": 71
     },
     {
       "mall": "Rocca al Mare",
       "city": "Tallinn",
       "store": "Rocca al Mare",
-      "category": "Raamatud ja vaba aeg",
-      "title": "JUKU kinkekaart on alati hea kingiidee!",
-      "description": "JUKU kinkekaart on alati hea kingiidee!",
+      "category": "Muu",
+      "title": "Joico -20%",
+      "description": "Joico -20% • Salon+ • Septembris on kõik Joico üksiktooted -20% allahindlusega! Pakkumine ei kehti komplektidele.",
+      "discount": "-20%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667927011-offer-219018e7-2553-4065-a9fc-44bedda701ae-584ce90039d7-768x768.png",
+      "sourceUrl": "https://www.roccaalmare.ee/store/salon-2/",
+      "id": 72
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Hemtex",
+      "category": "Kodu ja sisustus",
+      "title": "Püsikliendinädalad",
+      "description": "Püsikliendinädalad • -50% kogu ostult, ostes vähemalt 2 toodet",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665886041-offer-a558cc73-0043-4c37-9277-e54c3e9a1432-b22f6abe66f0-768x432.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/hemtex-2/",
+      "id": 73
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Hemtex",
+      "category": "Kodu ja sisustus",
+      "title": "-50% kogu ostult, ostes vähemalt 2 toodet",
+      "description": "-50% kogu ostult, ostes vähemalt 2 toodet",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/hemtex-2/",
+      "id": 74
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Muu",
+      "title": "UUS! Häirenupu täisteenus",
+      "description": "UUS! Häirenupu täisteenus",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-c4df0ec4-eff6-4fa9-841b-4debc342a4ba-d0faef71ea0d-768x768.webp",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-5b6f2729-308d-4b48-93ac-de6d3593fd46-768x768.png",
       "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
-      "id": 108
+      "id": 75
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Apollo",
+      "category": "Raamatud ja vaba aeg",
+      "title": "Kingisoovid täituvad Apollos!",
+      "description": "Kingisoovid täituvad Apollos! • Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unustamatule seiklusele? Ja kingitus pole lihtsalt kingitus, vaid unistus, mis saab teoks? • Parima valiku jõulukingitusi leiad Apollost! • Lisaks loosime kõigi jõulukingitus",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664585811-offer-a21feba3-a7bd-439d-bef2-cdfa0b39dcc7-6bf12bd8bda5-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/apollo-2/",
+      "id": 76
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Apollo",
+      "category": "Raamatud ja vaba aeg",
+      "title": "Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unusta",
+      "description": "Mis siis, kui raamat pole lihtsalt raamat, vaid uks täiesti uude maailma? Kui mäng pole lihtsalt mäng, vaid algus unustamatule seiklusele? Ja kingitus pole lihtsalt kingitus, vaid unistus, mis saab teoks? • Parima valiku jõulukingitusi leiad Apollost! • Lisaks loosime kõigi jõulukingituse ostjate vahel välja 20×100 € v",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/apollo-2/",
+      "id": 77
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Marc O´Polo",
+      "category": "Muu",
+      "title": "KOGU KAUP -50%",
+      "description": "KOGU KAUP -50% • Täishinnast.",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666852881-offer-1d229ab6-828c-4a3f-8870-bd530826df53-7ab4474b10e8-768x768.jpg",
+      "sourceUrl": "https://www.roccaalmare.ee/store/marc-opolo-2/",
+      "id": 78
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Tervise Abi",
+      "category": "Muu",
+      "title": "Kingitused, mis parandavad elukvaliteeti!",
+      "description": "Kingitused, mis parandavad elukvaliteeti! • Otsid praktilist ja hoolivat jõulukinki? Tervise Abist leiad kingitusi, mis pakuvad rõõmu, mugavust ja heaolu igas vanuses kingisaajale. Valikus on nutikad tervisetooted, massaažiseadmed, interaktiivsed robotloomad ja palju muud vajalikku. • Kui kingisoov veel täpselt teada p",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668525521-offer-08956356-88c3-4715-b10a-8a520c31716c-fc63e1e28c46-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
+      "id": 79
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Tervise Abi",
+      "category": "Muu",
+      "title": "Otsid praktilist ja hoolivat jõulukinki? Tervise Abist leiad kingitusi, mis pakuvad rõõmu, mugavust ja heaolu igas vanus",
+      "description": "Otsid praktilist ja hoolivat jõulukinki? Tervise Abist leiad kingitusi, mis pakuvad rõõmu, mugavust ja heaolu igas vanuses kingisaajale. Valikus on nutikad tervisetooted, massaažiseadmed, interaktiivsed robotloomad ja palju muud vajalikku. • Kui kingisoov veel täpselt teada pole, vali kinkekaart väärtuses 10 €, 20 € võ",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/tervise-abi-2/",
+      "id": 80
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "CCC",
+      "category": "Muu",
+      "title": "Pühadeaeg läheneb! Lisa oma stiilile veidi romantilist võlu! 🎀",
+      "description": "Pühadeaeg läheneb! Lisa oma stiilile veidi romantilist võlu! 🎀 • Pühadeaeg läheneb! Lisa oma stiilile veidi romantilist võlu! 🎀 • Osta CCC kaupluses vähemalt 25 € eest ja saad valitud kotilt 50% allahindlust! • Leia oma lemmik CCC kauplustest!",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959664939881-offer-403baa71-2bb1-4135-add0-c4e49d46065b-90ae7e78dfad.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/ccc-2/",
+      "id": 81
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Eesti Juveel",
+      "category": "Ilu ja tervis",
+      "title": "Kuldehted -20%",
+      "description": "Kuldehted -20% • Kehtib tavahinnaga toodetele al.20€ ostust. Kliendikaardisoodustus ei lisandu.",
+      "discount": "-20%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665354001-offer-4077e098-38d2-496d-bf94-b4c3750dd9b9-cff2c6437547-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/eesti-juveel-2/",
+      "id": 82
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Eesti Juveel",
+      "category": "Ilu ja tervis",
+      "title": "Kehtib tavahinnaga toodetele al.20€ ostust. Kliendikaardisoodustus ei lisandu.",
+      "description": "Kehtib tavahinnaga toodetele al.20€ ostust. Kliendikaardisoodustus ei lisandu.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/eesti-juveel-2/",
+      "id": 83
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Riided ja mood",
+      "title": "12.12 Kõik riided 5€",
+      "description": "12.12 Kõik riided 5€ • UK Ringlusbutiik (Uuskasutuskeskus) • Kõige parem asi kapis… on see, millesse armud juba esimesest silmapilgust. • Tee endale jõulude eel üks eriline kingitus – Stiiliringluspäev 12. detsembril UK Ringlusbutiigis Rocca al Mare keskuses. • Ootamas on stiil, hea muusika, mull ja värsked moeleiud – ",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668836691-offer-b848bd80-0753-49e0-bc70-af015e9d49da-d3256ce348ab-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/uk-ringlusbutiik-uuskasutuskeskus-2/",
+      "id": 84
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Riided ja mood",
+      "title": "UK Ringlusbutiik (Uuskasutuskeskus)",
+      "description": "UK Ringlusbutiik (Uuskasutuskeskus) • Kõige parem asi kapis… on see, millesse armud juba esimesest silmapilgust. • Tee endale jõulude eel üks eriline kingitus – Stiiliringluspäev 12. detsembril UK Ringlusbutiigis Rocca al Mare keskuses. • Ootamas on stiil, hea muusika, mull ja värsked moeleiud – kõik, mida üheks stiils",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/uk-ringlusbutiik-uuskasutuskeskus-2/",
+      "id": 85
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Given",
+      "category": "Ilu ja tervis",
+      "title": "WOW teemantidega ehted -40%!",
+      "description": "WOW teemantidega ehted -40%! • Pakkumine kehtib kuni 06.01.27",
+      "discount": "-40%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665588341-offer-289df569-2edb-45da-ad58-722342b370b0-8c84dc08bf82-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/given-2/",
+      "id": 86
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Given",
+      "category": "Muu",
+      "title": "Pakkumine kehtib kuni 06.01.27",
+      "description": "Pakkumine kehtib kuni 06.01.27",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/given-2/",
+      "id": 87
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Jack & Jones",
+      "category": "Riided ja mood",
+      "title": "ALLAHINDLUS KUNI -50%*",
+      "description": "ALLAHINDLUS KUNI -50%* • Kehtib valitud toodetele täishinnast. Tooted on markeeritud.",
+      "discount": "KUNI-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666095141-offer-7c761552-ccc0-4c27-a509-776110fb5c6e-c3455bcd5ced-768x768.jpg",
+      "sourceUrl": "https://www.roccaalmare.ee/store/jack-jones-2/",
+      "id": 88
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Polarn O. Pyret",
+      "category": "Muu",
+      "title": "Hooaja allahindlus",
+      "description": "Hooaja allahindlus • Soodustus arvestatakse kassas. Pakkumisi ei saa omavahel kombineerida, kehtib kuni kaupa jätkub.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667460031-offer-aa67939c-34b6-458c-93ff-844d06b5c021-768x770.png",
+      "sourceUrl": "https://www.roccaalmare.ee/store/polarn-o-pyret-2/",
+      "id": 89
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Polarn O. Pyret",
+      "category": "Muu",
+      "title": "Soodustus arvestatakse kassas. Pakkumisi ei saa omavahel kombineerida, kehtib kuni kaupa jätkub.",
+      "description": "Soodustus arvestatakse kassas. Pakkumisi ei saa omavahel kombineerida, kehtib kuni kaupa jätkub.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/polarn-o-pyret-2/",
+      "id": 90
     },
     {
       "mall": "Rocca al Mare",
@@ -1444,7 +1210,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667078511-offer-9ab8f919-167b-4bd2-98dc-b7139c031bab-4d3de5728c42-768x768.jpg",
       "sourceUrl": "https://www.roccaalmare.ee/store/mysushi-2/",
-      "id": 109
+      "id": 91
     },
     {
       "mall": "Rocca al Mare",
@@ -1457,7 +1223,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.roccaalmare.ee/store/mysushi-2/",
-      "id": 110
+      "id": 92
     },
     {
       "mall": "Rocca al Mare",
@@ -1470,6 +1236,240 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://mysushi.ee/kampaania/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFnRTRMQVdiUXkzdjRxaVdIc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHqxds6140Eh_kjjLVH_EJd-_gWtBbUVVMM4pACaPxx9e4zWRUudwkWE_AZdm_aem_G5DPIkoONU46EXLC-SJKjQ",
+      "id": 93
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Home4you",
+      "category": "Ilu ja tervis",
+      "title": "Kõik jõuluehted -30%",
+      "description": "Kõik jõuluehted -30% • Imelised jõuluehted leiad Home4you kauplustest nüüd -30% soodsamalt! Väga palju põnevaid ja armsaid ehteid igale maitsele – tule vaata meie rikkalikult kaunistatud jõulupuid ja tee oma valik!",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665982581-offer-4c9c7298-a2a8-4c8b-8e9c-e7ee75517321-8f109b170439-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
+      "id": 94
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Home4you",
+      "category": "Ilu ja tervis",
+      "title": "Imelised jõuluehted leiad Home4you kauplustest nüüd -30% soodsamalt! Väga palju põnevaid ja armsaid ehteid igale maitsel",
+      "description": "Imelised jõuluehted leiad Home4you kauplustest nüüd -30% soodsamalt! Väga palju põnevaid ja armsaid ehteid igale maitsele – tule vaata meie rikkalikult kaunistatud jõulupuid ja tee oma valik!",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
+      "id": 95
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Vero Moda",
+      "category": "Riided ja mood",
+      "title": "Kudumid -25%",
+      "description": "Kudumid -25% • täishinnast",
+      "discount": "-25%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959668952251-offer-e1968d11-36f0-4f06-b129-b8e75e031cac-42e8a3fb3349-768x768.jpg",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vero-moda-2/",
+      "id": 96
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Lcosmetics",
+      "category": "Muu",
+      "title": "01.12-31.12.26 Holika-Holika, kogu bränd -25% (kliendikaardiga)",
+      "description": "01.12-31.12.26 Holika-Holika, kogu bränd -25% (kliendikaardiga) • Holika-Holika, kogu bränd -25% (kliendikaardiga)",
+      "discount": "-25%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/08/chainels-111786098233429686-offer-0290ed94-3980-4d1c-82a7-9f5c3f429610-3815719107db-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
+      "id": 97
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Lcosmetics",
+      "category": "Muu",
+      "title": "Holika-Holika, kogu bränd -25% (kliendikaardiga)",
+      "description": "Holika-Holika, kogu bränd -25% (kliendikaardiga)",
+      "discount": "-25%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/l-cosmetics/",
+      "id": 98
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Sushi hot dogid",
+      "description": "Sushi hot dogid",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667078511-offer-be0dd94c-7553-4125-a2b5-0cfa1d6a9d46-fa3a185a4d7b-768x768.jpg",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 99
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Weekend",
+      "category": "Muu",
+      "title": "Talvine ALE kuni -50%",
+      "description": "Talvine ALE kuni -50% • Talvine allahindlus kuni -50%. Kehtib kuni 14.12.26.",
+      "discount": "kuni-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959669065171-offer-d9964bf6-f070-463b-9a6a-37649bde923e-01ae1bd4a33a-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/weekend-2/",
+      "id": 100
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Weekend",
+      "category": "Muu",
+      "title": "Talvine allahindlus kuni -50%. Kehtib kuni 14.12.26.",
+      "description": "Talvine allahindlus kuni -50%. Kehtib kuni 14.12.26.",
+      "discount": "kuni-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/weekend-2/",
+      "id": 101
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Goldtime",
+      "category": "Muu",
+      "title": "Kogu kaup -20%",
+      "description": "Kogu kaup -20% • Pakkumine kehtib tavahinnaga toodetele. V.a valik brände.",
+      "discount": "-20%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665632981-offer-748721c1-39d3-4388-a16c-8f4a03617961-47856b341ca1-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/goldtime-3/",
+      "id": 102
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Goldtime",
+      "category": "Muu",
+      "title": "Pakkumine kehtib tavahinnaga toodetele. V.a valik brände.",
+      "description": "Pakkumine kehtib tavahinnaga toodetele. V.a valik brände.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/goldtime-3/",
+      "id": 103
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Home4you",
+      "category": "Kodu ja sisustus",
+      "title": "Mudime hinnad alla! Kõik diivanid ja tugitoolid vähemalt -20%",
+      "description": "Mudime hinnad alla! Kõik diivanid ja tugitoolid vähemalt -20% • Pühadeks on paras aeg kogu oma elutuba üle vaadata – kas ehk vajad uut diivanit, diivanvoodit või tugitooli. Suur valik pehmet mööblit ja eripakkumised – tule läbi, proovi ja vali endale parim! Kaubad laos, kiirelt kätte! • Suurim valik meie e-poes! Kampaa",
+      "discount": "-20%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959665982581-offer-8d12e34a-09b4-4f3b-8daa-0a126b55a772-120e9f541172-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
+      "id": 104
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Home4you",
+      "category": "Kodu ja sisustus",
+      "title": "Pühadeks on paras aeg kogu oma elutuba üle vaadata – kas ehk vajad uut diivanit, diivanvoodit või tugitooli. Suur valik ",
+      "description": "Pühadeks on paras aeg kogu oma elutuba üle vaadata – kas ehk vajad uut diivanit, diivanvoodit või tugitooli. Suur valik pehmet mööblit ja eripakkumised – tule läbi, proovi ja vali endale parim! Kaubad laos, kiirelt kätte! • Suurim valik meie e-poes! Kampaania kestab 14.12.2026-31.01.2027",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/home4you-2/",
+      "id": 105
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Rocca al Mare",
+      "category": "Raamatud ja vaba aeg",
+      "title": "JUKU kinkekaart on alati hea kingiidee!",
+      "description": "JUKU kinkekaart on alati hea kingiidee!",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-c4df0ec4-eff6-4fa9-841b-4debc342a4ba-d0faef71ea0d-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/pakkumised/",
+      "id": 106
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "JUKU",
+      "category": "Raamatud ja vaba aeg",
+      "title": "Paljud mänguasjad kuni -50%",
+      "description": "Paljud mänguasjad kuni -50% • Tule leia unistuste jõulukink oma lapsele!",
+      "discount": "kuni-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959666183671-offer-371f06f5-346d-40c1-bc64-da38d744c93b-a8173ccc5ba2-527-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/juku-kidzone-2/",
+      "id": 107
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Vapiano",
+      "category": "Muu",
+      "title": "(Üli)õpilaspakkumine on tagasi! 🎓🍝",
+      "description": "(Üli)õpilaspakkumine on tagasi! 🎓🍝 • Koolipäevad maitsevad Vapianos paremini! ❤️ Esmaspäevast reedeni kell 14–17 saavad õpilased ja üliõpilased valida pakkumise menüüst oma lemmiku vaid 6,50 € eest.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111775898404987341-offer-3cc519e1-9ced-4f04-a906-f15807eb547e-52cfffdeb171-768x432.jpg",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "id": 108
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Vapiano",
+      "category": "Muu",
+      "title": "Koolipäevad maitsevad Vapianos paremini! ❤️ Esmaspäevast reedeni kell 14–17 saavad õpilased ja üliõpilased valida pakkum",
+      "description": "Koolipäevad maitsevad Vapianos paremini! ❤️ Esmaspäevast reedeni kell 14–17 saavad õpilased ja üliõpilased valida pakkumise menüüst oma lemmiku vaid 6,50 € eest.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/vapiano/",
+      "id": 109
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Pandora",
+      "category": "Ilu ja tervis",
+      "title": "SÄÄSTA KUNI 30%",
+      "description": "SÄÄSTA KUNI 30% • Osta 2 ehet, saad –20%. Osta vähemalt 3, säästad 30%. Osta poest või veebist. V.a Harry Potter ja kuldehted.",
+      "discount": "KUNI30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.roccaalmare.ee/app/uploads/sites/10/2026/04/chainels-111774959667310931-offer-185b3d47-b084-4a19-919a-c271ab418830-fe144e89b117-768x768.webp",
+      "sourceUrl": "https://www.roccaalmare.ee/store/pandora-2/",
+      "id": 110
+    },
+    {
+      "mall": "Rocca al Mare",
+      "city": "Tallinn",
+      "store": "Pandora",
+      "category": "Ilu ja tervis",
+      "title": "Osta 2 ehet, saad –20%. Osta vähemalt 3, säästad 30%. Osta poest või veebist. V.a Harry Potter ja kuldehted.",
+      "description": "Osta 2 ehet, saad –20%. Osta vähemalt 3, säästad 30%. Osta poest või veebist. V.a Harry Potter ja kuldehted.",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://www.roccaalmare.ee/store/pandora-2/",
       "id": 111
     },
     {
@@ -2593,28 +2593,15 @@
     {
       "mall": "Nautica",
       "city": "Tallinn",
-      "store": "Deichmann",
-      "category": "Jalatsid",
-      "title": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodust",
-      "description": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodustust! • Pakkumine kehtib kuni 21.12.2026",
+      "store": "Hesburger",
+      "category": "Toitlustus ja toidukaubad",
+      "title": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 €",
+      "description": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 € • Pakkumine kehtib kuni 31.12.2026",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/otsid-kingitust-voi-soovid-lihtsalt-oma-kodujalatseid-uuendada-nuud-saad-kogu-kodujalatsite-valikult-lausa-20-soodustust/",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/hesburger.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kauaoodatud-ja-imemaitsev-krobe-kalafileeburger-nuud-koigis-hesburgeri-restoranides-see-on-imeline-kooslus-mille-loovad-pehme-burgerikukkel-krobe-kalafilee-cheddari-juust-varske-jaasalat-rostitud-sibu/",
       "id": 198
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Miniso",
-      "category": "Muu",
-      "title": "Leia kingitused Minisost! 1.–20. detsembrini kõik jõulutooted –25%!",
-      "description": "Leia kingitused Minisost! 1.–20. detsembrini kõik jõulutooted –25%! • Pakkumine kehtib kuni 20.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/07/miniso_logo.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/leia-kingitused-minisost-120-detsembrini-koik-joulutooted-25/",
-      "id": 199
     },
     {
       "mall": "Nautica",
@@ -2627,111 +2614,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2017/10/petcity.svg",
       "sourceUrl": "https://www.nautica.ee/offer/saasta-kuni-30-pakkumine-kehtib-924-detsembrini-petcity-kauplustes-ja-e-poes/",
-      "id": 200
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Deichmann",
-      "category": "Muu",
-      "title": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad!",
-      "description": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/avasta-oma-lemmikstiilid-veelgi-soodsama-hinnaga-valitud-tooted-detsembris-kuni-50-soodsamad/",
-      "id": 201
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Hesburger",
-      "category": "Toitlustus ja toidukaubad",
-      "title": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 €",
-      "description": "Kauaoodatud ja imemaitsev – krõbe kalafileeburger nüüd kõigis Hesburgeri restoranides! Kalafileeburger 2,90 € • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/hesburger.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kauaoodatud-ja-imemaitsev-krobe-kalafileeburger-nuud-koigis-hesburgeri-restoranides-see-on-imeline-kooslus-mille-loovad-pehme-burgerikukkel-krobe-kalafilee-cheddari-juust-varske-jaasalat-rostitud-sibu/",
-      "id": 202
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Südameapteek",
-      "category": "Ilu ja tervis",
-      "title": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt!",
-      "description": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "kuni50%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2015/11/sydame-apteek.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/valitud-ilu-ja-tervisetooted-joulukuul-kuni-50-soodsamalt/",
-      "id": 203
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Norman-Optika",
-      "category": "Ilu ja tervis",
-      "title": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%!",
-      "description": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
-      "discount": "50%soodsam",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kingi-sara-koik-prilliraamid-2050-soodsamalt-ja-prilliklaasid-kuni-30/",
-      "id": 204
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Lcosmetics",
-      "category": "Muu",
-      "title": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12.",
-      "description": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12. • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kui-ostad-kaks-voi-rohkem-kangas-voi-hudrogeelmaski-saad-30-soodustust-pakkumine-kehtib-kliendikaardiga-213112/",
-      "id": 205
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Lcosmetics",
-      "category": "Muu",
-      "title": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12.",
-      "description": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12. • Pakkumine kehtib kuni 20.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koik-kinkekomplektid-30-pakkumine-kehtib-112012/",
-      "id": 206
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Pepco",
-      "category": "Kodu ja sisustus",
-      "title": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohke",
-      "description": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohkem toodet saad lausa 40% soodustust • Pakkumine kehtib kuni 19.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/osta-2-kampaanias-osalevat-joulutoodet-ja-saad-20-soodustust-ostes-3-toodet-saad-30-soodustust-ning-ostes-4-voi-rohkem-toodet-saad-lausa-40-soodustust/",
-      "id": 207
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Norman-Optika",
-      "category": "Ilu ja tervis",
-      "title": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%!",
-      "description": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
-      "discount": "50%soodsam",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koik-prilliraamid-2050-soodsamalt-prilliklaasid-kuni-30-pakkumine-kehtib-1611030127/",
-      "id": 208
+      "id": 199
     },
     {
       "mall": "Nautica",
@@ -2744,20 +2627,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
       "sourceUrl": "https://www.nautica.ee/offer/tee-oma-kodust-kaunis-joulupesa-kulasta-pepcot-ja-loo-hubane-puhadeatmosfaar-soodsa-hinnaga/",
-      "id": 209
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Douglas",
-      "category": "Ilu ja tervis",
-      "title": "Nautica Douglasest leiad parfüümid, meigi- ja nahahooldustooted märgisega “Super hind” kuni 35% soodsamalt.",
-      "description": "Nautica Douglasest leiad parfüümid, meigi- ja nahahooldustooted märgisega “Super hind” kuni 35% soodsamalt. • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "kuni35%",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2024/12/douglas.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kas-otsid-joulukinki-voi-soovid-endale-midagi-head-lubada-nautica-douglasest-leiad-parfuumid-meigi-ja-nahahooldustooted-margisega-super-hind-kuni-35-soodsamalt/",
-      "id": 210
+      "id": 200
     },
     {
       "mall": "Nautica",
@@ -2770,46 +2640,46 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2017/10/takko.svg",
       "sourceUrl": "https://www.nautica.ee/offer/32-soodushinnaga-toodete-ostul/",
-      "id": 211
+      "id": 201
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Pepco",
+      "category": "Kodu ja sisustus",
+      "title": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohke",
+      "description": "Osta 2 kampaanias osalevat jõulutoodet ja saad 20% soodustust, ostes 3 toodet saad 30% soodustust ning ostes 4 või rohkem toodet saad lausa 40% soodustust • Pakkumine kehtib kuni 19.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/05/pepco.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/osta-2-kampaanias-osalevat-joulutoodet-ja-saad-20-soodustust-ostes-3-toodet-saad-30-soodustust-ning-ostes-4-voi-rohkem-toodet-saad-lausa-40-soodustust/",
+      "id": 202
     },
     {
       "mall": "Nautica",
       "city": "Tallinn",
       "store": "Norman-Optika",
       "category": "Ilu ja tervis",
-      "title": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini.",
-      "description": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini. • Pakkumine kehtib kuni 10.01.2027",
-      "discount": "Eripakkumine",
+      "title": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%!",
+      "description": "Kingi sära! Kõik prilliraamid 20–50% soodsamalt ja prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
+      "discount": "50%soodsam",
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/kingi-nagemine-kui-ostad-100-e-kinkekaardi-kingime-20-e-juurde-pakkumine-kehtib-kuni-10-jaanuarini/",
-      "id": 212
+      "sourceUrl": "https://www.nautica.ee/offer/kingi-sara-koik-prilliraamid-2050-soodsamalt-ja-prilliklaasid-kuni-30/",
+      "id": 203
     },
     {
       "mall": "Nautica",
       "city": "Tallinn",
-      "store": "Lcosmetics",
-      "category": "Muu",
-      "title": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%!",
-      "description": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
+      "store": "Douglas",
+      "category": "Ilu ja tervis",
+      "title": "Nautica Douglasest leiad parfüümid, meigi- ja nahahooldustooted märgisega “Super hind” kuni 35% soodsamalt.",
+      "description": "Nautica Douglasest leiad parfüümid, meigi- ja nahahooldustooted märgisega “Super hind” kuni 35% soodsamalt. • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "kuni35%",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/detsembris-koik-holika-holika-tooted-kliendikaardiga-25/",
-      "id": 213
-    },
-    {
-      "mall": "Nautica",
-      "city": "Tallinn",
-      "store": "Alpaka",
-      "category": "Muu",
-      "title": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke!",
-      "description": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke! • Pakkumine kehtib kuni 31.12.2026",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.nautica.ee/wp-content/uploads/2025/05/alpaka.svg",
-      "sourceUrl": "https://www.nautica.ee/offer/koige-soojemad-pakkumised-ikka-alpakast-detsembris-teenindame-eelisjarjekorras-koiki-pakapikke/",
-      "id": 214
+      "image": "https://www.nautica.ee/wp-content/uploads/2024/12/douglas.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kas-otsid-joulukinki-voi-soovid-endale-midagi-head-lubada-nautica-douglasest-leiad-parfuumid-meigi-ja-nahahooldustooted-margisega-super-hind-kuni-35-soodsamalt/",
+      "id": 204
     },
     {
       "mall": "Nautica",
@@ -2822,15 +2692,145 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.nautica.ee/wp-content/uploads/2017/10/takko.svg",
       "sourceUrl": "https://www.nautica.ee/offer/paljud-hooajatooted-1031-detsembrini-allahindlusega/",
+      "id": 205
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Deichmann",
+      "category": "Jalatsid",
+      "title": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodust",
+      "description": "Otsid kingitust? Või soovid lihtsalt oma kodujalatseid uuendada? Nüüd saad kogu kodujalatsite valikult lausa 20% soodustust! • Pakkumine kehtib kuni 21.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/otsid-kingitust-voi-soovid-lihtsalt-oma-kodujalatseid-uuendada-nuud-saad-kogu-kodujalatsite-valikult-lausa-20-soodustust/",
+      "id": 206
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Lcosmetics",
+      "category": "Muu",
+      "title": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12.",
+      "description": "Kõik kinkekomplektid –30%! Pakkumine kehtib 11.–20.12. • Pakkumine kehtib kuni 20.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koik-kinkekomplektid-30-pakkumine-kehtib-112012/",
+      "id": 207
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Deichmann",
+      "category": "Muu",
+      "title": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad!",
+      "description": "Avasta oma lemmikstiilid veelgi soodsama hinnaga – valitud tooted detsembris kuni 50% soodsamad! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "kuni50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2019/08/deichmann.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/avasta-oma-lemmikstiilid-veelgi-soodsama-hinnaga-valitud-tooted-detsembris-kuni-50-soodsamad/",
+      "id": 208
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Lcosmetics",
+      "category": "Muu",
+      "title": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%!",
+      "description": "Detsembris kõik Holika Holika tooted kliendikaardiga –25%! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/detsembris-koik-holika-holika-tooted-kliendikaardiga-25/",
+      "id": 209
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Miniso",
+      "category": "Muu",
+      "title": "Leia kingitused Minisost! 1.–20. detsembrini kõik jõulutooted –25%!",
+      "description": "Leia kingitused Minisost! 1.–20. detsembrini kõik jõulutooted –25%! • Pakkumine kehtib kuni 20.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/07/miniso_logo.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/leia-kingitused-minisost-120-detsembrini-koik-joulutooted-25/",
+      "id": 210
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Alpaka",
+      "category": "Muu",
+      "title": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke!",
+      "description": "Kõige soojemad pakkumised ikka Alpakast! Detsembris teenindame eelisjärjekorras kõiki päkapikke! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2025/05/alpaka.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koige-soojemad-pakkumised-ikka-alpakast-detsembris-teenindame-eelisjarjekorras-koiki-pakapikke/",
+      "id": 211
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Südameapteek",
+      "category": "Ilu ja tervis",
+      "title": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt!",
+      "description": "Valitud ilu- ja tervisetooted jõulukuul kuni 50% soodsamalt! • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "kuni50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2015/11/sydame-apteek.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/valitud-ilu-ja-tervisetooted-joulukuul-kuni-50-soodsamalt/",
+      "id": 212
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Lcosmetics",
+      "category": "Muu",
+      "title": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12.",
+      "description": "Kui ostad kaks või rohkem kangas- või hüdrogeelmaski, saad 30% soodustust! Pakkumine kehtib kliendikaardiga 21.–31.12. • Pakkumine kehtib kuni 31.12.2026",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2018/08/l-cosmetics.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kui-ostad-kaks-voi-rohkem-kangas-voi-hudrogeelmaski-saad-30-soodustust-pakkumine-kehtib-kliendikaardiga-213112/",
+      "id": 213
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Norman-Optika",
+      "category": "Ilu ja tervis",
+      "title": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini.",
+      "description": "Kingi nägemine! Kui ostad 100 € kinkekaardi, kingime 20 € juurde! Pakkumine kehtib kuni 10. jaanuarini. • Pakkumine kehtib kuni 10.01.2027",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/kingi-nagemine-kui-ostad-100-e-kinkekaardi-kingime-20-e-juurde-pakkumine-kehtib-kuni-10-jaanuarini/",
+      "id": 214
+    },
+    {
+      "mall": "Nautica",
+      "city": "Tallinn",
+      "store": "Norman-Optika",
+      "category": "Ilu ja tervis",
+      "title": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%!",
+      "description": "Kõik prilliraamid 20–50% soodsamalt, prilliklaasid kuni –30%! • Pakkumine kehtib kuni 03.01.2027",
+      "discount": "50%soodsam",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.nautica.ee/wp-content/uploads/2017/10/norman_optika.svg",
+      "sourceUrl": "https://www.nautica.ee/offer/koik-prilliraamid-2050-soodsamalt-prilliklaasid-kuni-30-pakkumine-kehtib-1611030127/",
       "id": 215
     },
     {
       "mall": "Järve Keskus",
       "city": "Tallinn",
       "store": "Sisustus5",
-      "category": "Ilu ja tervis",
+      "category": "Jalatsid",
       "title": "Kõik",
-      "description": "Kõik • Kodu4 • Lastekaubad4 • Vaba aeg4 • Ehitus3 • Ilu3 • Rõivad3 • Sisustus, Kodu, Ehitus3 • Ehted2 • Hobi2 • Tervis2 • Toidukaubad2 • Igapäevakaubad1",
+      "description": "Kõik • Kodu4 • Lastekaubad4 • Rõivad4 • Vaba aeg4 • Ehitus3 • Ehted3 • Ilu3 • Sisustus, Kodu, Ehitus3 • Hobi2 • Tervis2 • Toidukaubad2 • Igapäevakaubad1 • Jalatsid1 • Kotid1",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
@@ -5050,6 +5050,32 @@
     {
       "mall": "Kaubamajakas",
       "city": "Pärnu",
+      "store": "Springfield",
+      "category": "Muu",
+      "title": "Rõivad",
+      "description": "Rõivad • Täishinnaga kaup -30% alates 30€ ostust",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://kaubamajakas.ee/wp-content/uploads/2025/12/KKF-sugis-talv_-30_FB-keskused_3_1080x1080px.jpg",
+      "sourceUrl": "https://kaubamajakas.ee/kauplused/springfield/",
+      "id": 387
+    },
+    {
+      "mall": "Kaubamajakas",
+      "city": "Pärnu",
+      "store": "Kaubamajakas",
+      "category": "Muu",
+      "title": "Täishinnaga kaup -30% alates 30€ ostust",
+      "description": "Täishinnaga kaup -30% alates 30€ ostust",
+      "discount": "-30%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://kaubamajakas.ee/kauplused-ja-esindused/pakkumised/",
+      "id": 388
+    },
+    {
+      "mall": "Kaubamajakas",
+      "city": "Pärnu",
       "store": "STV",
       "category": "Muu",
       "title": "Teenused",
@@ -5058,7 +5084,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://kaubamajakas.ee/wp-content/uploads/2026/02/STV_xiaomi_EST_1080x1080.png",
       "sourceUrl": "https://kaubamajakas.ee/kauplused/stv/",
-      "id": 387
+      "id": 389
     },
     {
       "mall": "Kaubamajakas",
@@ -5071,7 +5097,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://kaubamajakas.ee/kauplused-ja-esindused/pakkumised/",
-      "id": 388
+      "id": 390
     },
     {
       "mall": "Kaubamajakas",
@@ -5084,7 +5110,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://kaubamajakas.ee/kauplused/stv/",
-      "id": 389
+      "id": 391
     },
     {
       "mall": "Kaubamajakas",
@@ -5097,7 +5123,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://kaubamajakas.ee/wp-content/uploads/2026/05/1080x1080-13.png",
       "sourceUrl": "https://kaubamajakas.ee/kauplused/takko/",
-      "id": 390
+      "id": 392
     },
     {
       "mall": "Kaubamajakas",
@@ -5110,7 +5136,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://kaubamajakas.ee/kauplused-ja-esindused/pakkumised/",
-      "id": 391
+      "id": 393
     },
     {
       "mall": "Kaubamajakas",
@@ -5123,20 +5149,20 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://kaubamajakas.ee/kauplused/takko/",
-      "id": 392
+      "id": 394
     },
     {
       "mall": "Port Artur 2",
       "city": "Pärnu",
       "store": "Port Artur 2",
-      "category": "Riided ja mood",
-      "title": "15.12 — 31.12",
-      "description": "15.12 — 31.12 • Jõulukuu Optium Grupp Optika kaupluses • 14.12 — 04.01 • Pro Optika – hoiame kokku juba 35 aastat • 14.12 — 19.12 • Jõulud Pepcos • 14.12 — 14.01 • Plus&Play poodi on saabunud uued ehted • 11.12 — 20.12 • Suur hinnasadu Goltimes • 11.12 — 24.12 • Talvine allahindlus Triumph kaupluses • 01.12 — 24.12 • J",
-      "discount": "kuni-50%",
+      "category": "Ilu ja tervis",
+      "title": "18.12 — 31.12",
+      "description": "18.12 — 31.12 • Marilyn jõulukuu eripakkumine • 16.12 — 20.12 • Humanas kogu kaup -50% • 15.12 — 31.12 • Jõulukuu Optium Grupp Optika kaupluses • 14.12 — 04.01 • Pro Optika – hoiame kokku juba 35 aastat • 14.12 — 19.12 • Jõulud Pepcos • 14.12 — 14.01 • Plus&Play poodi on saabunud uued ehted • 11.12 — 20.12 • Suur hinna",
+      "discount": "-50%",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://portartur.ee/wp-content/uploads/2026/12/optium-imede-aeg-450x450-FB.jpg",
-      "sourceUrl": "https://portartur.ee/pakkumised/#offer-22833",
-      "id": 393
+      "image": "https://portartur.ee/wp-content/uploads/2026/12/MARILYN-TRIUMPH-1024x1024.png",
+      "sourceUrl": "https://portartur.ee/pakkumised/#offer-22842",
+      "id": 395
     },
     {
       "mall": "Port Artur 2",
@@ -5149,7 +5175,33 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/?category=aksessuaarid",
-      "id": 394
+      "id": 396
+    },
+    {
+      "mall": "Port Artur 2",
+      "city": "Pärnu",
+      "store": "Port Artur 2",
+      "category": "Muu",
+      "title": "Marilyn jõulukuu eripakkumine",
+      "description": "Marilyn jõulukuu eripakkumine",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://portartur.ee/pakkumised/",
+      "id": 397
+    },
+    {
+      "mall": "Port Artur 2",
+      "city": "Pärnu",
+      "store": "Port Artur 2",
+      "category": "Muu",
+      "title": "Humanas kogu kaup -50%",
+      "description": "Humanas kogu kaup -50%",
+      "discount": "-50%",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://portartur.ee/pakkumised/",
+      "id": 398
     },
     {
       "mall": "Port Artur 2",
@@ -5162,7 +5214,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 395
+      "id": 399
     },
     {
       "mall": "Port Artur 2",
@@ -5175,7 +5227,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 396
+      "id": 400
     },
     {
       "mall": "Port Artur 2",
@@ -5188,7 +5240,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 397
+      "id": 401
     },
     {
       "mall": "Port Artur 2",
@@ -5201,7 +5253,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 398
+      "id": 402
     },
     {
       "mall": "Port Artur 2",
@@ -5214,7 +5266,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 399
+      "id": 403
     },
     {
       "mall": "Port Artur 2",
@@ -5227,7 +5279,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 400
+      "id": 404
     },
     {
       "mall": "Port Artur 2",
@@ -5240,7 +5292,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 401
+      "id": 405
     },
     {
       "mall": "Port Artur 2",
@@ -5253,7 +5305,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 402
+      "id": 406
     },
     {
       "mall": "Port Artur 2",
@@ -5266,7 +5318,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 403
+      "id": 407
     },
     {
       "mall": "Port Artur 2",
@@ -5279,7 +5331,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 404
+      "id": 408
     },
     {
       "mall": "Port Artur 2",
@@ -5292,20 +5344,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 405
-    },
-    {
-      "mall": "Port Artur 2",
-      "city": "Pärnu",
-      "store": "Port Artur 2",
-      "category": "Muu",
-      "title": "Kingi soojust ja rõõmu Sokisahtliga",
-      "description": "Kingi soojust ja rõõmu Sokisahtliga",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "",
-      "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 406
+      "id": 409
     },
     {
       "mall": "Port Artur 2",
@@ -5318,7 +5357,20 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://portartur.ee/wp-content/uploads/2026/11/HESBURGER_EST_DEC26_shopping-centres-banner_1000x1000px.jpg",
       "sourceUrl": "https://portartur.ee/pakkumised/#offer-22729",
-      "id": 407
+      "id": 410
+    },
+    {
+      "mall": "Port Artur 2",
+      "city": "Pärnu",
+      "store": "Port Artur 2",
+      "category": "Muu",
+      "title": "Kingi soojust ja rõõmu Sokisahtliga",
+      "description": "Kingi soojust ja rõõmu Sokisahtliga",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "",
+      "sourceUrl": "https://portartur.ee/pakkumised/",
+      "id": 411
     },
     {
       "mall": "Port Artur 2",
@@ -5331,7 +5383,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 408
+      "id": 412
     },
     {
       "mall": "Port Artur 2",
@@ -5344,7 +5396,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://portartur.ee/wp-content/uploads/2026/11/P05_06_Newness_SM_Master_Line-1_PLA-A_1x1_EE-1024x1024.jpg",
       "sourceUrl": "https://portartur.ee/pakkumised/#offer-22511",
-      "id": 409
+      "id": 413
     },
     {
       "mall": "Port Artur 2",
@@ -5357,7 +5409,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://portartur.ee/pakkumised/",
-      "id": 410
+      "id": 414
     },
     {
       "mall": "Astri Keskus",
@@ -5370,7 +5422,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.astri.ee/astri-keskus/pakkumised/",
-      "id": 411
+      "id": 415
     },
     {
       "mall": "Fama Keskus",
@@ -5383,7 +5435,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://www.astri.ee/fama/pakkumised/",
-      "id": 412
+      "id": 416
     },
     {
       "mall": "Uku Keskus",
@@ -5396,7 +5448,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/12/MULTIBUY_christmas_ALL-XMAS-ITEMS_PLA-A_1080x1080_EE.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 413
+      "id": 417
     },
     {
       "mall": "Uku Keskus",
@@ -5409,7 +5461,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 414
+      "id": 418
     },
     {
       "mall": "Uku Keskus",
@@ -5422,7 +5474,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/12/Apotheka_Kingi_ilu_ja_tervist_2026_detsember_1080x1080px.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 415
+      "id": 419
     },
     {
       "mall": "Uku Keskus",
@@ -5435,7 +5487,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 416
+      "id": 420
     },
     {
       "mall": "Uku Keskus",
@@ -5448,7 +5500,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/12/EV_raamid-klaasid_1200x1200.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 417
+      "id": 421
     },
     {
       "mall": "Uku Keskus",
@@ -5461,7 +5513,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/Talvenauding_1080x1080_EST-2.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 418
+      "id": 422
     },
     {
       "mall": "Uku Keskus",
@@ -5474,7 +5526,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/Goldtime_SH_Dets2026_1080x1080px_EST.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 419
+      "id": 423
     },
     {
       "mall": "Uku Keskus",
@@ -5487,7 +5539,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 420
+      "id": 424
     },
     {
       "mall": "Uku Keskus",
@@ -5500,7 +5552,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/12/1080x1080-EE_Xmas2-1.png",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 421
+      "id": 425
     },
     {
       "mall": "Uku Keskus",
@@ -5513,7 +5565,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 422
+      "id": 426
     },
     {
       "mall": "Uku Keskus",
@@ -5526,7 +5578,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/12/1080x1080-4.png",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 423
+      "id": 427
     },
     {
       "mall": "Uku Keskus",
@@ -5539,7 +5591,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/EST_DEC26_shopping-centres-banner_1080x1080px.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 424
+      "id": 428
     },
     {
       "mall": "Uku Keskus",
@@ -5552,7 +5604,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/1.png",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 425
+      "id": 429
     },
     {
       "mall": "Uku Keskus",
@@ -5565,7 +5617,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/2026-SUPER-KAINA-December_banner_mint_black_line_1800x1800px_EE-1536x1536.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 426
+      "id": 430
     },
     {
       "mall": "Uku Keskus",
@@ -5578,7 +5630,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/Green-Watercolor-Christmas-Sale-Flyer-3.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 427
+      "id": 431
     },
     {
       "mall": "Uku Keskus",
@@ -5591,7 +5643,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/1080x1080-3.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 428
+      "id": 432
     },
     {
       "mall": "Uku Keskus",
@@ -5604,7 +5656,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 429
+      "id": 433
     },
     {
       "mall": "Uku Keskus",
@@ -5617,7 +5669,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/ripsmetussid-1080x1080-1.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 430
+      "id": 434
     },
     {
       "mall": "Uku Keskus",
@@ -5630,7 +5682,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/11/1080x1080_apollo_joul_keskus2.png",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 431
+      "id": 435
     },
     {
       "mall": "Uku Keskus",
@@ -5643,7 +5695,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 432
+      "id": 436
     },
     {
       "mall": "Uku Keskus",
@@ -5656,7 +5708,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 433
+      "id": 437
     },
     {
       "mall": "Uku Keskus",
@@ -5669,7 +5721,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://ukukeskus.ee/wp-content/uploads/2026/06/l6unapakkumine-Viljandi-UKU.jpg",
       "sourceUrl": "https://ukukeskus.ee/kampaaniad/",
-      "id": 434
+      "id": 438
     },
     {
       "mall": "Pargi Keskus",
@@ -5682,7 +5734,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797508851.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 435
+      "id": 439
     },
     {
       "mall": "Pargi Keskus",
@@ -5695,7 +5747,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797325973.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 436
+      "id": 440
     },
     {
       "mall": "Pargi Keskus",
@@ -5708,7 +5760,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797318313.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 437
+      "id": 441
     },
     {
       "mall": "Pargi Keskus",
@@ -5721,7 +5773,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797246805.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 438
+      "id": 442
     },
     {
       "mall": "Pargi Keskus",
@@ -5734,7 +5786,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1797246780.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 439
+      "id": 443
     },
     {
       "mall": "Pargi Keskus",
@@ -5745,9 +5797,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796970105.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796388501.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 440
+      "id": 444
     },
     {
       "mall": "Pargi Keskus",
@@ -5758,9 +5810,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796388501.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796388425.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 441
+      "id": 445
     },
     {
       "mall": "Pargi Keskus",
@@ -5771,9 +5823,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796388425.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796204225.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 442
+      "id": 446
     },
     {
       "mall": "Pargi Keskus",
@@ -5784,9 +5836,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796204225.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796202122.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 443
+      "id": 447
     },
     {
       "mall": "Pargi Keskus",
@@ -5797,9 +5849,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796202122.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796202085.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 444
+      "id": 448
     },
     {
       "mall": "Pargi Keskus",
@@ -5810,9 +5862,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796202085.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796124400.png",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 445
+      "id": 449
     },
     {
       "mall": "Pargi Keskus",
@@ -5823,9 +5875,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796124400.png",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796124379.png",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 446
+      "id": 450
     },
     {
       "mall": "Pargi Keskus",
@@ -5836,9 +5888,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796124379.png",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796123994.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 447
+      "id": 451
     },
     {
       "mall": "Pargi Keskus",
@@ -5849,9 +5901,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796123994.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796123980.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 448
+      "id": 452
     },
     {
       "mall": "Pargi Keskus",
@@ -5862,9 +5914,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796123980.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796021042.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 449
+      "id": 453
     },
     {
       "mall": "Pargi Keskus",
@@ -5875,9 +5927,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1796021042.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795778308.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 450
+      "id": 454
     },
     {
       "mall": "Pargi Keskus",
@@ -5888,9 +5940,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795778308.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795778292.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 451
+      "id": 455
     },
     {
       "mall": "Pargi Keskus",
@@ -5901,9 +5953,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795778292.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795674629.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 452
+      "id": 456
     },
     {
       "mall": "Pargi Keskus",
@@ -5914,9 +5966,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1795674629.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793878808.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 453
+      "id": 457
     },
     {
       "mall": "Pargi Keskus",
@@ -5927,9 +5979,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793878808.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793701310.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 454
+      "id": 458
     },
     {
       "mall": "Pargi Keskus",
@@ -5940,9 +5992,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793701310.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793615900.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 455
+      "id": 459
     },
     {
       "mall": "Pargi Keskus",
@@ -5953,9 +6005,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1793615900.jpg",
+      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1791274410.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 456
+      "id": 460
     },
     {
       "mall": "Pargi Keskus",
@@ -5966,22 +6018,9 @@
       "description": "Vaata sooduspakkumist pildilt.",
       "discount": "Eripakkumine",
       "validUntil": "Vaata keskuse lehelt",
-      "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1791274410.jpg",
-      "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 457
-    },
-    {
-      "mall": "Pargi Keskus",
-      "city": "Jõhvi",
-      "store": "Pargi Keskus",
-      "category": "Muu",
-      "title": "Kampaaniapakkumine #24",
-      "description": "Vaata sooduspakkumist pildilt.",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
       "image": "https://pargikeskus.ee/wp-content/uploads/campaign-pictures/1780056065.jpg",
       "sourceUrl": "https://pargikeskus.ee/kampaaniad/",
-      "id": 458
+      "id": 461
     },
     {
       "mall": "Põhjakeskus",
@@ -5994,7 +6033,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/1-1-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/jenny-nine-westi-ja-gino-rossi-parfuumikollektsioon-2/",
-      "id": 459
+      "id": 462
     },
     {
       "mall": "Põhjakeskus",
@@ -6007,7 +6046,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/1-1-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/jenny-nine-westi-ja-gino-rossi-parfuumikollektsioon-2/",
-      "id": 460
+      "id": 463
     },
     {
       "mall": "Põhjakeskus",
@@ -6020,7 +6059,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/joulujook_uus-1-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/16-2712-joulujook/",
-      "id": 461
+      "id": 464
     },
     {
       "mall": "Põhjakeskus",
@@ -6033,7 +6072,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/900x900_EE_footwear-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/10-2412-osta-2-paari-jalanousid-ja-saad-odavama-70/",
-      "id": 462
+      "id": 465
     },
     {
       "mall": "Põhjakeskus",
@@ -6046,7 +6085,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/900x900_EE_2-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/11-3112-koik-kotid-kohvrid-ja-seljakotid-50/",
-      "id": 463
+      "id": 466
     },
     {
       "mall": "Põhjakeskus",
@@ -6059,7 +6098,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Rocca-Rakvere-800x800-detsember-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/14-3112-koik-diivanid-ja-tugitoolid-vahemalt-20/",
-      "id": 464
+      "id": 467
     },
     {
       "mall": "Põhjakeskus",
@@ -6072,7 +6111,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/MULTIBUY_christmas_ALL-XMAS-ITEMS_PLA-A_1080x1080_EE-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/11-1912-allahindluste-laviin-kuni-40/",
-      "id": 465
+      "id": 468
     },
     {
       "mall": "Põhjakeskus",
@@ -6085,7 +6124,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/EV_raamid-klaasid_1200x1200-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/1112-2802-raamid-voi-klaasid-50/",
-      "id": 466
+      "id": 469
     },
     {
       "mall": "Põhjakeskus",
@@ -6098,7 +6137,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Goldtime_SH_Dets2026_800x800px_EST-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/11-2012-suur-hinnasadu-20/",
-      "id": 467
+      "id": 470
     },
     {
       "mall": "Põhjakeskus",
@@ -6111,7 +6150,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Pohjakeskus-1-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/10-1412-koik-kodujalatsid-20/",
-      "id": 468
+      "id": 471
     },
     {
       "mall": "Põhjakeskus",
@@ -6124,7 +6163,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Rocca-Rakvere-800x800-ehted-30-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/09-3112-koik-jouluehted-30/",
-      "id": 469
+      "id": 472
     },
     {
       "mall": "Põhjakeskus",
@@ -6137,7 +6176,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/lego_xmas_1080x1080_ee-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/0312-0401-valitud-lego-komplektid-30/",
-      "id": 470
+      "id": 473
     },
     {
       "mall": "Põhjakeskus",
@@ -6150,7 +6189,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/pausikarp-suur_25.11-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/pausikarp-rohkem-aega-olla-pariselt-kohal/",
-      "id": 471
+      "id": 474
     },
     {
       "mall": "Põhjakeskus",
@@ -6163,7 +6202,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/ripsmetussid-1080x1080-1-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-koik-ripsmetusid-25-2/",
-      "id": 472
+      "id": 475
     },
     {
       "mall": "Põhjakeskus",
@@ -6176,7 +6215,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Detsembri-Kuujoogi-Cappuccino-Reklaam-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-kuujook-white-dream-cappuccino/",
-      "id": 473
+      "id": 476
     },
     {
       "mall": "Põhjakeskus",
@@ -6189,7 +6228,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/pusik_uld-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-pusikliendi-pakkumised-kuni-30/",
-      "id": 474
+      "id": 477
     },
     {
       "mall": "Põhjakeskus",
@@ -6202,7 +6241,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/12/Pohjakeskus-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-valitud-tooted-kuni-50/",
-      "id": 475
+      "id": 478
     },
     {
       "mall": "Põhjakeskus",
@@ -6215,20 +6254,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/EST_DEC26_shopping-centres-banner_900x900px-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-hesbirgeri-kuupakkumine-kalafileeburger/",
-      "id": 476
-    },
-    {
-      "mall": "Põhjakeskus",
-      "city": "Rakvere",
-      "store": "Põhjakeskus",
-      "category": "Muu",
-      "title": "01.-31.12 Jõulukingid Sokisahtlist",
-      "description": "01.-31.12 Jõulukingid Sokisahtlist",
-      "discount": "Eripakkumine",
-      "validUntil": "Vaata keskuse lehelt",
-      "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/1-500x500.png",
-      "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-joulukingid-sokisahtlist/",
-      "id": 477
+      "id": 479
     },
     {
       "mall": "Põhjakeskus",
@@ -6241,7 +6267,20 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/ilusaimad-jouluhinnad-002-500x500.png",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-kogu-tootevalik-20/",
-      "id": 478
+      "id": 480
+    },
+    {
+      "mall": "Põhjakeskus",
+      "city": "Rakvere",
+      "store": "Põhjakeskus",
+      "category": "Muu",
+      "title": "01.-31.12 Jõulukingid Sokisahtlist",
+      "description": "01.-31.12 Jõulukingid Sokisahtlist",
+      "discount": "Eripakkumine",
+      "validUntil": "Vaata keskuse lehelt",
+      "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/1-500x500.png",
+      "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-joulukingid-sokisahtlist/",
+      "id": 481
     },
     {
       "mall": "Põhjakeskus",
@@ -6254,7 +6293,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Apotheka_Kingi_ilu_ja_tervist_2026_detsember_900x900px-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-3112-ilu-ja-tervisetooted-kuni-50/",
-      "id": 479
+      "id": 482
     },
     {
       "mall": "Põhjakeskus",
@@ -6267,7 +6306,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/1080x1080-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/01-2412-ideaalis-24-paeva-iluullatusi/",
-      "id": 480
+      "id": 483
     },
     {
       "mall": "Põhjakeskus",
@@ -6280,7 +6319,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/10/bztACiA-1-500x500.jpeg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/211-3112-raamid-kuni-75-voi-prilliklaasid-kuni-50-2/",
-      "id": 481
+      "id": 484
     },
     {
       "mall": "Põhjakeskus",
@@ -6293,7 +6332,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/RahvaRaamat_joulud_2026_1080x1080px-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/1711-0401-parim-kink-on-raamat/",
-      "id": 482
+      "id": 485
     },
     {
       "mall": "Põhjakeskus",
@@ -6306,7 +6345,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Rocca-Rakvere-800x800-1-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/06-11-3112-puhade-ootel-pakkumised-kuni-50/",
-      "id": 483
+      "id": 486
     },
     {
       "mall": "Põhjakeskus",
@@ -6319,7 +6358,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Juku-xmas-1080x1080-EE-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/0611-0401-sajad-manguasjad-kuni-50/",
-      "id": 484
+      "id": 487
     },
     {
       "mall": "Põhjakeskus",
@@ -6332,7 +6371,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.pohjakeskus.ee/wp-content/uploads/2026/11/Xmas-catalogue-1080x1080-EE-500x500.jpg",
       "sourceUrl": "https://www.pohjakeskus.ee/pakkumine/juku-joulukataloog-on-kohal/",
-      "id": 485
+      "id": 488
     },
     {
       "mall": "Kagukeskus",
@@ -6345,7 +6384,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://www.kagukeskus.ee/wp-content/uploads/2017/10/Untitled-768x432.jpg",
       "sourceUrl": "https://www.kagukeskus.ee/i-korrus/rahva-raamat/",
-      "id": 486
+      "id": 489
     },
     {
       "mall": "Auriga",
@@ -6358,7 +6397,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://auriga.ee/wp-content/uploads/2026/11/Pere-Optika_1080x1080-350x350.jpg",
       "sourceUrl": "https://auriga.ee/sooduskampaania/",
-      "id": 487
+      "id": 490
     },
     {
       "mall": "Viimsi Keskus",
@@ -6371,7 +6410,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://viimsikeskus.ee/pakkumised/",
-      "id": 488
+      "id": 491
     },
     {
       "mall": "Viimsi Keskus",
@@ -6384,7 +6423,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0004_Selver.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/hea-mote-head-pakkumised/",
-      "id": 489
+      "id": 492
     },
     {
       "mall": "Viimsi Keskus",
@@ -6397,7 +6436,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/Viimsi_Keskus_kl_630x235_Apollo_Pood.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/kingisoovid-taituvad-apollos/",
-      "id": 490
+      "id": 493
     },
     {
       "mall": "Viimsi Keskus",
@@ -6410,7 +6449,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/0016_GoldTome.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/suur-hinnasadu-30/",
-      "id": 491
+      "id": 494
     },
     {
       "mall": "Viimsi Keskus",
@@ -6423,7 +6462,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2024/02/0005_ProOptika.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/raamid-voi-klaasid-50/",
-      "id": 492
+      "id": 495
     },
     {
       "mall": "Viimsi Keskus",
@@ -6436,7 +6475,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0014_MakeYourID.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/laste-juukseloikus-al-18-e/",
-      "id": 493
+      "id": 496
     },
     {
       "mall": "Viimsi Keskus",
@@ -6449,7 +6488,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/pakkumised/",
-      "id": 494
+      "id": 497
     },
     {
       "mall": "Viimsi Keskus",
@@ -6462,7 +6501,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/p-n-kingituseks-1-tund-bowlingut/",
-      "id": 495
+      "id": 498
     },
     {
       "mall": "Viimsi Keskus",
@@ -6475,7 +6514,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/laste-bowlingupakett-e-r-25/",
-      "id": 496
+      "id": 499
     },
     {
       "mall": "Viimsi Keskus",
@@ -6488,7 +6527,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/0010_Kuulsaal.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/e-n-toidumenuu-sooduskoodiga-30/",
-      "id": 497
+      "id": 500
     },
     {
       "mall": "Viimsi Keskus",
@@ -6501,7 +6540,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/pasta-carbonara-coca-cola-12-e/",
-      "id": 498
+      "id": 501
     },
     {
       "mall": "Viimsi Keskus",
@@ -6514,7 +6553,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/apollo-klubi-liikmetele-risotto-funghi-vaid-990-e/",
-      "id": 499
+      "id": 502
     },
     {
       "mall": "Viimsi Keskus",
@@ -6527,7 +6566,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/opilastele-e-r-kella-14-17-lemmikroad-vaid-6-50-e/",
-      "id": 500
+      "id": 503
     },
     {
       "mall": "Viimsi Keskus",
@@ -6540,7 +6579,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://viimsikeskus.ee/wp-content/uploads/2015/07/VAPIANO-Logo-RGB-taustata-500-186-.png",
       "sourceUrl": "https://viimsikeskus.ee/offers/e-r-lounapakkumised-al-750-e/",
-      "id": 501
+      "id": 504
     },
     {
       "mall": "Keila Keskus",
@@ -6553,7 +6592,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/sinsay-talvine-allahindlus-on-alanud/?from=2410",
-      "id": 502
+      "id": 505
     },
     {
       "mall": "Keila Keskus",
@@ -6566,7 +6605,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/sportlandis-on-alanud-ostufestival/?from=2410",
-      "id": 503
+      "id": 506
     },
     {
       "mall": "Keila Keskus",
@@ -6579,7 +6618,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/instrumentariumi-pakkumine/?from=2410",
-      "id": 504
+      "id": 507
     },
     {
       "mall": "Keila Keskus",
@@ -6592,7 +6631,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/suur-hinnasadu/?from=2410",
-      "id": 505
+      "id": 508
     },
     {
       "mall": "Keila Keskus",
@@ -6605,7 +6644,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/ideaal-kosmeetika-pakkumised/?from=2410",
-      "id": 506
+      "id": 509
     },
     {
       "mall": "Keila Keskus",
@@ -6618,7 +6657,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/kingisoovid-taituvad-apollos/?from=2410",
-      "id": 507
+      "id": 510
     },
     {
       "mall": "Keila Keskus",
@@ -6631,7 +6670,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/poke-bowl/?from=2410",
-      "id": 508
+      "id": 511
     },
     {
       "mall": "Keila Keskus",
@@ -6644,7 +6683,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/trenn_tehtud/?from=2410",
-      "id": 509
+      "id": 512
     },
     {
       "mall": "Keila Keskus",
@@ -6657,7 +6696,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://keilakeskus.ee/koolikombo_roccos/?from=2410",
-      "id": 510
+      "id": 513
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6670,7 +6709,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/12/1512ДЕКTC_BANERI_w51_DEC_II_524-x-524_EE.jpg",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 511
+      "id": 514
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6683,7 +6722,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/12/MULTIBUY_christmas_ALL-XMAS-ITEMS_PLA-A_1080x1080_EE.jpg",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 512
+      "id": 515
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6696,7 +6735,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/12/11DECGoldtime_SH_Dets2026_1080x1080px_EST.jpg",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 513
+      "id": 516
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6709,7 +6748,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/11/NOW2026-11-30-Humana-uus-kaup-koduleht.png",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 514
+      "id": 517
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6722,7 +6761,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/11/TC-BANERI-NOV-BF_EE_524-x-524.jpg",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 515
+      "id": 518
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6735,7 +6774,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 516
+      "id": 519
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6748,7 +6787,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/PEPCO.P05_06_Newness_SM_Master_Line-1_PLA-A_1x1_EE.jpg",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 517
+      "id": 520
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6761,7 +6800,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/1080x1080.png",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 518
+      "id": 521
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6774,7 +6813,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 519
+      "id": 522
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6787,7 +6826,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 520
+      "id": 523
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6800,7 +6839,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/10/NEWTC_baneri_bedlinen_EE_524-x-524.jpg",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 521
+      "id": 524
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6813,7 +6852,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 522
+      "id": 525
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6826,7 +6865,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 523
+      "id": 526
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6839,7 +6878,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 524
+      "id": 527
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6852,7 +6891,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 525
+      "id": 528
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6865,7 +6904,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 526
+      "id": 529
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6878,7 +6917,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 527
+      "id": 530
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6891,7 +6930,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "https://rannarootsikeskus.ee/wp-content/uploads/2026/07/3.Digital_NPZ_21_2026.07-3-karusele-LT.jpeg",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 528
+      "id": 531
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6904,7 +6943,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 529
+      "id": 532
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6917,7 +6956,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 530
+      "id": 533
     },
     {
       "mall": "Rannarootsi Keskus",
@@ -6930,7 +6969,7 @@
       "validUntil": "Vaata keskuse lehelt",
       "image": "",
       "sourceUrl": "https://rannarootsikeskus.ee/pakkumised/",
-      "id": 531
+      "id": 534
     }
   ]
 }
